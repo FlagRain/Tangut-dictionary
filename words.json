@@ -362,7 +362,7 @@
   {
     "tangut": "𗀚𗉺",
     "chinese": "缩砂（药名）（植物）",
-    "english": "amomum fruit (Amomum villosum, medicine name) (plant)"
+    "english": "amomum fruit (Amomum villosum; medicinal herb, plant)"
   },
   {
     "tangut": "𗀚𗐤",
@@ -1162,7 +1162,7 @@
   {
     "tangut": "𗁪𗽭",
     "chinese": "豆蔻（药名）（植物）",
-    "english": "cardamom (medicine name) (plant)"
+    "english": "cardamom (Amomum kravanh; medicinal herb, plant)"
   },
   {
     "tangut": "𗁪𗽭𗐐𘍑𗙢",
@@ -1942,7 +1942,7 @@
   {
     "tangut": "𗂠𘔘",
     "chinese": "雄黄（矿物）（药名）",
-    "english": "realgar (mineral) (medicine name)"
+    "english": "realgar (mineral, medicine)"
   },
   {
     "tangut": "𗂣𗂣",
@@ -3197,7 +3197,7 @@
   {
     "tangut": "𗃰𗤕",
     "chinese": "海藻（药名）（植物）",
-    "english": "seaweed (medicine name) (plant)"
+    "english": "sargassum seaweed (Sargassum pallidum; medicinal herb, plant)"
   },
   {
     "tangut": "𗃰𗥑",
@@ -3207,7 +3207,7 @@
   {
     "tangut": "𗃰𗷭𗉺",
     "chinese": "海金砂（药名）（植物）",
-    "english": "climbing fern spore (Lygodium japonicum, medicine name) (plant)"
+    "english": "climbing fern spore (Lygodium japonicum; medicinal herb, plant)"
   },
   {
     "tangut": "𗃰𘄀",
@@ -3217,12 +3217,12 @@
   {
     "tangut": "𗃰𘐾",
     "chinese": "海蛤动物（药名）",
-    "english": "sea clam (medicine name)"
+    "english": "marine clam shell / sea clam (medicine)"
   },
   {
     "tangut": "𗃰𘓣",
     "chinese": "海马动物（药名）",
-    "english": "seahorse animals (medicine name)"
+    "english": "seahorse (Hippocampus; medicine)"
   },
   {
     "tangut": "𗃱𗁜",
@@ -3632,12 +3632,12 @@
   {
     "tangut": "𗄶𗇬",
     "chinese": "泽兰（药名）（植物）",
-    "english": "zelan (medicine name) (plant)"
+    "english": "bugleweed / lycopus herb (Lycopus lucidus; medicinal herb, plant)"
   },
   {
     "tangut": "𗄶𗶡",
     "chinese": "柴胡（药名）（植物）",
-    "english": "bupleurum (medicine name) (plant)"
+    "english": "bupleurum root / thorowax root (Bupleurum chinense; medicinal herb, plant)"
   },
   {
     "tangut": "𗄶𗹪",
@@ -3647,7 +3647,7 @@
   {
     "tangut": "𗄶𗹬",
     "chinese": "泽泻（药名）（植物）",
-    "english": "alisma (medicine name) (plant)"
+    "english": "water plantain rhizome (Alisma orientale; medicinal herb, plant)"
   },
   {
     "tangut": "𗄶𘊰",
@@ -3657,7 +3657,7 @@
   {
     "tangut": "𗄶𘙦",
     "chinese": "泽泻（药名）（植物）",
-    "english": "alisma (medicine name) (plant)"
+    "english": "water plantain rhizome (Alisma orientale; medicinal herb, plant)"
   },
   {
     "tangut": "𗄷𘎳",
@@ -3792,7 +3792,7 @@
   {
     "tangut": "𗄽𘜲𗙼",
     "chinese": "山茱萸（药名）（植物）",
-    "english": "dogwood (medicine name) (plant)"
+    "english": "Asiatic cornelian cherry (Cornus officinalis; medicinal herb, plant)"
   },
   {
     "tangut": "𗄽𘞈𗨍",
@@ -4882,7 +4882,7 @@
   {
     "tangut": "𗆀𗐨𗙼",
     "chinese": "吴茱萸（药名）（植物）",
-    "english": "dogwood (medicine name) (plant)"
+    "english": "evodia fruit (Tetradium ruticarpum; medicinal herb, plant)"
   },
   {
     "tangut": "𗆀𗒈",
@@ -4902,7 +4902,7 @@
   {
     "tangut": "𗆀𘃣𘕘",
     "chinese": "五味子（药名）（植物）",
-    "english": "schisandra (medicine name) (plant)"
+    "english": "schisandra berry / five-flavor berry (Schisandra chinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𗆀𘌴",
@@ -4912,12 +4912,12 @@
   {
     "tangut": "𗆀𘍑𗔨",
     "chinese": "五灵脂（动物粪便）（药名）",
-    "english": "wulingzhi (animal feces) (medicine name)"
+    "english": "flying squirrel droppings (Trogopterus xanthipes; medicine)"
   },
   {
     "tangut": "𗆀𘞐𗙼",
     "chinese": "吴茱萸（药名）（植物）",
-    "english": "dogwood (medicine name) (plant)"
+    "english": "evodia fruit (Tetradium ruticarpum; medicinal herb, plant)"
   },
   {
     "tangut": "𗆁𗇂",
@@ -5622,12 +5622,12 @@
   {
     "tangut": "𗇊𗐺𗌃",
     "chinese": "天门冬（药名）（植物）",
-    "english": "Chinese asparagus root (Asparagus cochinchinensis, medicine name) (plant)"
+    "english": "Chinese asparagus root (Asparagus cochinchinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𗇊𗗧",
     "chinese": "铁架（器名）",
-    "english": "iron frame (utensil name)"
+    "english": "iron stand / iron frame (utensil)"
   },
   {
     "tangut": "𗇊𗤩",
@@ -5657,7 +5657,7 @@
   {
     "tangut": "𗇊𘓣",
     "chinese": "天麻（药名）（植物）",
-    "english": "gastrodia elata (medicine name) (plant)"
+    "english": "gastrodia tuber (Gastrodia elata; medicinal herb, plant)"
   },
   {
     "tangut": "𗇎𗢯",
@@ -7217,7 +7217,7 @@
   {
     "tangut": "𗈶𗡪",
     "chinese": "死限（星命）",
-    "english": "death limit (astrology)"
+    "english": "fatal period / mortal transit limit (astrology)"
   },
   {
     "tangut": "𗈶𗤶",
@@ -7652,7 +7652,7 @@
   {
     "tangut": "𗉋𘄊",
     "chinese": "笊篱（器名）",
-    "english": "fence (utensil name)"
+    "english": "skimmer / wire strainer / slotted ladle (utensil)"
   },
   {
     "tangut": "𗉋𘑼",
@@ -7672,7 +7672,7 @@
   {
     "tangut": "𗉋𘝾",
     "chinese": "笊篱（器名）",
-    "english": "fence (utensil name)"
+    "english": "skimmer / wire strainer / slotted ladle (utensil)"
   },
   {
     "tangut": "𗉍𗾞",
@@ -8207,7 +8207,7 @@
   {
     "tangut": "𗉣𗀚",
     "chinese": "砒霜（矿物）（药名）",
-    "english": "arsenic (mineral) (medicine name)"
+    "english": "white arsenic / arsenic trioxide (mineral, medicine)"
   },
   {
     "tangut": "𗉣𗉱",
@@ -8482,7 +8482,7 @@
   {
     "tangut": "𗉺𗤩𘆖𘄊",
     "chinese": "沙苑蒺藜（药名）（植物）",
-    "english": "shayuan tribulus terrestris (medicine name) (plant)"
+    "english": "flatstem milkvetch seed (Astragalus complanatus; medicinal herb, plant)"
   },
   {
     "tangut": "𗉺𗼷",
@@ -8612,7 +8612,7 @@
   {
     "tangut": "𗊄𗐐",
     "chinese": "丁香（药名）（植物）",
-    "english": "lilac (medicine name) (plant)"
+    "english": "clove (Syzygium aromaticum; medicinal herb, plant)"
   },
   {
     "tangut": "𗊄𗭸",
@@ -8627,7 +8627,7 @@
   {
     "tangut": "𗊄𗸹",
     "chinese": "灯芯（药名）（植物）",
-    "english": "lamp wick (medicine name) (plant)"
+    "english": "rush pith (Juncus effusus; medicinal herb, plant)"
   },
   {
     "tangut": "𗊄𗻼𗦺𘂆",
@@ -8717,7 +8717,7 @@
   {
     "tangut": "𗊋𗎭",
     "chinese": "湿宫（星命）",
-    "english": "wet palace (astrology)"
+    "english": "moist sign / wet house (astrology)"
   },
   {
     "tangut": "𗊋𗭴",
@@ -9017,12 +9017,12 @@
   {
     "tangut": "𗊛𗍭𗟓",
     "chinese": "草龙胆（药名）（植物）",
-    "english": "grass gentian (medicine name) (plant)"
+    "english": "Chinese gentian root (Gentiana scabra; medicinal herb, plant)"
   },
   {
     "tangut": "𗊛𗑁",
     "chinese": "苁蓉（药名）（植物）",
-    "english": "cistanche (medicine name) (plant)"
+    "english": "cistanche stem (Cistanche deserticola; medicinal herb, plant)"
   },
   {
     "tangut": "𗊛𗓷",
@@ -9082,7 +9082,7 @@
   {
     "tangut": "𗊛𗽕",
     "chinese": "皂角（药名）（植物）",
-    "english": "saponin (medicine name) (plant)"
+    "english": "Chinese honeylocust pod (Gleditsia sinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𗊛𘅧",
@@ -9227,22 +9227,22 @@
   {
     "tangut": "𗊧𗐪",
     "chinese": "川芎（药名）（植物）",
-    "english": "chuanxiong (medicine name) (plant)"
+    "english": "Sichuan lovage rhizome (Ligusticum chuanxiong; medicinal herb, plant)"
   },
   {
     "tangut": "𗊧𗕔𘔘",
     "chinese": "川大黄（药名）（植物）",
-    "english": "sichuan rhubarb (medicine name) (plant)"
+    "english": "Sichuan rhubarb root (Rheum palmatum; medicinal herb, plant)"
   },
   {
     "tangut": "𗊧𗜀",
     "chinese": "川椒（药名）（植物）",
-    "english": "sichuan pepper (medicine name) (plant)"
+    "english": "Sichuan pepper (Zanthoxylum bungeanum; medicinal herb, plant)"
   },
   {
     "tangut": "𗊧𗪦𘎫",
     "chinese": "川巴戟（药名）（植物）",
-    "english": "chuan halberd (medicine name) (plant)"
+    "english": "Sichuan morinda root (Morinda officinalis; medicinal herb, plant)"
   },
   {
     "tangut": "𗊧𘅰𗁪",
@@ -9252,7 +9252,7 @@
   {
     "tangut": "𗊧𘍑𘂆",
     "chinese": "川楝子（药名）（植物）",
-    "english": "neem (medicine name) (plant)"
+    "english": "Sichuan chinaberry / toosendan fruit (Melia toosendan; medicinal herb, plant)"
   },
   {
     "tangut": "𗊧𘍑𘕘",
@@ -9917,7 +9917,7 @@
   {
     "tangut": "𗋖𗐐",
     "chinese": "甲香动物（药名）",
-    "english": "nail incense animal (medicine name)"
+    "english": "marine snail operculum / onycha (Turbo; medicine)"
   },
   {
     "tangut": "𗋖𗵸",
@@ -10147,7 +10147,7 @@
   {
     "tangut": "𗋳𗤛",
     "chinese": "贯仲（药名）（植物）",
-    "english": "guanzhong (medicine name) (plant)"
+    "english": "basket fern rhizome (Cyrtomium fortunei; medicinal herb, plant)"
   },
   {
     "tangut": "𗋳𗥡",
@@ -10182,7 +10182,7 @@
   {
     "tangut": "𗋳𘅧",
     "chinese": "官桂（药名）（植物）",
-    "english": "guangui (medicine name) (plant)"
+    "english": "cassia bark / official cinnamon bark (Cinnamomum cassia; medicinal herb, plant)"
   },
   {
     "tangut": "𗋳𘊴",
@@ -10392,7 +10392,7 @@
   {
     "tangut": "𗋽𗎭",
     "chinese": "水宫（星命）",
-    "english": "water palace (astrology)"
+    "english": "water sign / water house (astrology)"
   },
   {
     "tangut": "𗋽𗑉",
@@ -10777,7 +10777,7 @@
   {
     "tangut": "𗋾𗐐",
     "chinese": "乳香（药名）（植物）",
-    "english": "frankincense (medicine name) (plant)"
+    "english": "frankincense / olibanum (Boswellia carterii; medicinal herb, plant)"
   },
   {
     "tangut": "𗋾𗝕",
@@ -11222,7 +11222,7 @@
   {
     "tangut": "𗌡𗐐",
     "chinese": "檀香（药名）（植物）",
-    "english": "sandalwood (medicine name) (plant)"
+    "english": "sandalwood (Santalum album; medicinal herb, plant)"
   },
   {
     "tangut": "𗌡𗐱",
@@ -11352,7 +11352,7 @@
   {
     "tangut": "𗌰𘝻𗟤",
     "chinese": "补骨脂（药名）（植物）",
-    "english": "psoralen (medicine name) (plant)"
+    "english": "psoralea fruit / babchi seed (Cullen corylifolium; medicinal herb, plant)"
   },
   {
     "tangut": "𗌱𗆚",
@@ -11372,7 +11372,7 @@
   {
     "tangut": "𗌵𗰂",
     "chinese": "姜黄（药名）（植物）",
-    "english": "turmeric (medicine name) (plant)"
+    "english": "turmeric rhizome (Curcuma longa; medicinal herb, plant)"
   },
   {
     "tangut": "𗌵𗶃𗒯",
@@ -11472,7 +11472,7 @@
   {
     "tangut": "𗌹𗜓",
     "chinese": "生麝动物（药名）",
-    "english": "raw musk deer (medicine name)"
+    "english": "raw musk (Moschus; medicine)"
   },
   {
     "tangut": "𗌹𗞔",
@@ -11537,7 +11537,7 @@
   {
     "tangut": "𗌹𘍦",
     "chinese": "兽相（星命）",
-    "english": "beast (astrology)"
+    "english": "animal-sign emblem / zodiacal beast sign (astrology)"
   },
   {
     "tangut": "𗌹𘒏",
@@ -11582,7 +11582,7 @@
   {
     "tangut": "𗍁𗀳",
     "chinese": "城叉（器名）",
-    "english": "city fork (utensil name)"
+    "english": "wall-defense fork / iron pronged fork (utensil)"
   },
   {
     "tangut": "𗍁𗃦",
@@ -11677,7 +11677,7 @@
   {
     "tangut": "𗍁𗲴𗀳",
     "chinese": "城叉（器名）",
-    "english": "city fork (utensil name)"
+    "english": "wall-defense fork / iron pronged fork (utensil)"
   },
   {
     "tangut": "𗍁𗳃",
@@ -11897,12 +11897,12 @@
   {
     "tangut": "𗍏𗌔",
     "chinese": "续断（药名）（植物）",
-    "english": "dipend (medicine name) (plant)"
+    "english": "Himalayan teasel root (Dipsacus asper; medicinal herb, plant)"
   },
   {
     "tangut": "𗍏𗐐",
     "chinese": "松香（树脂）（药名）",
-    "english": "rosin (resin) (medicine name)"
+    "english": "pine rosin / colophony (plant resin, medicine)"
   },
   {
     "tangut": "𗍏𗐱",
@@ -12132,7 +12132,7 @@
   {
     "tangut": "𗍝𗦁",
     "chinese": "刑害（星命）",
-    "english": "criminal harm (astrology)"
+    "english": "punishment and harm (malefic clash of Earthly Branches; astrology)"
   },
   {
     "tangut": "𗍝𗯖",
@@ -12697,7 +12697,7 @@
   {
     "tangut": "𗍭𗌵",
     "chinese": "良姜（植物）根茎（药名）",
-    "english": "ginger (plant) rhizome (medicine name)"
+    "english": "lesser galangal rhizome (Alpinia officinarum; medicinal herb, plant)"
   },
   {
     "tangut": "𗍭𗜫",
@@ -12757,7 +12757,7 @@
   {
     "tangut": "𗍸𘂆",
     "chinese": "钵子（器名）",
-    "english": "bowl (utensil name)"
+    "english": "earthenware bowl / alms bowl (vessel)"
   },
   {
     "tangut": "𗍹𘂇",
@@ -13167,7 +13167,7 @@
   {
     "tangut": "𗎘𘙶",
     "chinese": "边条（器名）",
-    "english": "side strip (utensil name)"
+    "english": "edging strip / rim strip (utensil)"
   },
   {
     "tangut": "𗎙𗈲",
@@ -13347,7 +13347,7 @@
   {
     "tangut": "𗎭𗡪",
     "chinese": "宫限（星命）",
-    "english": "palace limit (astrology)"
+    "english": "house transit period / planetary period of a house (astrology)"
   },
   {
     "tangut": "𗎭𗤫",
@@ -13357,7 +13357,7 @@
   {
     "tangut": "𗎭𗦳",
     "chinese": "宫主（星命）",
-    "english": "palace master (astrology)"
+    "english": "house ruler / planetary lord of a house (astrology)"
   },
   {
     "tangut": "𗎭𗯝",
@@ -13367,7 +13367,7 @@
   {
     "tangut": "𗎭𗯮",
     "chinese": "同宫（星命）",
-    "english": "tonggong (astrology)"
+    "english": "same house / co-presence in the same astrological house (astrology)"
   },
   {
     "tangut": "𗎭𗶧",
@@ -13442,7 +13442,7 @@
   {
     "tangut": "𗎰𗎲𗎭",
     "chinese": "迁徙宫（星命）",
-    "english": "migration palace (astrology)"
+    "english": "House of Travel and Migration (astrology)"
   },
   {
     "tangut": "𗎰𗩈",
@@ -13467,12 +13467,12 @@
   {
     "tangut": "𗎰𘛂",
     "chinese": "迁移（星命）",
-    "english": "migration (astrology)"
+    "english": "travel and migration (astrology)"
   },
   {
     "tangut": "𗎰𘛂𗎭",
     "chinese": "迁移宫（星命）",
-    "english": "migration palace (astrology)"
+    "english": "House of Travel and Migration (astrology)"
   },
   {
     "tangut": "𗎳𘎜",
@@ -13537,7 +13537,7 @@
   {
     "tangut": "𗏁𗅃",
     "chinese": "五旬（星命）",
-    "english": "five ten-day periods; fifty days (astrology)"
+    "english": "five ten-day periods; five xun cycles (astrology)"
   },
   {
     "tangut": "𗏁𗇒",
@@ -13952,7 +13952,7 @@
   {
     "tangut": "𗏅𗔁",
     "chinese": "栏神（星命）",
-    "english": "ranshen (astrology)"
+    "english": "obstructing spirit / barrier deity (lanshen; astrology)"
   },
   {
     "tangut": "𗏅𘏦",
@@ -14017,7 +14017,7 @@
   {
     "tangut": "𗏆𗫍",
     "chinese": "矾石（矿物）（药名）",
-    "english": "ettringite (mineral) (medicine name)"
+    "english": "alum / alunite (mineral, medicine)"
   },
   {
     "tangut": "𗏆𗭴",
@@ -14902,7 +14902,7 @@
   {
     "tangut": "𗐐𗼵",
     "chinese": "防风（药名）（植物）",
-    "english": "windbreak (medicine name) (plant)"
+    "english": "saposhnikovia root (Saposhnikovia divaricata; medicinal herb, plant)"
   },
   {
     "tangut": "𗐑𗬼",
@@ -15032,7 +15032,7 @@
   {
     "tangut": "𗐪𗇃",
     "chinese": "羌活（药名）（植物）",
-    "english": "qianghuo (medicine name) (plant)"
+    "english": "notopterygium root (Notopterygium incisum; medicinal herb, plant)"
   },
   {
     "tangut": "𗐪𗒥",
@@ -15292,7 +15292,7 @@
   {
     "tangut": "𗐺𗌃",
     "chinese": "天门冬（药名）（植物）",
-    "english": "Chinese asparagus root (Asparagus cochinchinensis, medicine name) (plant)"
+    "english": "Chinese asparagus root (Asparagus cochinchinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𗐺𗜪",
@@ -15637,7 +15637,7 @@
   {
     "tangut": "𗑃𘄀",
     "chinese": "真珠（矿物）（药名）",
-    "english": "pearl (mineral) (medicine name)"
+    "english": "pearl (mineral, medicine)"
   },
   {
     "tangut": "𗑃𘈫𗡶",
@@ -16382,7 +16382,7 @@
   {
     "tangut": "𗑫𗏹",
     "chinese": "没药（药名）（植物）",
-    "english": "myrrh (medicine name) (plant)"
+    "english": "myrrh (Commiphora myrrha; medicinal herb, plant)"
   },
   {
     "tangut": "𗑫𗿿",
@@ -16597,7 +16597,7 @@
   {
     "tangut": "𗒉𗉔𗕔",
     "chinese": "老州台（器名）",
-    "english": "laozhou station (utensil name)"
+    "english": "laozhoutai iron stand / hearth frame (utensil)"
   },
   {
     "tangut": "𗒉𗿖",
@@ -17007,7 +17007,7 @@
   {
     "tangut": "𗒫𗌷𘂆",
     "chinese": "牛蒡子（药名）（植物）",
-    "english": "burdock (medicine name) (plant)"
+    "english": "great burdock fruit / seed (Arctium lappa; medicinal herb, plant)"
   },
   {
     "tangut": "𗒫𗣒",
@@ -17022,7 +17022,7 @@
   {
     "tangut": "𗒫𗰂",
     "chinese": "牛黄（牛胆囊中的结石）（药名）",
-    "english": "bezoar (stone in bovine gallbladder) (medicine name)"
+    "english": "cow bezoar / ox gallstone (medicine)"
   },
   {
     "tangut": "𗒫𘔘",
@@ -17032,7 +17032,7 @@
   {
     "tangut": "𗒫𘙦",
     "chinese": "牛膝（药名）（植物）",
-    "english": "achyranthes (medicine name) (plant)"
+    "english": "achyranthes root (Achyranthes bidentata; medicinal herb, plant)"
   },
   {
     "tangut": "𗒭𗒗",
@@ -17922,7 +17922,7 @@
   {
     "tangut": "𗓰𗏆",
     "chinese": "南矾（药名），即白矾（矿物质）",
-    "english": "southern alum (medicine name), i.e. white alum (mineral)"
+    "english": "southern alum, i.e., white alum (potassium alum; mineral, medicine)"
   },
   {
     "tangut": "𗓰𗥤",
@@ -17987,7 +17987,7 @@
   {
     "tangut": "𗓷𗌃𗨍",
     "chinese": "款冬花（药名）（植物）",
-    "english": "columbine (medicine name) (plant)"
+    "english": "coltsfoot flower (Tussilago farfara; medicinal herb, plant)"
   },
   {
     "tangut": "𗓷𗫔",
@@ -18107,7 +18107,7 @@
   {
     "tangut": "𗓽𘊴",
     "chinese": "狼毒（药名）（植物）",
-    "english": "wolfsbane (medicine name) (plant)"
+    "english": "stellera / euphorbia root (Stellera chamaejasme; medicinal herb, plant)"
   },
   {
     "tangut": "𗓽𘏨𘃷",
@@ -18167,7 +18167,7 @@
   {
     "tangut": "𗔀𗴺𗎭",
     "chinese": "父母宫（星命）",
-    "english": "parents palace (astrology)"
+    "english": "House of Parents (astrology)"
   },
   {
     "tangut": "𗔀𗵑",
@@ -19147,7 +19147,7 @@
   {
     "tangut": "𗕌𗊿",
     "chinese": "人参（药名）（植物）",
-    "english": "ginseng (medicine name) (plant)"
+    "english": "ginseng root (Panax ginseng; medicinal herb, plant)"
   },
   {
     "tangut": "𗕌𗐨𗊧",
@@ -19157,7 +19157,7 @@
   {
     "tangut": "𗕌𗒅",
     "chinese": "人参（药名）（植物）",
-    "english": "ginseng (medicine name) (plant)"
+    "english": "ginseng root (Panax ginseng; medicinal herb, plant)"
   },
   {
     "tangut": "𗕌𗒅𗨩𘒂𘋅",
@@ -19182,7 +19182,7 @@
   {
     "tangut": "𗕌𗨝",
     "chinese": "人参（药名）（植物）",
-    "english": "ginseng (medicine name) (plant)"
+    "english": "ginseng root (Panax ginseng; medicinal herb, plant)"
   },
   {
     "tangut": "𗕌𘓖",
@@ -19392,7 +19392,7 @@
   {
     "tangut": "𗕔𗁲",
     "chinese": "玳瑁动物（药名）",
-    "english": "tortoiseshell (medicine name)"
+    "english": "hawksbill tortoiseshell (Eretmochelys imbricata; medicine)"
   },
   {
     "tangut": "𗕔𗃛",
@@ -19417,7 +19417,7 @@
   {
     "tangut": "𗕔𗎀𗫍",
     "chinese": "代赭石（矿物）（药名）",
-    "english": "substitute ochre (mineral) (medicine name)"
+    "english": "hematite / red ochre (mineral, medicine)"
   },
   {
     "tangut": "𗕔𗒑",
@@ -19502,12 +19502,12 @@
   {
     "tangut": "𗕔𗥑𗉣",
     "chinese": "大腹皮（药名）（植物）",
-    "english": "areca husk (Areca catechu, medicine name) (plant)"
+    "english": "areca husk / betel nut peel (Areca catechu; medicinal herb, plant)"
   },
   {
     "tangut": "𗕔𗥑𘕘",
     "chinese": "大附子（药名）（植物）",
-    "english": "big aconite (medicine name) (plant)"
+    "english": "large aconite daughter root (Aconitum carmichaelii; medicinal herb, plant)"
   },
   {
     "tangut": "𗕔𗨍𘑗",
@@ -19522,17 +19522,17 @@
   {
     "tangut": "𗕔𗫍𗰃𗆀",
     "chinese": "大食盐（矿物）（药名）",
-    "english": "salt (mineral) (medicine name)"
+    "english": "Arabian/Persian salt (mineral, medicine)"
   },
   {
     "tangut": "𗕔𗫍𗰃𗆀𘃧",
     "chinese": "大食盐绿（矿物）（药名）",
-    "english": "salt green (mineral) (medicine name)"
+    "english": "Arabian/Persian green salt / atacamite (copper chloride mineral; mineral, medicine)"
   },
   {
     "tangut": "𗕔𗫍𗼵",
     "chinese": "大食粉（胡粉）（矿物）（药名）",
-    "english": "big food powder (hu powder) (mineral) (medicine name)"
+    "english": "Arabian/Persian white lead powder / ceruse (mineral, medicine)"
   },
   {
     "tangut": "𗕔𗬐𗥡",
@@ -19547,7 +19547,7 @@
   {
     "tangut": "𗕔𗰂",
     "chinese": "大黄（药名）（植物）",
-    "english": "rhubarb (medicine name) (plant)"
+    "english": "rhubarb root (Rheum palmatum; medicinal herb, plant)"
   },
   {
     "tangut": "𗕔𗱭",
@@ -19762,7 +19762,7 @@
   {
     "tangut": "𗕜𘊐𘕘",
     "chinese": "蔓荆子（植物）种子（药名）",
-    "english": "vitex (plant) seeds (medicine name)"
+    "english": "chastetree fruit / vitex seed (Vitex trifolia; medicinal herb, plant)"
   },
   {
     "tangut": "𗕟𗷷",
@@ -19942,7 +19942,7 @@
   {
     "tangut": "𗕪𘄄𗎭",
     "chinese": "子女宫（星命）",
-    "english": "children's palace (astrology)"
+    "english": "House of Children (astrology)"
   },
   {
     "tangut": "𗕪𘇿",
@@ -20117,12 +20117,12 @@
   {
     "tangut": "𗕸𗩙",
     "chinese": "菖蒲（药名）（植物）",
-    "english": "calamus (medicine name) (plant)"
+    "english": "sweet flag / calamus rhizome (Acorus tatarinowii; medicinal herb, plant)"
   },
   {
     "tangut": "𗕸𗫍",
     "chinese": "长石（矿物）（药名）",
-    "english": "feldspar (mineral) (medicine name)"
+    "english": "feldspar (mineral, medicine)"
   },
   {
     "tangut": "𗕸𗫲",
@@ -20192,7 +20192,7 @@
   {
     "tangut": "𗕸𘃣𘕘",
     "chinese": "茺蔚子（药名）（植物）",
-    "english": "(medicine name) (plant)"
+    "english": "motherwort seed (Leonurus japonicus; medicinal herb, plant)"
   },
   {
     "tangut": "𗕸𘆵",
@@ -20332,7 +20332,7 @@
   {
     "tangut": "𗕾𗨍",
     "chinese": "菊花（药名）（植物）",
-    "english": "chrysanthemum (medicine name) (plant)"
+    "english": "chrysanthemum flower (Chrysanthemum morifolium; medicinal herb, plant)"
   },
   {
     "tangut": "𗕾𗿂",
@@ -20392,7 +20392,7 @@
   {
     "tangut": "𗖂𗩙",
     "chinese": "菖蒲（药名）（植物）",
-    "english": "calamus (medicine name) (plant)"
+    "english": "sweet flag / calamus rhizome (Acorus tatarinowii; medicinal herb, plant)"
   },
   {
     "tangut": "𗖄𘆏",
@@ -20607,7 +20607,7 @@
   {
     "tangut": "𗖕𗐐",
     "chinese": "南香（药名）（植物）",
-    "english": "nanxiang (medicine name) (plant)"
+    "english": "southern aromatic wood / agarwood (medicinal herb, plant)"
   },
   {
     "tangut": "𗖕𗡔",
@@ -20732,7 +20732,7 @@
   {
     "tangut": "𗖠𗎭",
     "chinese": "合宫（星命）",
-    "english": "hegong (astrology)"
+    "english": "harmonious house / house in combination (astrology)"
   },
   {
     "tangut": "𗖠𗑣",
@@ -20847,7 +20847,7 @@
   {
     "tangut": "𗖧𗗧",
     "chinese": "衣甲动物（药名）",
-    "english": "chlamydomonas (medicine name)"
+    "english": "animal carapace / scale-armor materia medica (medicine)"
   },
   {
     "tangut": "𗖪𗂻",
@@ -21447,7 +21447,7 @@
   {
     "tangut": "𗗥𗕌",
     "chinese": "杏仁（植物）种子（药名）",
-    "english": "almond (plant) seeds (medicine name)"
+    "english": "apricot kernel (Prunus armeniaca; medicinal herb, plant)"
   },
   {
     "tangut": "𗗥𗗦",
@@ -21887,7 +21887,7 @@
   {
     "tangut": "𗘆𗊋",
     "chinese": "狗脊（药名）（植物）",
-    "english": "chain fern rhizome (Cibotium barometz, medicine name) (plant)"
+    "english": "chain fern rhizome (Cibotium barometz; medicinal herb, plant)"
   },
   {
     "tangut": "𗘈𗆮",
@@ -22302,7 +22302,7 @@
   {
     "tangut": "𗘼𗙼𗍭",
     "chinese": "禹余粮（矿物）（药名）",
-    "english": "yu yu liang (mineral) (medicine name)"
+    "english": "limonite / iron hydroxide ore (mineral, medicine)"
   },
   {
     "tangut": "𗘼𗚂",
@@ -22592,7 +22592,7 @@
   {
     "tangut": "𗙊𗉺",
     "chinese": "硇砂（矿物）（药名）",
-    "english": "sal ammoniac (mineral) (medicine name)"
+    "english": "sal ammoniac (ammonium chloride; mineral, medicine)"
   },
   {
     "tangut": "𗙊𗉺𗋽",
@@ -22767,7 +22767,7 @@
   {
     "tangut": "𗙑𗨙",
     "chinese": "受气（星命）",
-    "english": "aura (astrology)"
+    "english": "receiving qi / embryonic qi phase (astrology)"
   },
   {
     "tangut": "𗙑𗱏𗌡𗍋",
@@ -22797,7 +22797,7 @@
   {
     "tangut": "𗙑𘚢",
     "chinese": "气轮（星命）",
-    "english": "gas wheel (astrology)"
+    "english": "qi cycle wheel (astrology)"
   },
   {
     "tangut": "𗙑𘚶",
@@ -22912,7 +22912,7 @@
   {
     "tangut": "𗙤𗓽",
     "chinese": "槟榔（药名）（植物）",
-    "english": "areca nut (medicine name) (plant)"
+    "english": "areca nut / betel nut (Areca catechu; medicinal herb, plant)"
   },
   {
     "tangut": "𗙧𗿰",
@@ -23162,12 +23162,12 @@
   {
     "tangut": "𗙼𗶃𘕘",
     "chinese": "预知子（植物）果实（药名）",
-    "english": "precious seed (plant) fruit (medicine name)"
+    "english": "akebia fruit (Akebia quinata; medicinal herb, plant)"
   },
   {
     "tangut": "𗙼𘝾𗕌",
     "chinese": "郁李仁（植物）种子（药名）",
-    "english": "yuliren (plant) seeds (medicine name)"
+    "english": "dwarf flowering cherry seed / bush cherry pit (Prunus japonica; medicinal herb, plant)"
   },
   {
     "tangut": "𗙽𘅞",
@@ -23202,7 +23202,7 @@
   {
     "tangut": "𗚂𗒅",
     "chinese": "橡实（橡子）（药名）",
-    "english": "acorn (acorn) (medicine name)"
+    "english": "acorn (Quercus; medicinal herb, plant)"
   },
   {
     "tangut": "𗚂𗕸",
@@ -23222,7 +23222,7 @@
   {
     "tangut": "𗚂𗶃",
     "chinese": "松脂（树脂）（药名）",
-    "english": "turpentine (resin) (medicine name)"
+    "english": "pine resin (plant resin, medicine)"
   },
   {
     "tangut": "𗚂𘈫𗓷",
@@ -24047,7 +24047,7 @@
   {
     "tangut": "𗛹𗤰",
     "chinese": "苍术（药名）（植物）",
-    "english": "atractylodes (medicine name) (plant)"
+    "english": "swordlike atractylodes rhizome (Atractylodes lancea; medicinal herb, plant)"
   },
   {
     "tangut": "𗛹𗰹",
@@ -24102,7 +24102,7 @@
   {
     "tangut": "𗜀𗺉",
     "chinese": "椒根（药名）（植物）",
-    "english": "pepper root (medicine name) (plant)"
+    "english": "prickly ash root / pepper root (Zanthoxylum; medicinal herb, plant)"
   },
   {
     "tangut": "𗜀𘊐𗉔",
@@ -24302,7 +24302,7 @@
   {
     "tangut": "𗜐𗎭",
     "chinese": "火宫（星命）",
-    "english": "fire palace (astrology)"
+    "english": "fire sign / fire house (astrology)"
   },
   {
     "tangut": "𗜐𗏅",
@@ -24482,7 +24482,7 @@
   {
     "tangut": "𗜓𗐐",
     "chinese": "麝香动物（药名）",
-    "english": "musk (medicine name)"
+    "english": "musk (Moschus; medicine)"
   },
   {
     "tangut": "𗜓𗘼",
@@ -24537,7 +24537,7 @@
   {
     "tangut": "𗜓𘈡",
     "chinese": "蝉壳（蝉蜕）（药名）",
-    "english": "cicada shell (cicada slough) (medicine name)"
+    "english": "cicada slough / cast-off cicada shell (Cryptotympana pustulata; medicine)"
   },
   {
     "tangut": "𗜓𘓖",
@@ -24732,12 +24732,12 @@
   {
     "tangut": "𗜫𗸹",
     "chinese": "细辛（药名）（植物）",
-    "english": "asarum (medicine name) (plant)"
+    "english": "wild ginger / asarum herb (Asarum sieboldii; medicinal herb, plant)"
   },
   {
     "tangut": "𗜫𗽕",
     "chinese": "犀角（犀牛角）（药名）",
-    "english": "rhino horn (rhino horn) (medicine name)"
+    "english": "rhinoceros horn (medicine)"
   },
   {
     "tangut": "𗜫𘊐",
@@ -25142,7 +25142,7 @@
   {
     "tangut": "𗝠𗋔",
     "chinese": "甘草（药名）（植物）",
-    "english": "licorice (medicine name) (plant)"
+    "english": "licorice root (Glycyrrhiza uralensis; medicinal herb, plant)"
   },
   {
     "tangut": "𗝠𗌿",
@@ -25167,7 +25167,7 @@
   {
     "tangut": "𗝠𗎭",
     "chinese": "木宫（星命）",
-    "english": "Wood Palace (astrology)"
+    "english": "wood sign / wood house (astrology)"
   },
   {
     "tangut": "𗝠𗏫",
@@ -25497,7 +25497,7 @@
   {
     "tangut": "𗝷𗛉",
     "chinese": "枸杞（药名）（植物）",
-    "english": "wolfberry (medicine name) (plant)"
+    "english": "Chinese wolfberry / goji (Lycium barbarum; medicinal herb, plant)"
   },
   {
     "tangut": "𗝸𗈷",
@@ -25562,7 +25562,7 @@
   {
     "tangut": "𗝿𗉖𘕘",
     "chinese": "车前子（药名）（植物）",
-    "english": "psyllium (medicine name) (plant)"
+    "english": "plantain seed / psyllium seed (Plantago asiatica; medicinal herb, plant)"
   },
   {
     "tangut": "𗝿𗐱𗤛",
@@ -25767,7 +25767,7 @@
   {
     "tangut": "𗞔𗐐",
     "chinese": "麝香动物（药名）",
-    "english": "musk (medicine name)"
+    "english": "musk (Moschus; medicine)"
   },
   {
     "tangut": "𗞔𗝠",
@@ -25797,7 +25797,7 @@
   {
     "tangut": "𗞔𘇇𗅷",
     "chinese": "象牙（药名）",
-    "english": "ivory (medicine name)"
+    "english": "ivory / elephant tusk (medicine)"
   },
   {
     "tangut": "𗞔𘐂",
@@ -25957,7 +25957,7 @@
   {
     "tangut": "𗞠𗕌",
     "chinese": "杏仁（植物）种子（药名）",
-    "english": "almond (plant) seeds (medicine name)"
+    "english": "apricot kernel (Prunus armeniaca; medicinal herb, plant)"
   },
   {
     "tangut": "𗞠𗘩",
@@ -26197,12 +26197,12 @@
   {
     "tangut": "𗟄𗫴𘁝",
     "chinese": "松子仁（植物）种子（药名）",
-    "english": "pine nut seed (plant) seed (medicine name)"
+    "english": "pine nut kernel (Pinus koraiensis; medicinal herb, plant)"
   },
   {
     "tangut": "𗟄𘙔",
     "chinese": "松胶（树脂）（药名）",
-    "english": "loose gum (resin) (medicine name)"
+    "english": "pine resin / pine gum (plant resin, medicine)"
   },
   {
     "tangut": "𗟅𗜚",
@@ -26322,12 +26322,12 @@
   {
     "tangut": "𗟓𗏆",
     "chinese": "胆矾（矿物）（药名）",
-    "english": "bile alum (mineral) (medicine name)"
+    "english": "chalcanthite / blue vitriol (copper sulfate; mineral, medicine)"
   },
   {
     "tangut": "𗟓𗨝",
     "chinese": "丹参（药名）（植物）",
-    "english": "salvia miltiorrhiza (medicine name) (plant)"
+    "english": "red sage root / danshen (Salvia miltiorrhiza; medicinal herb, plant)"
   },
   {
     "tangut": "𗟓𗭴",
@@ -27012,7 +27012,7 @@
   {
     "tangut": "𗟶𘆝",
     "chinese": "禄马（星命）",
-    "english": "luma (astrology)"
+    "english": "Emolument and Post-Horse stars (auspicious wealth and career stars; astrology)"
   },
   {
     "tangut": "𗟶𘔮",
@@ -27072,7 +27072,7 @@
   {
     "tangut": "𗠁𗐐",
     "chinese": "木香（药名）（植物）",
-    "english": "muxiang (medicine name) (plant)"
+    "english": "costus root / aucklandia root (Aucklandia lappa; medicinal herb, plant)"
   },
   {
     "tangut": "𗠁𗤓",
@@ -27672,7 +27672,7 @@
   {
     "tangut": "𗠵𘒂",
     "chinese": "半夏（药名）（植物）",
-    "english": "pinellia (medicine name) (plant)"
+    "english": "pinellia tuber (Pinellia ternata; medicinal herb, plant)"
   },
   {
     "tangut": "𗠵𘓐",
@@ -28017,7 +28017,7 @@
   {
     "tangut": "𗡝𗑌",
     "chinese": "桔梗（药名）（植物）",
-    "english": "platycodon grandiflorum (medicine name) (plant)"
+    "english": "balloon flower root / platycodon root (Platycodon grandiflorus; medicinal herb, plant)"
   },
   {
     "tangut": "𗡝𗑙",
@@ -28662,7 +28662,7 @@
   {
     "tangut": "𗢀𗤕𗕌",
     "chinese": "酸枣仁（植物）种子（药名）",
-    "english": "jujube seed (plant) seed (medicine name)"
+    "english": "spiny jujube seed (Ziziphus jujuba var. spinosa; medicinal herb, plant)"
   },
   {
     "tangut": "𗢀𗭵",
@@ -28692,7 +28692,7 @@
   {
     "tangut": "𗢂𗚙𗫴",
     "chinese": "梧桐子（植物）种子（药名）",
-    "english": "sycamore seeds (plant) (medicine name)"
+    "english": "Chinese parasol tree seed (Firmiana simplex; medicinal herb, plant)"
   },
   {
     "tangut": "𗢃𗋪",
@@ -29102,7 +29102,7 @@
   {
     "tangut": "𗢪𗓽",
     "chinese": "槟榔（药名）（植物）",
-    "english": "areca nut (medicine name) (plant)"
+    "english": "areca nut / betel nut (Areca catechu; medicinal herb, plant)"
   },
   {
     "tangut": "𗢪𗠣",
@@ -29117,7 +29117,7 @@
   {
     "tangut": "𗢪𗨩",
     "chinese": "荜茇（药名）（植物）",
-    "english": "longan (medicine name) (plant)"
+    "english": "long pepper (Piper longum; medicinal herb, plant)"
   },
   {
     "tangut": "𗢪𗬐𘊴",
@@ -29137,12 +29137,12 @@
   {
     "tangut": "𗢪𗺁",
     "chinese": "萆薢（药名）（植物）",
-    "english": "(medicine name) (plant)"
+    "english": "tokoro yam rhizome (Dioscorea tokoro; medicinal herb, plant)"
   },
   {
     "tangut": "𗢪𗺉𗫲",
     "chinese": "荜澄茄（药名）（植物）",
-    "english": "cubea (medicine name) (plant)"
+    "english": "cubeb pepper / litsea fruit (Piper cubeba; medicinal herb, plant)"
   },
   {
     "tangut": "𗢪𘄊",
@@ -29167,12 +29167,12 @@
   {
     "tangut": "𗢪𘔜𗫲",
     "chinese": "荜澄茄（药名）（植物）",
-    "english": "cubea (medicine name) (plant)"
+    "english": "cubeb pepper / litsea fruit (Piper cubeba; medicinal herb, plant)"
   },
   {
     "tangut": "𗢪𘜑",
     "chinese": "荜茇（药名）（植物）",
-    "english": "longan (medicine name) (plant)"
+    "english": "long pepper (Piper longum; medicinal herb, plant)"
   },
   {
     "tangut": "𗢪𘞐𗗧",
@@ -30092,7 +30092,7 @@
   {
     "tangut": "𗣛𗸹",
     "chinese": "钩细（器名）",
-    "english": "hook thin (utensil name)"
+    "english": "fine iron hook / small hook implement (utensil)"
   },
   {
     "tangut": "𗣛𗺉𗑪",
@@ -30247,7 +30247,7 @@
   {
     "tangut": "𗣩𗕌",
     "chinese": "桃仁（植物）种子（药名）",
-    "english": "peach kernel (plant) seed (medicine name)"
+    "english": "peach kernel (Prunus persica; medicinal herb, plant)"
   },
   {
     "tangut": "𗣩𗤩",
@@ -30322,7 +30322,7 @@
   {
     "tangut": "𗣭𗉣",
     "chinese": "秦皮（药名）（植物）",
-    "english": "qinpi (medicine name) (plant)"
+    "english": "ash bark / fraxinus bark (Fraxinus rhynchophylla; medicinal herb, plant)"
   },
   {
     "tangut": "𗣭𗐪𘓖",
@@ -30347,7 +30347,7 @@
   {
     "tangut": "𗣭𗟻",
     "chinese": "秦皮（药名）（植物）",
-    "english": "qinpi (medicine name) (plant)"
+    "english": "ash bark / fraxinus bark (Fraxinus rhynchophylla; medicinal herb, plant)"
   },
   {
     "tangut": "𗣭𗡔𘄿",
@@ -30527,7 +30527,7 @@
   {
     "tangut": "𗣵𗕸",
     "chinese": "虻虫动物（药名）",
-    "english": "insects (medicine name)"
+    "english": "gadfly / horsefly (Tabanus; medicine)"
   },
   {
     "tangut": "𗣶𗸱",
@@ -30912,7 +30912,7 @@
   {
     "tangut": "𗤁𗅃",
     "chinese": "六旬（星命）",
-    "english": "sixty (astrology)"
+    "english": "six ten-day periods; the six xun of the sexagenary cycle (astrology)"
   },
   {
     "tangut": "𗤁𗍬",
@@ -30992,7 +30992,7 @@
   {
     "tangut": "𗤁𗦁",
     "chinese": "六害（星命）",
-    "english": "Six Harms (astrology)"
+    "english": "Six Harms (six mutually harmful pairs of Earthly Branches; astrology)"
   },
   {
     "tangut": "𗤁𗧯",
@@ -31537,7 +31537,7 @@
   {
     "tangut": "𗤛𘋻",
     "chinese": "钟乳（矿物）（药名）",
-    "english": "stalactite (mineral) (medicine name)"
+    "english": "stalactite (calcium carbonate; mineral, medicine)"
   },
   {
     "tangut": "𗤛𘑗",
@@ -31572,7 +31572,7 @@
   {
     "tangut": "𗤡𗫔𗕌",
     "chinese": "薏苡仁（植物）种子（药名）",
-    "english": "coix seed (plant) seed (medicine name)"
+    "english": "Job's tears / coix seed (Coix lacryma-jobi; medicinal herb, plant)"
   },
   {
     "tangut": "𗤡𗺁𗥑",
@@ -31727,7 +31727,7 @@
   {
     "tangut": "𗤨𗎭",
     "chinese": "弱宫（星命）",
-    "english": "weak palace (astrology)"
+    "english": "weak house (astrology)"
   },
   {
     "tangut": "𗤨𗏑",
@@ -31807,7 +31807,7 @@
   {
     "tangut": "𗤩𗔨𗺉",
     "chinese": "远志根（植物）根茎（药名）",
-    "english": "polygalae root (plant) rhizome (medicine name)"
+    "english": "polygala root (Polygala tenuifolia; medicinal herb, plant)"
   },
   {
     "tangut": "𗤩𗕸",
@@ -31842,7 +31842,7 @@
   {
     "tangut": "𗤩𗟤",
     "chinese": "远志（药名）（植物）",
-    "english": "yuanzhi (medicine name) (plant)"
+    "english": "polygala root / thinleaf milkwort (Polygala tenuifolia; medicinal herb, plant)"
   },
   {
     "tangut": "𗤩𗪂",
@@ -31867,7 +31867,7 @@
   {
     "tangut": "𗤩𗶃",
     "chinese": "远志（药名）（植物）",
-    "english": "yuanzhi (medicine name) (plant)"
+    "english": "polygala root / thinleaf milkwort (Polygala tenuifolia; medicinal herb, plant)"
   },
   {
     "tangut": "𗤩𗷌𘋻",
@@ -32027,7 +32027,7 @@
   {
     "tangut": "𗤭𗉺",
     "chinese": "云砂（矿物）（药名）",
-    "english": "cloud sand (mineral) (medicine name)"
+    "english": "yellowish-white mica / yunsha (mineral, medicine)"
   },
   {
     "tangut": "𗤭𗞡",
@@ -32047,12 +32047,12 @@
   {
     "tangut": "𗤭𗷭",
     "chinese": "郁金（药名）（植物）",
-    "english": "tulip (medicine name) (plant)"
+    "english": "curcuma root / turmeric tuber (Curcuma wenyujin; medicinal herb, plant)"
   },
   {
     "tangut": "𗤭𘂯",
     "chinese": "云母（矿物）（药名）",
-    "english": "mica (mineral) (medicine name)"
+    "english": "mica (mineral, medicine)"
   },
   {
     "tangut": "𗤭𘏸",
@@ -32662,7 +32662,7 @@
   {
     "tangut": "𗤷𗎭",
     "chinese": "命宫（星命）",
-    "english": "life palace (astrology)"
+    "english": "House of Life / ascendant house (astrology)"
   },
   {
     "tangut": "𗤷𗕡",
@@ -32962,7 +32962,7 @@
   {
     "tangut": "𗤾𘈎𗎭",
     "chinese": "兄弟宫（星命）",
-    "english": "brother palace (astrology)"
+    "english": "House of Siblings (astrology)"
   },
   {
     "tangut": "𗤾𘒇",
@@ -33097,7 +33097,7 @@
   {
     "tangut": "𗥃𗞁",
     "chinese": "四柱（星命）",
-    "english": "four pillars (astrology)"
+    "english": "Four Pillars of Destiny (year, month, day, and hour; astrology)"
   },
   {
     "tangut": "𗥃𗡞",
@@ -33452,7 +33452,7 @@
   {
     "tangut": "𗥑𗨝",
     "chinese": "茯神（药名）（植物）",
-    "english": "fushen (medicine name) (plant)"
+    "english": "poria with hostwood / fushen (Wolfiporia extensa; medicinal herb)"
   },
   {
     "tangut": "𗥑𗫔𗉔",
@@ -33542,7 +33542,7 @@
   {
     "tangut": "𗥑𘍑",
     "chinese": "茯苓（药名）（植物）",
-    "english": "poria cocos (medicine name) (plant)"
+    "english": "poria / Tuckahoe fungus (Wolfiporia extensa; medicinal herb)"
   },
   {
     "tangut": "𗥑𘍨",
@@ -33557,7 +33557,7 @@
   {
     "tangut": "𗥑𘕘",
     "chinese": "大附子（药名）（植物）",
-    "english": "big aconite (medicine name) (plant)"
+    "english": "large aconite daughter root (Aconitum carmichaelii; medicinal herb, plant)"
   },
   {
     "tangut": "𗥑𘕘𗣆",
@@ -33567,7 +33567,7 @@
   {
     "tangut": "𗥑𘟀",
     "chinese": "茯苓（药名）（植物）",
-    "english": "poria cocos (medicine name) (plant)"
+    "english": "poria / Tuckahoe fungus (Wolfiporia extensa; medicinal herb)"
   },
   {
     "tangut": "𗥑𘟙",
@@ -34702,7 +34702,7 @@
   {
     "tangut": "𗥻𗅻𘄊",
     "chinese": "白蒺藜（药名）（植物）",
-    "english": "tribulus terrestris (medicine name) (plant)"
+    "english": "caltrop fruit / puncture vine fruit (Tribulus terrestris; medicinal herb, plant)"
   },
   {
     "tangut": "𗥻𗇊",
@@ -34722,7 +34722,7 @@
   {
     "tangut": "𗥻𗌵𗯒",
     "chinese": "白僵蚕动物（药名）",
-    "english": "white stiff silkworm animal (medicine name)"
+    "english": "stiff silkworm (Bombyx batryticatus; medicine)"
   },
   {
     "tangut": "𗥻𗒯",
@@ -34732,22 +34732,22 @@
   {
     "tangut": "𗥻𗤰",
     "chinese": "白术（药名）（植物）",
-    "english": "atractylodes (medicine name) (plant)"
+    "english": "white atractylodes rhizome (Atractylodes macrocephala; medicinal herb, plant)"
   },
   {
     "tangut": "𗥻𗥑𘍑",
     "chinese": "白茯苓（药名）（植物）",
-    "english": "poria alba (medicine name) (plant)"
+    "english": "white poria / Tuckahoe fungus (Wolfiporia extensa; medicinal herb)"
   },
   {
     "tangut": "𗥻𗥑𘕘",
     "chinese": "白附子（药名）（植物）",
-    "english": "white aconite (medicine name) (plant)"
+    "english": "typhonium tuber / white aconite (Typhonium giganteum; medicinal herb, plant)"
   },
   {
     "tangut": "𗥻𗨍𗵆",
     "chinese": "白花蛇动物（药名）",
-    "english": "white flower snake animal (medicine name)"
+    "english": "long-nosed pit viper / agkistrodon (Deinagkistrodon acutus; medicine)"
   },
   {
     "tangut": "𗥻𗩇𗸹",
@@ -34757,7 +34757,7 @@
   {
     "tangut": "𗥻𗫍𗟤",
     "chinese": "白石脂（矿物）（药名）",
-    "english": "halloysite (white kaolin clay, mineral) (medicine name)"
+    "english": "white halloysite clay / kaolin (mineral, medicine)"
   },
   {
     "tangut": "𗥻𗫍𗶃",
@@ -34767,7 +34767,7 @@
   {
     "tangut": "𗥻𗫲𗒫",
     "chinese": "白牵牛（药名）（植物）",
-    "english": "white morning glory (medicine name) (plant)"
+    "english": "white morning glory seed / pharbitis seed (Ipomoea nil; medicinal herb, plant)"
   },
   {
     "tangut": "𗥻𗳷",
@@ -34787,22 +34787,22 @@
   {
     "tangut": "𗥻𗶃",
     "chinese": "白芷（药名）（植物）",
-    "english": "angelica dahurica (medicine name) (plant)"
+    "english": "dahurian angelica root (Angelica dahurica; medicinal herb, plant)"
   },
   {
     "tangut": "𗥻𗸅",
     "chinese": "白术（药名）（植物）",
-    "english": "atractylodes (medicine name) (plant)"
+    "english": "white atractylodes rhizome (Atractylodes macrocephala; medicinal herb, plant)"
   },
   {
     "tangut": "𗥻𗾥𗉣",
     "chinese": "白鲜皮（药名）（植物）",
-    "english": "dittany root bark (Dictamnus dasycarpus, medicine name) (plant)"
+    "english": "dittany root bark (Dictamnus dasycarpus; medicinal herb, plant)"
   },
   {
     "tangut": "𗥻𘃣",
     "chinese": "白薇（药名）（植物）",
-    "english": "baiwei (medicine name) (plant)"
+    "english": "swallowwort root (Cynanchum atratum; medicinal herb, plant)"
   },
   {
     "tangut": "𗥻𘅧",
@@ -34812,7 +34812,7 @@
   {
     "tangut": "𗥻𘍑",
     "chinese": "白莲（药名）（植物）",
-    "english": "white lotus (medicine name) (plant)"
+    "english": "white lotus (Nelumbo nucifera; medicinal herb, plant)"
   },
   {
     "tangut": "𗥻𘒘",
@@ -34827,7 +34827,7 @@
   {
     "tangut": "𗥻𘔺",
     "chinese": "白芨（药名）（植物）",
-    "english": "bletilla (medicine name) (plant)"
+    "english": "bletilla tuber / hyacinth orchid tuber (Bletilla striata; medicinal herb, plant)"
   },
   {
     "tangut": "𗥼𗁀",
@@ -34882,7 +34882,7 @@
   {
     "tangut": "𗥼𘃣",
     "chinese": "阿魏（药名）",
-    "english": "feray (drug name)"
+    "english": "asafoetida (Ferula assa-foetida; medicinal herb, plant)"
   },
   {
     "tangut": "𗥼𘊸",
@@ -34997,7 +34997,7 @@
   {
     "tangut": "𗦃𗐐",
     "chinese": "茴香（药名）（植物）",
-    "english": "fennel (medicine name) (plant)"
+    "english": "fennel fruit (Foeniculum vulgare; medicinal herb, plant)"
   },
   {
     "tangut": "𗦃𗑁",
@@ -35392,12 +35392,12 @@
   {
     "tangut": "𗦗𗎭",
     "chinese": "阳宫（星命）",
-    "english": "yanggong (astrology)"
+    "english": "yang house / masculine zodiac sign (astrology)"
   },
   {
     "tangut": "𗦗𗦮𗼽",
     "chinese": "桑螵蛸动物（药名）",
-    "english": "mulberry octopus (medicine name)"
+    "english": "mantis egg-case / ootheca (Tenodera sinensis; medicine)"
   },
   {
     "tangut": "𗦗𗰦",
@@ -36127,7 +36127,7 @@
   {
     "tangut": "𗦿𗓽",
     "chinese": "薜萝（药名）（植物）",
-    "english": "dill (medicine name) (plant)"
+    "english": "creeping fig and old man's beard (Ficus pumila; medicinal herb, plant)"
   },
   {
     "tangut": "𗦿𗔅",
@@ -36147,7 +36147,7 @@
   {
     "tangut": "𗦿𗶡",
     "chinese": "壁虎动物（药名）",
-    "english": "gecko animal (medicine name)"
+    "english": "gecko (Gekko swinhonis; medicine)"
   },
   {
     "tangut": "𗧀𗹬",
@@ -36352,7 +36352,7 @@
   {
     "tangut": "𗧔𗭮",
     "chinese": "鹿茸（鹿角）（药名）",
-    "english": "antler (antler) (medicine name)"
+    "english": "deer velvet antler (Cervus nippon; medicine)"
   },
   {
     "tangut": "𗧔𗿿",
@@ -36667,7 +36667,7 @@
   {
     "tangut": "𗧪𘂯",
     "chinese": "贝母（药名）（植物）",
-    "english": "fritillaria (medicine name) (plant)"
+    "english": "fritillary bulb (Fritillaria cirrhosa; medicinal herb, plant)"
   },
   {
     "tangut": "𗧪𘈻",
@@ -36692,7 +36692,7 @@
   {
     "tangut": "𗧰𗐺𗌃",
     "chinese": "天门冬（药名）（植物）",
-    "english": "Chinese asparagus root (Asparagus cochinchinensis, medicine name) (plant)"
+    "english": "Chinese asparagus root (Asparagus cochinchinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𗧰𗺆",
@@ -36802,7 +36802,7 @@
   {
     "tangut": "𗧹𗵫",
     "chinese": "灾星（星命）",
-    "english": "calamity (astrology)"
+    "english": "calamity star / malefic star (astrology)"
   },
   {
     "tangut": "𗧹𗷰",
@@ -36927,7 +36927,7 @@
   {
     "tangut": "𗨁𗎭",
     "chinese": "强宫（星命）",
-    "english": "strong palace (astrology)"
+    "english": "strong house (astrology)"
   },
   {
     "tangut": "𗨁𗏣",
@@ -37012,7 +37012,7 @@
   {
     "tangut": "𗨁𗫁𗎭",
     "chinese": "高强宫（星命）",
-    "english": "gaoqiang palace (astrology)"
+    "english": "exalted strong house / angular house of prominence (astrology)"
   },
   {
     "tangut": "𗨁𗫻",
@@ -37122,7 +37122,7 @@
   {
     "tangut": "𗨁𘏐𗎭",
     "chinese": "高强宫（星命）",
-    "english": "gaoqiang palace (astrology)"
+    "english": "exalted strong house / angular house of prominence (astrology)"
   },
   {
     "tangut": "𗨁𘐡",
@@ -37307,7 +37307,7 @@
   {
     "tangut": "𗨍𘋻𗫍",
     "chinese": "花乳石（矿物）（药名）",
-    "english": "flower lactite (mineral) (medicine name)"
+    "english": "ophicalcite / dolomitic marble (mineral, medicine)"
   },
   {
     "tangut": "𗨐𗔄",
@@ -37467,7 +37467,7 @@
   {
     "tangut": "𗨝𘓣",
     "chinese": "升麻（药名）（植物）",
-    "english": "cohosh (medicine name) (plant)"
+    "english": "bugbane rhizome / cimicifuga (Actaea heracleifolia; medicinal herb, plant)"
   },
   {
     "tangut": "𗨝𘛽",
@@ -37597,7 +37597,7 @@
   {
     "tangut": "𗨩𘒂",
     "chinese": "半夏（药名）（植物）",
-    "english": "pinellia (medicine name) (plant)"
+    "english": "pinellia tuber (Pinellia ternata; medicinal herb, plant)"
   },
   {
     "tangut": "𗨩𘒂𗯰",
@@ -37927,7 +37927,7 @@
   {
     "tangut": "𗩇𘐾",
     "chinese": "文蛤动物（药名）",
-    "english": "clams (medicine name)"
+    "english": "Asiatic hard clam shell (Meretrix meretrix; medicine)"
   },
   {
     "tangut": "𗩇𘓖",
@@ -38172,7 +38172,7 @@
   {
     "tangut": "𗩙𘋅𗫍",
     "chinese": "菩萨石（矿物）（药名）",
-    "english": "bodhisattva stone, quartz crystal (mineral; medicine)"
+    "english": "bodhisattva stone / quartz crystal (mineral, medicine)"
   },
   {
     "tangut": "𗩙𘎫",
@@ -38187,7 +38187,7 @@
   {
     "tangut": "𗩙𘔘",
     "chinese": "蒲黄（药名）（植物）",
-    "english": "puhuang (medicine name) (plant)"
+    "english": "cattail pollen (Typha angustifolia; medicinal herb, plant)"
   },
   {
     "tangut": "𗩚𗁁",
@@ -38622,7 +38622,7 @@
   {
     "tangut": "𗩴𗵫",
     "chinese": "善星（星命）",
-    "english": "good star (astrology)"
+    "english": "benefic star (astrology)"
   },
   {
     "tangut": "𗩴𗸦",
@@ -38682,7 +38682,7 @@
   {
     "tangut": "𗩴𘊄𗵫",
     "chinese": "吉凶星（星命）",
-    "english": "good or bad star (astrology)"
+    "english": "benefic and malefic stars (astrology)"
   },
   {
     "tangut": "𗩴𘒣",
@@ -39497,7 +39497,7 @@
   {
     "tangut": "𗪟𗦳",
     "chinese": "始主（星命）",
-    "english": "founder (astrology)"
+    "english": "initial ruler / ruling planet of early life (astrology)"
   },
   {
     "tangut": "𗪟𘃪",
@@ -39572,7 +39572,7 @@
   {
     "tangut": "𗪦𗪨",
     "chinese": "斑蝥动物（药名）",
-    "english": "cantharidan (medicine name)"
+    "english": "blister beetle / Spanish fly (Mylabris phalerata; medicine)"
   },
   {
     "tangut": "𗪦𗭴",
@@ -39582,7 +39582,7 @@
   {
     "tangut": "𗪦𘎫",
     "chinese": "川巴戟（药名）（植物）",
-    "english": "chuan halberd (medicine name) (plant)"
+    "english": "Sichuan morinda root (Morinda officinalis; medicinal herb, plant)"
   },
   {
     "tangut": "𗪦𘜳𘏸",
@@ -39712,7 +39712,7 @@
   {
     "tangut": "𗪰𗦉𗎭",
     "chinese": "妻妾宫（星命）",
-    "english": "concubine palace (astrology)"
+    "english": "House of Wife and Concubines (astrology)"
   },
   {
     "tangut": "𗪰𗦉𗕪𘄄",
@@ -39962,7 +39962,7 @@
   {
     "tangut": "𗫁𗎭",
     "chinese": "高强宫（星命）",
-    "english": "gaoqiang palace (astrology)"
+    "english": "exalted strong house / angular house of prominence (astrology)"
   },
   {
     "tangut": "𗫁𗑾",
@@ -40197,12 +40197,12 @@
   {
     "tangut": "𗫍𗓰𗏹",
     "chinese": "石楠叶（药名）（植物）",
-    "english": "heather leaf (medicine name) (plant)"
+    "english": "Chinese photinia leaf (Photinia serratifolia; medicinal herb, plant)"
   },
   {
     "tangut": "𗫍𗣛",
     "chinese": "石膏（矿物）（药名）",
-    "english": "gypsum (mineral) (medicine name)"
+    "english": "gypsum (calcium sulfate; mineral, medicine)"
   },
   {
     "tangut": "𗫍𗤭",
@@ -40222,7 +40222,7 @@
   {
     "tangut": "𗫍𗴋𗘺",
     "chinese": "石决明动物（药名）",
-    "english": "abalone shell (Haliotis, medicine name)"
+    "english": "abalone shell (Haliotis; medicine)"
   },
   {
     "tangut": "𗫍𗶡",
@@ -40232,12 +40232,12 @@
   {
     "tangut": "𗫍𗷉",
     "chinese": "石蛇动物（药名）",
-    "english": "stone snake animal (medicine name)"
+    "english": "fossilized coiled worm shell / stone snake (Vermetidae; medicine)"
   },
   {
     "tangut": "𗫍𗺹",
     "chinese": "石灰（矿物）（药名）",
-    "english": "lime (mineral) (medicine name)"
+    "english": "quicklime / lime (calcium oxide; mineral, medicine)"
   },
   {
     "tangut": "𗫍𗽭",
@@ -40247,7 +40247,7 @@
   {
     "tangut": "𗫍𘁂𘕘",
     "chinese": "石燕子（矿物）（药名）",
-    "english": "stone swallow (mineral) (medicine name)"
+    "english": "fossilized brachiopod / stone swallow (Cyrtospirifer; mineral, medicine)"
   },
   {
     "tangut": "𗫍𘄀𗨍",
@@ -40282,7 +40282,7 @@
   {
     "tangut": "𗫍𘜲𗙼",
     "chinese": "食茱萸（药名）（植物）",
-    "english": "edible dogwood (medicine name) (plant)"
+    "english": "ailanthus-like prickly ash (Zanthoxylum ailanthoides; medicinal herb, plant)"
   },
   {
     "tangut": "𗫎𗌏",
@@ -40317,7 +40317,7 @@
   {
     "tangut": "𗫐𗐐",
     "chinese": "苏香（药名）（植物）",
-    "english": "suxiang (medicine name) (plant)"
+    "english": "storax / fragrant perilla (suxiang; medicinal herb, plant)"
   },
   {
     "tangut": "𗫐𗪉",
@@ -40422,7 +40422,7 @@
   {
     "tangut": "𗫔𗠁𗑰𘞐",
     "chinese": "益母草（益母菜蔬）（药名）（植物）",
-    "english": "motherwort (motherwort vegetable) (medicine name) (plant)"
+    "english": "Chinese motherwort (Leonurus japonicus; medicinal herb, plant)"
   },
   {
     "tangut": "𗫔𗢸",
@@ -40452,7 +40452,7 @@
   {
     "tangut": "𗫔𗶃",
     "chinese": "益智（药名）（植物）",
-    "english": "yizhi (medicine name) (plant)"
+    "english": "sharp-leaf galangal / black cardamom (Alpinia oxyphylla; medicinal herb, plant)"
   },
   {
     "tangut": "𗫔𗸟",
@@ -40807,12 +40807,12 @@
   {
     "tangut": "𗫲𗒫",
     "chinese": "白牵牛（药名）（植物）",
-    "english": "white morning glory (medicine name) (plant)"
+    "english": "white morning glory seed / pharbitis seed (Ipomoea nil; medicinal herb, plant)"
   },
   {
     "tangut": "𗫲𗒫𘕘",
     "chinese": "牵牛子（药名）",
-    "english": "morning glory (medicine name)"
+    "english": "morning glory seed / pharbitis seed (Ipomoea nil; medicine)"
   },
   {
     "tangut": "𗫲𗙴",
@@ -40822,7 +40822,7 @@
   {
     "tangut": "𗫲𗞖",
     "chinese": "清风（药名）（植物）",
-    "english": "qingfeng (medicine name) (plant)"
+    "english": "orientvine stem / qingfengteng (Sinomenium acutum; medicinal herb, plant)"
   },
   {
     "tangut": "𗫲𗠚𗥑",
@@ -40832,7 +40832,7 @@
   {
     "tangut": "𗫲𗥑",
     "chinese": "轻粉（矿物）（药名）",
-    "english": "light powder (mineral) (medicine name)"
+    "english": "calomel (mercurous chloride; mineral, medicine)"
   },
   {
     "tangut": "𗫲𗴀",
@@ -40847,7 +40847,7 @@
   {
     "tangut": "𗫲𘂆",
     "chinese": "檠子（器名）",
-    "english": "tetsuko (utensil name)"
+    "english": "lampstand / wooden frame (utensil)"
   },
   {
     "tangut": "𗫲𘎢",
@@ -40862,7 +40862,7 @@
   {
     "tangut": "𗫲𘕘",
     "chinese": "茄子菜名音檠子（器名）",
-    "english": "eggplant (vegetable); also transcribes qingzi (lampstand/frame, utensil name)"
+    "english": "eggplant (vegetable); also transcribes lampstand / wooden frame (utensil)"
   },
   {
     "tangut": "𗫴𗂆",
@@ -40897,7 +40897,7 @@
   {
     "tangut": "𗫴𘁝",
     "chinese": "松子仁（植物）种子（药名）",
-    "english": "pine nut seed (plant) seed (medicine name)"
+    "english": "pine nut kernel (Pinus koraiensis; medicinal herb, plant)"
   },
   {
     "tangut": "𗫴𘑸",
@@ -42692,7 +42692,7 @@
   {
     "tangut": "𗭴𘔺𗫍",
     "chinese": "阳起石（矿物）（药名）",
-    "english": "actinolite (mineral) (medicine name)"
+    "english": "actinolite (mineral, medicine)"
   },
   {
     "tangut": "𗭴𘕘",
@@ -42727,7 +42727,7 @@
   {
     "tangut": "𗭸𗩙𗷭",
     "chinese": "百部根（植物）根茎（药名）",
-    "english": "baibu root (plant) rhizome (medicine name)"
+    "english": "stemona root (Stemona sessilifolia; medicinal herb, plant)"
   },
   {
     "tangut": "𗭸𘃒",
@@ -42742,7 +42742,7 @@
   {
     "tangut": "𗭸𘐾",
     "chinese": "蚌蛤动物（药名）",
-    "english": "clam animals (medicine name)"
+    "english": "freshwater mussel and clam (medicine)"
   },
   {
     "tangut": "𗭸𘑌",
@@ -43582,7 +43582,7 @@
   {
     "tangut": "𗯒𗆉",
     "chinese": "皂角（药名）（植物）",
-    "english": "saponin (medicine name) (plant)"
+    "english": "Chinese honeylocust pod (Gleditsia sinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𗯒𗊡",
@@ -43897,7 +43897,7 @@
   {
     "tangut": "𗯴𗏆",
     "chinese": "菊花（药名）（植物）",
-    "english": "chrysanthemum (medicine name) (plant)"
+    "english": "chrysanthemum flower (Chrysanthemum morifolium; medicinal herb, plant)"
   },
   {
     "tangut": "𗯴𗏣",
@@ -44087,17 +44087,17 @@
   {
     "tangut": "𗰂𗱭𘅰",
     "chinese": "何首乌（药名）（植物）",
-    "english": "polygonum multiflorum (medicine name) (plant)"
+    "english": "fleeceflower root / fo-ti (Reynoutria multiflora; medicinal herb, plant)"
   },
   {
     "tangut": "𗰂𗷲",
     "chinese": "黄银（矿物）（药名）",
-    "english": "yellow silver (mineral) (medicine name)"
+    "english": "yellowish natural silver / mineral silver (mineral, medicine)"
   },
   {
     "tangut": "𗰂𗼵",
     "chinese": "防风（药名）（植物）",
-    "english": "windbreak (medicine name) (plant)"
+    "english": "saposhnikovia root (Saposhnikovia divaricata; medicinal herb, plant)"
   },
   {
     "tangut": "𗰂𗽮",
@@ -44112,12 +44112,12 @@
   {
     "tangut": "𗰂𘁂",
     "chinese": "荷叶（药名）（植物）",
-    "english": "lotus leaf (medicine name) (plant)"
+    "english": "lotus leaf (Nelumbo nucifera; medicinal herb, plant)"
   },
   {
     "tangut": "𗰂𘄊𗱈",
     "chinese": "诃黎勒（药名）（植物）",
-    "english": "xeryl (medicine name) (plant)"
+    "english": "chebulic myrobalan / haritaki (Terminalia chebula; medicinal herb, plant)"
   },
   {
     "tangut": "𗰂𘆨",
@@ -44132,7 +44132,7 @@
   {
     "tangut": "𗰂𘍑",
     "chinese": "黄连（药名）（植物）",
-    "english": "coptis chinensis (medicine name) (plant)"
+    "english": "Chinese goldthread rhizome / coptis root (Coptis chinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𗰂𘍬",
@@ -44142,7 +44142,7 @@
   {
     "tangut": "𗰂𘔺",
     "chinese": "黄耆（药名）（植物）",
-    "english": "astragalus (medicine name) (plant)"
+    "english": "astragalus root / milkvetch root (Astragalus membranaceus; medicinal herb, plant)"
   },
   {
     "tangut": "𗰂𘕘𗁡",
@@ -44152,7 +44152,7 @@
   {
     "tangut": "𗰂𘝾𗱈",
     "chinese": "诃黎勒（药名）（植物）",
-    "english": "xeryl (medicine name) (plant)"
+    "english": "chebulic myrobalan / haritaki (Terminalia chebula; medicinal herb, plant)"
   },
   {
     "tangut": "𗰃𗆀",
@@ -44172,7 +44172,7 @@
   {
     "tangut": "𗰃𗆀𗰞",
     "chinese": "戎盐（矿物）（药名）",
-    "english": "military salt (mineral) (medicine name)"
+    "english": "halite / Western Regions rock salt (mineral, medicine)"
   },
   {
     "tangut": "𗰆𗅡",
@@ -44252,7 +44252,7 @@
   {
     "tangut": "𗰍𗉺",
     "chinese": "硇砂（矿物）（药名）",
-    "english": "sal ammoniac (mineral) (medicine name)"
+    "english": "sal ammoniac (ammonium chloride; mineral, medicine)"
   },
   {
     "tangut": "𗰍𗦺",
@@ -45092,12 +45092,12 @@
   {
     "tangut": "𗰬𘅧",
     "chinese": "当归（药名）（植物）",
-    "english": "angelica sinensis (medicine name) (plant)"
+    "english": "Chinese angelica root (Angelica sinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𗰬𘏸",
     "chinese": "党参（药名）（植物）",
-    "english": "codonopsis (medicine name) (plant)"
+    "english": "codonopsis root (Codonopsis pilosula; medicinal herb, plant)"
   },
   {
     "tangut": "𗰭𗏁",
@@ -45377,7 +45377,7 @@
   {
     "tangut": "𗰽𗋽𗗸",
     "chinese": "壁水涡（星命）",
-    "english": "wall water vortex (astrology)"
+    "english": "Bi Water-Beast (Wall lunar mansion, variant of Bi Shuiyu; astrology)"
   },
   {
     "tangut": "𗰽𗍁",
@@ -45842,7 +45842,7 @@
   {
     "tangut": "𗱡𗻌𗻓",
     "chinese": "肉苁蓉（药名）（植物）",
-    "english": "cistanche (medicine name) (plant)"
+    "english": "desert broomrape / cistanche stem (Cistanche deserticola; medicinal herb, plant)"
   },
   {
     "tangut": "𗱢𘚔",
@@ -46577,7 +46577,7 @@
   {
     "tangut": "𗲞𗤰𗴂",
     "chinese": "白山醋（特质醋）（药名）",
-    "english": "baishan vinegar (special vinegar) (medicine name)"
+    "english": "Baishan medicinal vinegar (special vinegar; medicine)"
   },
   {
     "tangut": "𗲞𗧥",
@@ -46642,12 +46642,12 @@
   {
     "tangut": "𗲠𗈮",
     "chinese": "空亡（星命）",
-    "english": "empty death (astrology)"
+    "english": "void and vacuity / empty branch (kongwang; astrology)"
   },
   {
     "tangut": "𗲠𗡪",
     "chinese": "空限（星命）",
-    "english": "space limit (astrology)"
+    "english": "void period / vacuity transit limit (astrology)"
   },
   {
     "tangut": "𗲠𗲠",
@@ -46777,7 +46777,7 @@
   {
     "tangut": "𗲴𗀳",
     "chinese": "城叉（器名）",
-    "english": "city fork (utensil name)"
+    "english": "wall-defense fork / iron pronged fork (utensil)"
   },
   {
     "tangut": "𗲴𗭹",
@@ -46987,7 +46987,7 @@
   {
     "tangut": "𗳘𗎭",
     "chinese": "乐宫（星命）",
-    "english": "le gong (astrology)"
+    "english": "house of joy / planetary joy sign (astrology)"
   },
   {
     "tangut": "𗳘𗯩",
@@ -47307,7 +47307,7 @@
   {
     "tangut": "𗳷𗐨𘕘",
     "chinese": "蜀粟子（药名）（植物）",
-    "english": "Sichuan millet seed (medicine name) (plant)"
+    "english": "Sichuan millet seed (medicinal herb, plant)"
   },
   {
     "tangut": "𗳷𗓷",
@@ -47577,7 +47577,7 @@
   {
     "tangut": "𗴁𗅻",
     "chinese": "干漆（药名）（植物）",
-    "english": "dry paint (medicine name) (plant)"
+    "english": "dried lacquer resin (Toxicodendron vernicifluum; medicinal herb, plant)"
   },
   {
     "tangut": "𗴁𗈫",
@@ -47592,7 +47592,7 @@
   {
     "tangut": "𗴁𗔅",
     "chinese": "葛根（植物）根茎（药名）",
-    "english": "pueraria (plant) rhizome (medicine name)"
+    "english": "kudzu root (Pueraria lobata; medicinal herb, plant)"
   },
   {
     "tangut": "𗴁𗥢",
@@ -47722,7 +47722,7 @@
   {
     "tangut": "𗴋𗘺",
     "chinese": "石决明动物（药名）",
-    "english": "abalone shell (Haliotis, medicine name)"
+    "english": "abalone shell (Haliotis; medicine)"
   },
   {
     "tangut": "𗴋𗘺𘕘",
@@ -47802,7 +47802,7 @@
   {
     "tangut": "𗴒𘃳𘔺𘕘",
     "chinese": "干枸杞子（植物）果实（药名）",
-    "english": "dried wolfberry (plant) fruit (medicine name)"
+    "english": "dried wolfberry fruit / goji berry (Lycium barbarum; medicinal herb, plant)"
   },
   {
     "tangut": "𗴒𘈔",
@@ -48537,7 +48537,7 @@
   {
     "tangut": "𗵁𗊿",
     "chinese": "苦参（药名）（植物）",
-    "english": "sophora flavescens (medicine name) (plant)"
+    "english": "lightyellow sophora root (Sophora flavescens; medicinal herb, plant)"
   },
   {
     "tangut": "𗵁𗍾𗣩",
@@ -48557,7 +48557,7 @@
   {
     "tangut": "𗵁𗜪𗡝",
     "chinese": "栝楼根（植物）根茎（药名）",
-    "english": "trichosanthes root (plant) rhizome (medicine name)"
+    "english": "Mongolian snakegourd root / trichosanthes root (Trichosanthes kirilowii; medicinal herb, plant)"
   },
   {
     "tangut": "𗵁𗤛",
@@ -48782,7 +48782,7 @@
   {
     "tangut": "𗵆𘜇𘕘",
     "chinese": "蛇床子（植物）种子（药名）",
-    "english": "serpentine (plant) seeds (medicine name)"
+    "english": "cnidium fruit / seed (Cnidium monnieri; medicinal herb, plant)"
   },
   {
     "tangut": "𗵆𘟙",
@@ -48802,7 +48802,7 @@
   {
     "tangut": "𗵊𗉝𗎭",
     "chinese": "丑草宫（星命）",
-    "english": "ugly grass palace (astrology)"
+    "english": "Chou-cao house (astrological house associated with Earthly Branch Chou; astrology)"
   },
   {
     "tangut": "𗵊𗤒",
@@ -48977,7 +48977,7 @@
   {
     "tangut": "𗵒𗎭",
     "chinese": "金宫（星命）",
-    "english": "golden palace (astrology)"
+    "english": "metal sign / metal house (astrology)"
   },
   {
     "tangut": "𗵒𗒘",
@@ -49252,7 +49252,7 @@
   {
     "tangut": "𗵒𘟩",
     "chinese": "金印（星命）",
-    "english": "golden seal (astrology)"
+    "english": "Golden Seal star / auspicious seal configuration (astrology)"
   },
   {
     "tangut": "𗵒𘟫",
@@ -49917,17 +49917,17 @@
   {
     "tangut": "𗶃𗒅",
     "chinese": "枳实（植物）种子（药名）",
-    "english": "fructus aurantii (plant) seeds (medicine name)"
+    "english": "immature bitter orange fruit (Citrus aurantium; medicinal herb, plant)"
   },
   {
     "tangut": "𗶃𘂯",
     "chinese": "知母（药名）（植物）",
-    "english": "anemarrhena (medicine name) (plant)"
+    "english": "anemarrhena rhizome (Anemarrhena asphodeloides; medicinal herb, plant)"
   },
   {
     "tangut": "𗶃𘃭",
     "chinese": "枳壳（植物）果实（药名）",
-    "english": "fructus aurantii (plant) fruit (medicine name)"
+    "english": "mature bitter orange fruit (Citrus aurantium; medicinal herb, plant)"
   },
   {
     "tangut": "𗶃𘋇",
@@ -49937,7 +49937,7 @@
   {
     "tangut": "𗶃𘕘",
     "chinese": "预知子（植物）果实（药名）",
-    "english": "precious seed (plant) fruit (medicine name)"
+    "english": "akebia fruit (Akebia quinata; medicinal herb, plant)"
   },
   {
     "tangut": "𗶄𗉠",
@@ -49992,7 +49992,7 @@
   {
     "tangut": "𗶈𗎭",
     "chinese": "阴宫（星命）",
-    "english": "Yin Palace (astrology)"
+    "english": "yin house / feminine zodiac sign (astrology)"
   },
   {
     "tangut": "𗶈𗡮",
@@ -50102,7 +50102,7 @@
   {
     "tangut": "𗶕𗶃",
     "chinese": "益智（药名）（植物）音胭脂（地名）",
-    "english": "black cardamom / Alpinia oxyphylla (medicine, plant); Yanzhi (phonetic loan, place name)"
+    "english": "sharp-leaf galangal / black cardamom (Alpinia oxyphylla; medicinal herb, plant); also transcribes Yanzhi (place name)"
   },
   {
     "tangut": "𗶕𗶃𘑗",
@@ -50472,12 +50472,12 @@
   {
     "tangut": "𗶡𗜀",
     "chinese": "胡椒（药名）（植物）",
-    "english": "pepper (medicine name) (plant)"
+    "english": "black pepper (Piper nigrum; medicinal herb, plant)"
   },
   {
     "tangut": "𗶡𗥻",
     "chinese": "琥珀（矿物）（药名）",
-    "english": "amber (mineral) (medicine name)"
+    "english": "amber (mineral, medicine)"
   },
   {
     "tangut": "𗶡𗭴",
@@ -50507,17 +50507,17 @@
   {
     "tangut": "𗶡𘊞𗪦",
     "chinese": "葫芦芭（药名）（植物）",
-    "english": "calabash (medicine name) (plant)"
+    "english": "fenugreek seed (Trigonella foenum-graecum; medicinal herb, plant)"
   },
   {
     "tangut": "𗶡𘏽",
     "chinese": "胡荽（药名）（植物）",
-    "english": "coriander (medicine name) (plant)"
+    "english": "coriander / cilantro (Coriandrum sativum; medicinal herb, plant)"
   },
   {
     "tangut": "𗶡𘓷",
     "chinese": "虎骨（动物骨骼）（药名）",
-    "english": "tiger bone (animal bone) (medicine name)"
+    "english": "tiger bone (medicine)"
   },
   {
     "tangut": "𗶢𗹷",
@@ -50567,7 +50567,7 @@
   {
     "tangut": "𗶩𗰂",
     "chinese": "生地黄（药名）（植物）",
-    "english": "raw rehmannia root (medicine name) (plant)"
+    "english": "raw rehmannia root (Rehmannia glutinosa; medicinal herb, plant)"
   },
   {
     "tangut": "𗶩𗼻",
@@ -50592,7 +50592,7 @@
   {
     "tangut": "𗶩𘖨",
     "chinese": "地龙（蚯蚓）（药名）",
-    "english": "earthworm (medicine name)"
+    "english": "earthworm (Pheretima; medicine)"
   },
   {
     "tangut": "𗶩𘙾",
@@ -50767,7 +50767,7 @@
   {
     "tangut": "𗷆𗦇𗎭",
     "chinese": "奴仆宫（星命）",
-    "english": "servant palace (astrology)"
+    "english": "House of Servants (astrology)"
   },
   {
     "tangut": "𗷆𗪺",
@@ -51077,7 +51077,7 @@
   {
     "tangut": "𗷮𗊛",
     "chinese": "芒草（植物名）（药名）",
-    "english": "miscanthus (plant) (medicine name)"
+    "english": "silvergrass / miscanthus (Miscanthus sinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𗷮𗸯𗧯",
@@ -51087,7 +51087,7 @@
   {
     "tangut": "𗷮𗼽",
     "chinese": "芒硝（芒消）（矿物）（药名）",
-    "english": "glauberite (mango) (mineral) (medicine name)"
+    "english": "mirabilite / Glauber's salt (sodium sulfate; mineral, medicine)"
   },
   {
     "tangut": "𗷮𘅧",
@@ -51797,17 +51797,17 @@
   {
     "tangut": "𗸰𗫿",
     "chinese": "当归（药名）（植物）",
-    "english": "angelica sinensis (medicine name) (plant)"
+    "english": "Chinese angelica root (Angelica sinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𗸰𗾎",
     "chinese": "当归（药名）（植物）",
-    "english": "angelica sinensis (medicine name) (plant)"
+    "english": "Chinese angelica root (Angelica sinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𗸰𘅧",
     "chinese": "当归（药名）（植物）",
-    "english": "angelica sinensis (medicine name) (plant)"
+    "english": "Chinese angelica root (Angelica sinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𗸱𗖸",
@@ -52132,7 +52132,7 @@
   {
     "tangut": "𗹏𗎭",
     "chinese": "蟹宫（星命）",
-    "english": "crab palace (astrology)"
+    "english": "Cancer / Crab sign (astrology)"
   },
   {
     "tangut": "𗹏𗒡",
@@ -53552,7 +53552,7 @@
   {
     "tangut": "𗺉𗥤",
     "chinese": "赤箭（药名）（植物）",
-    "english": "red arrow (medicine name) (plant)"
+    "english": "gastrodia tuber / red arrow (Gastrodia elata; medicinal herb, plant)"
   },
   {
     "tangut": "𗺉𗦾",
@@ -53562,12 +53562,12 @@
   {
     "tangut": "𗺉𗫍𗔨",
     "chinese": "赤石脂（矿物）（药名）",
-    "english": "chalcestnut (mineral) (medicine name)"
+    "english": "red halloysite clay (mineral, medicine)"
   },
   {
     "tangut": "𗺉𗫍𗶃",
     "chinese": "赤石脂（矿物）（药名）",
-    "english": "chalcestnut (mineral) (medicine name)"
+    "english": "red halloysite clay (mineral, medicine)"
   },
   {
     "tangut": "𗺉𗬤",
@@ -53962,7 +53962,7 @@
   {
     "tangut": "𗺹𗫲𗜟",
     "chinese": "黑牵牛（药名）（植物）",
-    "english": "black petunia (medicine name) (plant)"
+    "english": "black morning glory seed / pharbitis seed (Ipomoea nil; medicinal herb, plant)"
   },
   {
     "tangut": "𗺹𘈈𘟩",
@@ -53997,12 +53997,12 @@
   {
     "tangut": "𗺺𗫴𘁝",
     "chinese": "麻子仁（植物）种子（药名）",
-    "english": "hemp seed (plant) seed (medicine name)"
+    "english": "hemp seed (Cannabis sativa; medicinal herb, plant)"
   },
   {
     "tangut": "𗺺𗺉",
     "chinese": "麻根（植物）根茎（药名）",
-    "english": "hemp root (plant) rhizome (medicine name)"
+    "english": "hemp root (Cannabis sativa; medicinal herb, plant)"
   },
   {
     "tangut": "𗺺𗻜",
@@ -54092,7 +54092,7 @@
   {
     "tangut": "𗻌𗻓",
     "chinese": "肉苁蓉（药名）（植物）",
-    "english": "cistanche (medicine name) (plant)"
+    "english": "desert broomrape / cistanche stem (Cistanche deserticola; medicinal herb, plant)"
   },
   {
     "tangut": "𗻍𗊊",
@@ -54192,7 +54192,7 @@
   {
     "tangut": "𗻜𘅧",
     "chinese": "白桂（药名）（植物）",
-    "english": "white cinnamon (medicine name) (plant)"
+    "english": "white cinnamon bark (Cinnamomum cassia; medicinal herb, plant)"
   },
   {
     "tangut": "𗻞𗺭𗒞",
@@ -54337,7 +54337,7 @@
   {
     "tangut": "𗻼𗥑𘕘",
     "chinese": "生附子（药名）（植物）",
-    "english": "raw aconite (medicine name) (plant)"
+    "english": "raw aconite daughter root (Aconitum carmichaelii; medicinal herb, plant)"
   },
   {
     "tangut": "𗻼𗬐",
@@ -54352,7 +54352,7 @@
   {
     "tangut": "𗻼𗶩𗰂",
     "chinese": "生地黄（药名）（植物）",
-    "english": "raw rehmannia root (medicine name) (plant)"
+    "english": "raw rehmannia root (Rehmannia glutinosa; medicinal herb, plant)"
   },
   {
     "tangut": "𗻼𗻼",
@@ -54562,7 +54562,7 @@
   {
     "tangut": "𗼃𘑫",
     "chinese": "射干（植物）根茎（药名）",
-    "english": "serum (plant) rhizome (medicine name)"
+    "english": "blackberry lily rhizome (Belamcanda chinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𗼃𘓐",
@@ -55102,7 +55102,7 @@
   {
     "tangut": "𗼕𗣼𗎭",
     "chinese": "福德宫（星命）",
-    "english": "fude palace (astrology)"
+    "english": "House of Fortune and Virtue (astrology)"
   },
   {
     "tangut": "𗼕𗤷",
@@ -55142,7 +55142,7 @@
   {
     "tangut": "𗼕𗵫",
     "chinese": "福星（星命）",
-    "english": "lucky star (astrology)"
+    "english": "auspicious star / Fortune Star (astrology)"
   },
   {
     "tangut": "𗼕𗹢",
@@ -55222,7 +55222,7 @@
   {
     "tangut": "𗼘𗸟𗼉",
     "chinese": "蓬莪术（药名）（植物）",
-    "english": "zedoary turmeric (Curcuma phaeocaulis, medicine name) (plant)"
+    "english": "zedoary rhizome (Curcuma phaeocaulis; medicinal herb, plant)"
   },
   {
     "tangut": "𗼚𗲞𗰞",
@@ -55822,7 +55822,7 @@
   {
     "tangut": "𗼵𗞖",
     "chinese": "防风（药名）（植物）",
-    "english": "windbreak (medicine name) (plant)"
+    "english": "saposhnikovia root (Saposhnikovia divaricata; medicinal herb, plant)"
   },
   {
     "tangut": "𗼵𗥝",
@@ -55837,12 +55837,12 @@
   {
     "tangut": "𗼵𗫔",
     "chinese": "芣苡（药名）（植物）",
-    "english": "yi (medicine name) (plant)"
+    "english": "Asian plantain (Plantago asiatica; medicinal herb, plant)"
   },
   {
     "tangut": "𗼵𗰂",
     "chinese": "雄黄（矿物）（药名）",
-    "english": "realgar (mineral) (medicine name)"
+    "english": "realgar (mineral, medicine)"
   },
   {
     "tangut": "𗼵𗺹",
@@ -56492,7 +56492,7 @@
   {
     "tangut": "𗼽𗫍",
     "chinese": "消石（矿物）（药名）",
-    "english": "abatement (mineral) (medicine name)"
+    "english": "saltpeter / niter (potassium nitrate; mineral, medicine)"
   },
   {
     "tangut": "𗼽𗭫",
@@ -56927,7 +56927,7 @@
   {
     "tangut": "𗽝𗒫",
     "chinese": "蜗牛动物（药名）",
-    "english": "snail animal (medicine name)"
+    "english": "snail (medicine)"
   },
   {
     "tangut": "𗽝𗤛",
@@ -57007,7 +57007,7 @@
   {
     "tangut": "𗽤𗶡",
     "chinese": "柴胡（药名）（植物）",
-    "english": "bupleurum (medicine name) (plant)"
+    "english": "bupleurum root / thorowax root (Bupleurum chinense; medicinal herb, plant)"
   },
   {
     "tangut": "𗽤𗿦",
@@ -57167,7 +57167,7 @@
   {
     "tangut": "𗽮𗏆",
     "chinese": "南矾（即白矾，（矿物）质）（药名）",
-    "english": "south alum (ie alum, (mineral) substance) (medicine name)"
+    "english": "southern alum, i.e., white alum (potassium alum; mineral, medicine)"
   },
   {
     "tangut": "𗽮𗑁",
@@ -57187,7 +57187,7 @@
   {
     "tangut": "𗽮𗠁𗐐",
     "chinese": "南木香（药名）（植物）",
-    "english": "nanmuxiang (medicine name) (plant)"
+    "english": "southern costus root (medicinal herb, plant)"
   },
   {
     "tangut": "𗽮𗦆",
@@ -57202,7 +57202,7 @@
   {
     "tangut": "𗽮𘊐𗑌",
     "chinese": "南荆芥（药名）（植物）",
-    "english": "nepeta (medicine name) (plant)"
+    "english": "southern schizonepeta (Schizonepeta tenuifolia; medicinal herb, plant)"
   },
   {
     "tangut": "𗽯𗓩",
@@ -57217,7 +57217,7 @@
   {
     "tangut": "𗽰𗐐",
     "chinese": "木香（药名）（植物）",
-    "english": "muxiang (medicine name) (plant)"
+    "english": "costus root / aucklandia root (Aucklandia lappa; medicinal herb, plant)"
   },
   {
     "tangut": "𗽰𗑁",
@@ -58047,12 +58047,12 @@
   {
     "tangut": "𗾥𘍑𗉣",
     "chinese": "仙灵脾（药名）（植物）",
-    "english": "celestial spleen (medicine name) (plant)"
+    "english": "epimedium / horny goat weed (Epimedium; medicinal herb, plant)"
   },
   {
     "tangut": "𗾥𘍑𗟻",
     "chinese": "仙灵脾（药名）（植物）",
-    "english": "celestial spleen (medicine name) (plant)"
+    "english": "epimedium / horny goat weed (Epimedium; medicinal herb, plant)"
   },
   {
     "tangut": "𗾦𗾦",
@@ -58082,7 +58082,7 @@
   {
     "tangut": "𗾩𗥤𗫍",
     "chinese": "玄精石（矿物）（药名）",
-    "english": "basilite (mineral) (medicine name)"
+    "english": "selenite / crystalline gypsum (mineral, medicine)"
   },
   {
     "tangut": "𗾩𗩻",
@@ -58092,7 +58092,7 @@
   {
     "tangut": "𗾩𗶡𗦗",
     "chinese": "玄胡索（药名）（植物）",
-    "english": "xuanhu (medicine name) (plant)"
+    "english": "corydalis tuber (Corydalis yanhusuo; medicinal herb, plant)"
   },
   {
     "tangut": "𗾩𘊴",
@@ -58332,7 +58332,7 @@
   {
     "tangut": "𗿀𗎭",
     "chinese": "土宫（星命）",
-    "english": "earth palace (astrology)"
+    "english": "earth sign / earth house (astrology)"
   },
   {
     "tangut": "𗿀𗭭",
@@ -58567,7 +58567,7 @@
   {
     "tangut": "𗿑𗐐𘁂",
     "chinese": "藿香叶（药名）（植物）",
-    "english": "agaricus leaf (medicine name) (plant)"
+    "english": "patchouli / wrinkled giant hyssop leaf (Pogostemon cablin; medicinal herb, plant)"
   },
   {
     "tangut": "𗿒𗄈",
@@ -59462,7 +59462,7 @@
   {
     "tangut": "𘀄𗾥",
     "chinese": "玉屑（矿物）（药名）",
-    "english": "jade chips (mineral) (medicine name)"
+    "english": "powdered jade / jade dust (mineral, medicine)"
   },
   {
     "tangut": "𘀄𘃻𘂆",
@@ -59557,7 +59557,7 @@
   {
     "tangut": "𘀏𗌭𗟤",
     "chinese": "补骨脂（药名）（植物）",
-    "english": "psoralen (medicine name) (plant)"
+    "english": "psoralea fruit / babchi seed (Cullen corylifolium; medicinal herb, plant)"
   },
   {
     "tangut": "𘀏𗙃",
@@ -60022,7 +60022,7 @@
   {
     "tangut": "𘀺𗒫",
     "chinese": "牵牛（药名）（植物）",
-    "english": "morning glory (medicine name) (plant)"
+    "english": "morning glory (Ipomoea nil; medicinal herb, plant)"
   },
   {
     "tangut": "𘀺𗚟",
@@ -61067,7 +61067,7 @@
   {
     "tangut": "𘂦𗰂𗫔",
     "chinese": "汉防己（药名）（植物）",
-    "english": "han fangji (medicine name) (plant)"
+    "english": "stephania root / fangji (Stephania tetrandra; medicinal herb, plant)"
   },
   {
     "tangut": "𘂦𗱭",
@@ -61137,7 +61137,7 @@
   {
     "tangut": "𘂦𘘄𗫍",
     "chinese": "寒水石（矿物）（药名）",
-    "english": "calcite / mirabilite mineral (hanshuishi, mineral) (medicine name)"
+    "english": "cold-water stone / calcite or gypsum (mineral, medicine)"
   },
   {
     "tangut": "𘂩𘞆",
@@ -61247,7 +61247,7 @@
   {
     "tangut": "𘂯𗐐",
     "chinese": "广木香（药名）（植物）",
-    "english": "guangmuxiang (medicine name) (plant)"
+    "english": "Guangdong costus root (Aucklandia lappa; medicinal herb, plant)"
   },
   {
     "tangut": "𘂯𗟓𗉣",
@@ -61262,7 +61262,7 @@
   {
     "tangut": "𘂯𗦿𘕘",
     "chinese": "木鳖子动物（药名）",
-    "english": "gac seed (Momordica cochinchinensis, medicine name)"
+    "english": "gac seed / cochinchina momordica seed (Momordica cochinchinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𘂯𗭴",
@@ -61287,12 +61287,12 @@
   {
     "tangut": "𘂯𘂛",
     "chinese": "木贼（药名）（植物）",
-    "english": "equisetum (medicine name) (plant)"
+    "english": "scouring rush / horsetail (Equisetum hyemale; medicinal herb, plant)"
   },
   {
     "tangut": "𘂯𘄀𘍑",
     "chinese": "木猪苓（药名）（植物）",
-    "english": "muzhuling (medicine name) (plant)"
+    "english": "rice-paper plant pith (Tetrapanax papyrifer; medicinal herb, plant)"
   },
   {
     "tangut": "𘂯𘍑",
@@ -61377,7 +61377,7 @@
   {
     "tangut": "𘂴𗦳",
     "chinese": "末主（星命）",
-    "english": "last lord (astrology)"
+    "english": "final ruler / ruling planet of late life (astrology)"
   },
   {
     "tangut": "𘂴𗱑𗍠",
@@ -62002,7 +62002,7 @@
   {
     "tangut": "𘃣𘍑𗾥",
     "chinese": "威灵仙（药名）（植物）",
-    "english": "herb (medicine name) (plant)"
+    "english": "Chinese clematis root (Clematis chinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𘃣𘏸",
@@ -62012,7 +62012,7 @@
   {
     "tangut": "𘃣𘕘",
     "chinese": "五味子（药名）（植物）",
-    "english": "schisandra (medicine name) (plant)"
+    "english": "schisandra berry / five-flavor berry (Schisandra chinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𘃣𘛫𘕘",
@@ -62142,7 +62142,7 @@
   {
     "tangut": "𘃸𗎭",
     "chinese": "旺宫（星命）",
-    "english": "wanggong (astrology)"
+    "english": "prosperous house / sign of exaltation (astrology)"
   },
   {
     "tangut": "𘃸𗙧",
@@ -62167,7 +62167,7 @@
   {
     "tangut": "𘃸𘔺",
     "chinese": "旺气（星命）",
-    "english": "exuberant qi (astrology)"
+    "english": "prosperous qi / peak vitality (astrology)"
   },
   {
     "tangut": "𘃸𘘓",
@@ -62347,7 +62347,7 @@
   {
     "tangut": "𘄀𗉺",
     "chinese": "朱砂（矿物）（药名）",
-    "english": "cinnabar (mineral) (medicine name)"
+    "english": "cinnabar (mineral, medicine)"
   },
   {
     "tangut": "𘄀𗍁",
@@ -62597,7 +62597,7 @@
   {
     "tangut": "𘄊𘊞",
     "chinese": "藜芦（药名）（植物）",
-    "english": "veratrum (medicine name) (plant)"
+    "english": "false hellebore root (Veratrum nigrum; medicinal herb, plant)"
   },
   {
     "tangut": "𘄊𘎫",
@@ -63947,7 +63947,7 @@
   {
     "tangut": "𘅧𗸹",
     "chinese": "桂辛（药名）（植物）",
-    "english": "guisin (medicine name) (plant)"
+    "english": "cinnamon inner bark (Cinnamomum cassia; medicinal herb, plant)"
   },
   {
     "tangut": "𘅧𗿖",
@@ -64222,7 +64222,7 @@
   {
     "tangut": "𘅰𗏹",
     "chinese": "乌药（药名）（植物）",
-    "english": "black medicine (medicine name) (plant)"
+    "english": "lindera root / spicebush root (Lindera aggregata; medicinal herb, plant)"
   },
   {
     "tangut": "𘅰𗐾",
@@ -64247,12 +64247,12 @@
   {
     "tangut": "𘅰𗗧𗉣",
     "chinese": "五加皮（药名）（植物）",
-    "english": "wujiapi (medicine name) (plant)"
+    "english": "acanthopanax root bark (Eleutherococcus gracilistylus; medicinal herb, plant)"
   },
   {
     "tangut": "𘅰𗘼𘓷",
     "chinese": "乌鱼骨动物（药名）",
-    "english": "cuttlefish bone (Sepia, medicine name)"
+    "english": "cuttlefish bone (Sepia; medicine)"
   },
   {
     "tangut": "𘅰𗚿𘝞",
@@ -64292,7 +64292,7 @@
   {
     "tangut": "𘅰𘃣𘕘",
     "chinese": "五味子（药名）（植物）",
-    "english": "schisandra (medicine name) (plant)"
+    "english": "schisandra berry / five-flavor berry (Schisandra chinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𘅰𘃻𗔨",
@@ -64332,7 +64332,7 @@
   {
     "tangut": "𘅰𘜲𗙼",
     "chinese": "吴茱萸（药名）（植物）",
-    "english": "dogwood (medicine name) (plant)"
+    "english": "evodia fruit (Tetradium ruticarpum; medicinal herb, plant)"
   },
   {
     "tangut": "𘅰𘟙",
@@ -64432,7 +64432,7 @@
   {
     "tangut": "𘅺𘌘",
     "chinese": "大黄草名（药名）",
-    "english": "rhubarb grass name (medicine name)"
+    "english": "rhubarb root (Rheum palmatum; medicinal herb, plant)"
   },
   {
     "tangut": "𘅻𗫻",
@@ -64852,7 +64852,7 @@
   {
     "tangut": "𘆤𗶩𗰂",
     "chinese": "熟地黄（药名）（植物）",
-    "english": "prepared rehmannia root (medicine name) (plant)"
+    "english": "prepared rehmannia root (Rehmannia glutinosa; medicinal herb, plant)"
   },
   {
     "tangut": "𘆤𗻼",
@@ -65012,7 +65012,7 @@
   {
     "tangut": "𘆳𗐺𗌃",
     "chinese": "麦门冬（药名）（植物）",
-    "english": "ophiopogon (medicine name) (plant)"
+    "english": "dwarf lilyturf tuber / ophiopogon root (Ophiopogon japonicus; medicinal herb, plant)"
   },
   {
     "tangut": "𘆳𗳵",
@@ -65217,7 +65217,7 @@
   {
     "tangut": "𘆽𗜐",
     "chinese": "午火（星命）",
-    "english": "Wu Fire (astrology)"
+    "english": "Wu Fire (Earthly Branch Wu associated with the Fire phase; astrology)"
   },
   {
     "tangut": "𘆽𗣂",
@@ -65327,7 +65327,7 @@
   {
     "tangut": "𘇂𗦳",
     "chinese": "中主（星命）",
-    "english": "middle lord (astrology)"
+    "english": "middle ruler / ruling planet of midlife (astrology)"
   },
   {
     "tangut": "𘇂𗧯",
@@ -65447,7 +65447,7 @@
   {
     "tangut": "𘇇𗅷",
     "chinese": "象牙（药名）",
-    "english": "ivory (medicine name)"
+    "english": "ivory / elephant tusk (medicine)"
   },
   {
     "tangut": "𘇇𘃁",
@@ -66027,7 +66027,7 @@
   {
     "tangut": "𘈑𗥷𗎭",
     "chinese": "人貌宫（星命）",
-    "english": "human appearance palace (astrology)"
+    "english": "House of Appearance (astrology)"
   },
   {
     "tangut": "𘈑𗪺",
@@ -67122,7 +67122,7 @@
   {
     "tangut": "𘉀𗼕𗎭",
     "chinese": "官禄宫（星命）",
-    "english": "guanlu palace (astrology)"
+    "english": "House of Office and Emolument (astrology)"
   },
   {
     "tangut": "𘉀𗿒",
@@ -67932,7 +67932,7 @@
   {
     "tangut": "𘉒𘄊",
     "chinese": "牡蛎动物（药名）",
-    "english": "oyster animal (medicine name)"
+    "english": "oyster shell (Ostrea gigas; medicine)"
   },
   {
     "tangut": "𘉒𘄱",
@@ -68092,7 +68092,7 @@
   {
     "tangut": "𘉥𗎭",
     "chinese": "实宫（星命）",
-    "english": "shigong (astrology)"
+    "english": "occupied house / substantial house (astrology)"
   },
   {
     "tangut": "𘉦𘍊",
@@ -68197,7 +68197,7 @@
   {
     "tangut": "𘉼𗵫",
     "chinese": "忌星（星命）",
-    "english": "taboo star (astrology)"
+    "english": "inauspicious star / taboo star (astrology)"
   },
   {
     "tangut": "𘉽𗮴",
@@ -68422,7 +68422,7 @@
   {
     "tangut": "𘊇𗄽",
     "chinese": "常山（药名）（植物）",
-    "english": "changshan (medicine name) (plant)"
+    "english": "dichroa root (Dichroa febrifuga; medicinal herb, plant)"
   },
   {
     "tangut": "𘊇𗉔",
@@ -68452,7 +68452,7 @@
   {
     "tangut": "𘊇𗘼",
     "chinese": "上虞（药名）（植物）",
-    "english": "shangyu (medicine name) (plant)"
+    "english": "shangyu (medicinal herb, plant)"
   },
   {
     "tangut": "𘊇𗙃𗋰",
@@ -68512,7 +68512,7 @@
   {
     "tangut": "𘊇𘛫",
     "chinese": "常留（器名）",
-    "english": "regular stay (utensil name)"
+    "english": "changliu iron implement (utensil)"
   },
   {
     "tangut": "𘊉𗹪",
@@ -68622,7 +68622,7 @@
   {
     "tangut": "𘊐𗑌",
     "chinese": "南荆芥（药名）（植物）",
-    "english": "nepeta (medicine name) (plant)"
+    "english": "southern schizonepeta (Schizonepeta tenuifolia; medicinal herb, plant)"
   },
   {
     "tangut": "𘊐𗑌𗖅",
@@ -68702,7 +68702,7 @@
   {
     "tangut": "𘊐𘋅𘍑",
     "chinese": "京三棱（药名）（植物）",
-    "english": "jingsanling (medicine name) (plant)"
+    "english": "bur-reed tuber (Sparganium stoloniferum; medicinal herb, plant)"
   },
   {
     "tangut": "𘊐𘏼",
@@ -68727,7 +68727,7 @@
   {
     "tangut": "𘊐𘕘",
     "chinese": "蔓荆子（植物）种子（药名）",
-    "english": "vitex (plant) seeds (medicine name)"
+    "english": "chastetree fruit / vitex seed (Vitex trifolia; medicinal herb, plant)"
   },
   {
     "tangut": "𘊐𘕹",
@@ -68987,7 +68987,7 @@
   {
     "tangut": "𘊞𗛲",
     "chinese": "鹿茸（鹿角）（药名）",
-    "english": "antler (antler) (medicine name)"
+    "english": "deer velvet antler (Cervus nippon; medicine)"
   },
   {
     "tangut": "𘊞𗤕𘎧",
@@ -68997,12 +68997,12 @@
   {
     "tangut": "𘊞𗦃",
     "chinese": "芦荟（药名）（植物）",
-    "english": "aloe vera (medicine name) (plant)"
+    "english": "aloe resin / aloe vera (Aloe barbadensis; medicinal herb, plant)"
   },
   {
     "tangut": "𘊞𗽕𗰖",
     "chinese": "鹿角霜动物（药名）",
-    "english": "degelatinated deer antler powder (medicine name)"
+    "english": "degelatinated deer antler powder (medicine)"
   },
   {
     "tangut": "𘊞𗽕𗰖𗙢",
@@ -69057,7 +69057,7 @@
   {
     "tangut": "𘊠𗥑𗏆",
     "chinese": "旋覆花（药名）（植物）",
-    "english": "spinning flower (medicine name) (plant)"
+    "english": "inula flower (Inula japonica; medicinal herb, plant)"
   },
   {
     "tangut": "𘊠𗬰",
@@ -69142,7 +69142,7 @@
   {
     "tangut": "𘊰𗼽",
     "chinese": "朴消（矿物）（药名）",
-    "english": "simple (mineral) (medicine name)"
+    "english": "crude mirabilite / Glauber's salt (sodium sulfate; mineral, medicine)"
   },
   {
     "tangut": "𘊰𘒚",
@@ -69232,7 +69232,7 @@
   {
     "tangut": "𘊴𗕸",
     "chinese": "杜仲（药名）（植物）",
-    "english": "eucommia (medicine name) (plant)"
+    "english": "eucommia bark (Eucommia ulmoides; medicinal herb, plant)"
   },
   {
     "tangut": "𘊴𗙃",
@@ -69257,17 +69257,17 @@
   {
     "tangut": "𘊴𗦱",
     "chinese": "独活（药名）（植物）",
-    "english": "duhuo (medicine name) (plant)"
+    "english": "pubescent angelica root (Angelica pubescens; medicinal herb, plant)"
   },
   {
     "tangut": "𘊴𗬐𘕘",
     "chinese": "菟丝子（药名）（植物）",
-    "english": "dodder (medicine name) (plant)"
+    "english": "Chinese dodder seed (Cuscuta chinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𘊴𗰂",
     "chinese": "独活（药名）（植物）音敦煌（地名）",
-    "english": "pubescent angelica / Angelica pubescens (medicine, plant); Dunhuang (phonetic loan, place name)"
+    "english": "pubescent angelica root (Angelica pubescens; medicinal herb, plant); also transcribes Dunhuang (place name)"
   },
   {
     "tangut": "𘊴𗱡𗦃",
@@ -69362,7 +69362,7 @@
   {
     "tangut": "𘊼𘜻",
     "chinese": "推耙（器名）",
-    "english": "push rake (utensil name)"
+    "english": "push rake (utensil)"
   },
   {
     "tangut": "𘊽𗅘",
@@ -69717,7 +69717,7 @@
   {
     "tangut": "𘋜𗥓𗎭",
     "chinese": "病厄宫（星命）",
-    "english": "sickness palace (astrology)"
+    "english": "House of Illness and Misfortune (astrology)"
   },
   {
     "tangut": "𘋝𗝠",
@@ -71037,7 +71037,7 @@
   {
     "tangut": "𘌴𗏆𘕘",
     "chinese": "槐花子（植物）种子（药名）",
-    "english": "sophora sativa seeds (plant) seeds (medicine name)"
+    "english": "pagoda tree seed (Styphnolobium japonicum; medicinal herb, plant)"
   },
   {
     "tangut": "𘌴𗐺",
@@ -71067,7 +71067,7 @@
   {
     "tangut": "𘌴𗽕",
     "chinese": "槐胶（槐角）（药名）（植物）",
-    "english": "locust gum (locust horn) (medicine name) (plant)"
+    "english": "pagoda tree resin / pagoda tree pod (Styphnolobium japonicum; medicinal herb, plant)"
   },
   {
     "tangut": "𘌴𗽮𘕘",
@@ -71267,7 +71267,7 @@
   {
     "tangut": "𘍑𗭴𗽕",
     "chinese": "羚羊角（动物角）（药名）",
-    "english": "antelope horn (animal horn) (medicine name)"
+    "english": "saiga antelope horn (Saiga tatarica; medicine)"
   },
   {
     "tangut": "𘍑𗴼",
@@ -71297,12 +71297,12 @@
   {
     "tangut": "𘍑𘍑",
     "chinese": "零陵香（药名）（植物）",
-    "english": "lingling (medicine name) (plant)"
+    "english": "fragrant lysimachia / linglingxiang (Lysimachia foenum-graecum; medicinal herb, plant)"
   },
   {
     "tangut": "𘍑𘍑𗐐",
     "chinese": "零陵香（药名）（植物）",
-    "english": "lingling (medicine name) (plant)"
+    "english": "fragrant lysimachia / linglingxiang (Lysimachia foenum-graecum; medicinal herb, plant)"
   },
   {
     "tangut": "𘍑𘏞",
@@ -71662,7 +71662,7 @@
   {
     "tangut": "𘎃𗦗𗿕𗡻",
     "chinese": "雄雀粪（动物粪便）（药名）",
-    "english": "male finch manure (animal manure) (medicine name)"
+    "english": "male sparrow droppings (Passer montanus; medicine)"
   },
   {
     "tangut": "𘎃𗭌𗘮",
@@ -71687,7 +71687,7 @@
   {
     "tangut": "𘎃𗾖𗿕𗡻",
     "chinese": "雄雀粪（动物粪便）（药名）",
-    "english": "male finch manure (animal manure) (medicine name)"
+    "english": "male sparrow droppings (Passer montanus; medicine)"
   },
   {
     "tangut": "𘎃𗾢",
@@ -72652,12 +72652,12 @@
   {
     "tangut": "𘏐𗎭",
     "chinese": "高强宫（星命）",
-    "english": "gaoqiang palace (astrology)"
+    "english": "exalted strong house / angular house of prominence (astrology)"
   },
   {
     "tangut": "𘏐𗢛𗎭",
     "chinese": "官鬼宫（星命）",
-    "english": "official ghost palace (astrology)"
+    "english": "House of Officials and Malefic Spirits (astrology)"
   },
   {
     "tangut": "𘏐𗤨",
@@ -72667,7 +72667,7 @@
   {
     "tangut": "𘏐𗦗𗎭",
     "chinese": "贵阳宫（星命）",
-    "english": "guiyang palace (astrology)"
+    "english": "noble yang house (astrology)"
   },
   {
     "tangut": "𘏐𗪺",
@@ -73112,7 +73112,7 @@
   {
     "tangut": "𘏬𗑌",
     "chinese": "桔梗（药名）（植物）",
-    "english": "platycodon grandiflorum (medicine name) (plant)"
+    "english": "balloon flower root / platycodon root (Platycodon grandiflorus; medicinal herb, plant)"
   },
   {
     "tangut": "𘏬𗜈",
@@ -74482,12 +74482,12 @@
   {
     "tangut": "𘑫𗊛",
     "chinese": "甘草（药名）（植物）",
-    "english": "licorice (medicine name) (plant)"
+    "english": "licorice root (Glycyrrhiza uralensis; medicinal herb, plant)"
   },
   {
     "tangut": "𘑫𗌵",
     "chinese": "干姜（植物）根茎（药名）",
-    "english": "dried ginger (plant) rhizome (medicine name)"
+    "english": "dried ginger rhizome (Zingiber officinale; medicinal herb, plant)"
   },
   {
     "tangut": "𘑫𗎀",
@@ -74502,7 +74502,7 @@
   {
     "tangut": "𘑫𗚂",
     "chinese": "甘遂（药名）（植物）",
-    "english": "gansui (medicine name) (plant)"
+    "english": "gansui root (Euphorbia kansui; medicinal herb, plant)"
   },
   {
     "tangut": "𘑫𗥡",
@@ -74522,7 +74522,7 @@
   {
     "tangut": "𘑫𗵸",
     "chinese": "干蝎（晒干的蝎子）（药名）",
-    "english": "dried scorpion (sun-dried scorpion) (medicine name)"
+    "english": "dried scorpion (Buthus martensii; medicine)"
   },
   {
     "tangut": "𘑫𘃻",
@@ -74757,7 +74757,7 @@
   {
     "tangut": "𘑸𗎭",
     "chinese": "干宫（星命）",
-    "english": "Qian Palace (astrology)"
+    "english": "dry sign / Qian house (astrology)"
   },
   {
     "tangut": "𘑸𗡁",
@@ -74912,7 +74912,7 @@
   {
     "tangut": "𘒃𗐾𗺉",
     "chinese": "芦笋根（植物）根茎（药名）",
-    "english": "asparagus root (plant) rhizome (medicine name)"
+    "english": "asparagus root (Asparagus officinalis; medicinal herb, plant)"
   },
   {
     "tangut": "𘒃𗘼",
@@ -75552,7 +75552,7 @@
   {
     "tangut": "𘒛𘏧",
     "chinese": "没药（药名）（植物）",
-    "english": "myrrh (medicine name) (plant)"
+    "english": "myrrh (Commiphora myrrha; medicinal herb, plant)"
   },
   {
     "tangut": "𘒜𗣣",
@@ -76307,7 +76307,7 @@
   {
     "tangut": "𘓊𗡪",
     "chinese": "小限（星命）",
-    "english": "minor limit (astrology)"
+    "english": "minor period / annual transit limit (astrology)"
   },
   {
     "tangut": "𘓊𗣫",
@@ -76412,7 +76412,7 @@
   {
     "tangut": "𘓊𘕂",
     "chinese": "小运（星命）",
-    "english": "little luck (astrology)"
+    "english": "minor fortune cycle / annual luck period (astrology)"
   },
   {
     "tangut": "𘓊𘜶",
@@ -76617,7 +76617,7 @@
   {
     "tangut": "𘓐𗦳",
     "chinese": "人主（星命）",
-    "english": "human lord (astrology)"
+    "english": "human ruler / natal ruling star (astrology)"
   },
   {
     "tangut": "𘓐𗦻",
@@ -77472,7 +77472,7 @@
   {
     "tangut": "𘓣𗉃𘍑",
     "chinese": "马兜零（药名）（植物）",
-    "english": "madanling (medicine name) (plant)"
+    "english": "birthwort fruit / aristolochia fruit (Aristolochia debilis; medicinal herb, plant)"
   },
   {
     "tangut": "𘓣𗌃",
@@ -77507,7 +77507,7 @@
   {
     "tangut": "𘓣𗰂",
     "chinese": "麻黄（药名）（植物）",
-    "english": "ephedra (medicine name) (plant)"
+    "english": "ephedra stem (Ephedra sinica; medicinal herb, plant)"
   },
   {
     "tangut": "𘓣𗳶𗑰",
@@ -77532,7 +77532,7 @@
   {
     "tangut": "𘓣𗿖𗼽",
     "chinese": "马牙消（矿物）（药名）",
-    "english": "ma yaxiao (mineral) (medicine name)"
+    "english": "crystalline mirabilite / horse-tooth Glauber's salt (sodium sulfate; mineral, medicine)"
   },
   {
     "tangut": "𘓣𘂦",
@@ -77552,7 +77552,7 @@
   {
     "tangut": "𘓣𘍑𗨍𗴂",
     "chinese": "白马蔺花（花名）（药名）",
-    "english": "white Chinese iris flower (Iris lactea, flower name) (medicine name)"
+    "english": "white Chinese iris flower (Iris lactea; medicinal herb, plant)"
   },
   {
     "tangut": "𘓣𘍑𗰔",
@@ -77562,7 +77562,7 @@
   {
     "tangut": "𘓣𘍑𘕘",
     "chinese": "马楝子（植物）种子（药名）",
-    "english": "neem (plant) seeds (medicine name)"
+    "english": "Chinese iris seed (Iris lactea; medicinal herb, plant)"
   },
   {
     "tangut": "𘓣𘏼",
@@ -77582,7 +77582,7 @@
   {
     "tangut": "𘓣𘔘𗺉",
     "chinese": "麻黄根（植物）根茎（药名）",
-    "english": "ephedra root (plant) rhizome (medicine name)"
+    "english": "ephedra root (Ephedra sinica; medicinal herb, plant)"
   },
   {
     "tangut": "𘓣𘕘𗉝",
@@ -77592,7 +77592,7 @@
   {
     "tangut": "𘓣𘕧",
     "chinese": "玛瑙（矿物）（药名）",
-    "english": "agate (mineral) (medicine name)"
+    "english": "agate (mineral, medicine)"
   },
   {
     "tangut": "𘓣𘞽",
@@ -77667,7 +77667,7 @@
   {
     "tangut": "𘓬𗏲𘕘",
     "chinese": "五倍子（药名）（植物）",
-    "english": "gallnut (medicine name) (plant)"
+    "english": "Chinese gallnut / sumac gall (Rhus chinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𘓬𗑌",
@@ -77682,7 +77682,7 @@
   {
     "tangut": "𘓬𗜓",
     "chinese": "乌蛇动物（药名）",
-    "english": "black snake animal (medicine name)"
+    "english": "black-tail rat snake (Zaocys dhumnades; medicine)"
   },
   {
     "tangut": "𘓬𗤩𗓷",
@@ -77707,12 +77707,12 @@
   {
     "tangut": "𘓬𘍑𗶃",
     "chinese": "五灵脂（动物粪便）（药名）",
-    "english": "wulingzhi (animal feces) (medicine name)"
+    "english": "flying squirrel droppings (Trogopterus xanthipes; medicine)"
   },
   {
     "tangut": "𘓬𘓖",
     "chinese": "蜈蚣动物（药名）",
-    "english": "centipede animal (medicine name)"
+    "english": "centipede (Scolopendra subspinipes; medicine)"
   },
   {
     "tangut": "𘓬𘕘𗍏",
@@ -77882,7 +77882,7 @@
   {
     "tangut": "𘓷𘎩𘀏",
     "chinese": "骨碎补（药名）（植物）",
-    "english": "broccoli (medicine name) (plant)"
+    "english": "drynaria rhizome (Drynaria fortunei; medicinal herb, plant)"
   },
   {
     "tangut": "𘓷𘓳",
@@ -78032,7 +78032,7 @@
   {
     "tangut": "𘓺𗡪",
     "chinese": "天限（星命）",
-    "english": "tianlimit (astrology)"
+    "english": "heavenly period / celestial transit limit (astrology)"
   },
   {
     "tangut": "𘓺𗢯𘚐𗵫𗪺𗦾",
@@ -78057,7 +78057,7 @@
   {
     "tangut": "𘓺𗦳",
     "chinese": "天主（星命）",
-    "english": "god (astrology)"
+    "english": "celestial ruler / heavenly ruling star (astrology)"
   },
   {
     "tangut": "𘓺𗨙𗫔𗎭",
@@ -78237,7 +78237,7 @@
   {
     "tangut": "𘓺𘐠",
     "chinese": "天伤（星命）",
-    "english": "heavenly damage (astrology)"
+    "english": "Heavenly Wound star (malefic star; astrology)"
   },
   {
     "tangut": "𘓺𘔧",
@@ -78612,7 +78612,7 @@
   {
     "tangut": "𘔘𗍠",
     "chinese": "黄芩（药名）（植物）",
-    "english": "scutellaria baicalensis (medicine name) (plant)"
+    "english": "Baikal skullcap root (Scutellaria baicalensis; medicinal herb, plant)"
   },
   {
     "tangut": "𘔘𗐺",
@@ -78667,22 +78667,22 @@
   {
     "tangut": "𘔘𘊞",
     "chinese": "荭蓼（药名）（植物）音弘农（地名）",
-    "english": "prince's-feather / Persicaria orientalis (medicine, plant); Hongnong (phonetic loan, place name)"
+    "english": "prince's-feather (Persicaria orientalis; medicinal herb, plant); also transcribes Hongnong (place name)"
   },
   {
     "tangut": "𘔘𘌜",
     "chinese": "黄檗（药名）（植物）",
-    "english": "phellodendron (medicine name) (plant)"
+    "english": "Amur cork tree bark / phellodendron bark (Phellodendron amurense; medicinal herb, plant)"
   },
   {
     "tangut": "𘔘𘍑",
     "chinese": "黄连（药名）（植物）",
-    "english": "coptis chinensis (medicine name) (plant)"
+    "english": "Chinese goldthread rhizome / coptis root (Coptis chinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𘔘𘔺",
     "chinese": "黄耆（药名）（植物）",
-    "english": "astragalus (medicine name) (plant)"
+    "english": "astragalus root / milkvetch root (Astragalus membranaceus; medicinal herb, plant)"
   },
   {
     "tangut": "𘔘𘔺𗙢",
@@ -78692,7 +78692,7 @@
   {
     "tangut": "𘔘𘞈",
     "chinese": "黄丹（铅丹）（矿物）（药名）",
-    "english": "huangdan (lead dan) (mineral) (medicine name)"
+    "english": "minium / red lead (lead tetroxide; mineral, medicine)"
   },
   {
     "tangut": "𘔚𗔛",
@@ -78757,7 +78757,7 @@
   {
     "tangut": "𘔜𗐐",
     "chinese": "沉香（药名）（植物）",
-    "english": "agarwood (medicine name) (plant)"
+    "english": "agarwood / aloeswood (Aquilaria sinensis; medicinal herb, plant)"
   },
   {
     "tangut": "𘔜𗑃",
@@ -78827,7 +78827,7 @@
   {
     "tangut": "𘔜𗟻",
     "chinese": "陈皮（药名）（植物）",
-    "english": "tangerine peel (medicine name) (plant)"
+    "english": "aged tangerine peel (Citrus reticulata; medicinal herb, plant)"
   },
   {
     "tangut": "𘔜𗠚",
@@ -79227,7 +79227,7 @@
   {
     "tangut": "𘔭𘔮𗎭",
     "chinese": "钱财宫（星命）",
-    "english": "money palace (astrology)"
+    "english": "House of Wealth (astrology)"
   },
   {
     "tangut": "𘔭𘜔",
@@ -79262,7 +79262,7 @@
   {
     "tangut": "𘔮𗎭",
     "chinese": "钱财宫（星命）",
-    "english": "money palace (astrology)"
+    "english": "House of Wealth (astrology)"
   },
   {
     "tangut": "𘔮𗑩",
@@ -79462,7 +79462,7 @@
   {
     "tangut": "𘔳𘜘",
     "chinese": "得气（星命）",
-    "english": "get qi (astrology)"
+    "english": "gaining qi / flourishing qi phase (astrology)"
   },
   {
     "tangut": "𘔳𘟉𘟉",
@@ -79552,7 +79552,7 @@
   {
     "tangut": "𘔺𗙓𗫱",
     "chinese": "麒麟竭（药名）（植物）",
-    "english": "kirin extract (medicine name) (plant)"
+    "english": "dragon's blood resin (Daemonorops draco; medicinal herb, plant)"
   },
   {
     "tangut": "𘔺𗚊",
@@ -79597,12 +79597,12 @@
   {
     "tangut": "𘔺𘟣",
     "chinese": "有气（星命）",
-    "english": "aura (astrology)"
+    "english": "having vital qi / vigorous phase (astrology)"
   },
   {
     "tangut": "𘔻𗇃",
     "chinese": "羌活（药名）（植物）",
-    "english": "qianghuo (medicine name) (plant)"
+    "english": "notopterygium root (Notopterygium incisum; medicinal herb, plant)"
   },
   {
     "tangut": "𘔼𗆼",
@@ -80092,7 +80092,7 @@
   {
     "tangut": "𘕕𗍝",
     "chinese": "三刑（星命）",
-    "english": "three punishments (astrology)"
+    "english": "Three Punishments (three-way clash of Earthly Branches; astrology)"
   },
   {
     "tangut": "𘕕𗍬",
@@ -80122,7 +80122,7 @@
   {
     "tangut": "𘕕𗏣𗦳",
     "chinese": "三方主（星命）",
-    "english": "tripartite master (astrology)"
+    "english": "triplicity ruler / lord of the three trine houses (astrology)"
   },
   {
     "tangut": "𘕕𗐯",
@@ -80147,12 +80147,12 @@
   {
     "tangut": "𘕕𗖠",
     "chinese": "三合（星命）",
-    "english": "sanhe (astrology)"
+    "english": "Three Harmonies / trine combination (astrology)"
   },
   {
     "tangut": "𘕕𗖠𗎭",
     "chinese": "三合宫（星命）",
-    "english": "sanhe palace (astrology)"
+    "english": "trine house / house in Three Harmonies (astrology)"
   },
   {
     "tangut": "𘕕𗚠",
@@ -80247,7 +80247,7 @@
   {
     "tangut": "𘕕𗤷",
     "chinese": "三命（星命）",
-    "english": "three lives (astrology)"
+    "english": "Three Fates / fate-calculation by year, month, and day (astrology)"
   },
   {
     "tangut": "𘕕𗥃",
@@ -80317,7 +80317,7 @@
   {
     "tangut": "𘕕𗲠",
     "chinese": "三空（星命）",
-    "english": "sankong (astrology)"
+    "english": "Three Voids (three vacuity stars or void pillars; astrology)"
   },
   {
     "tangut": "𘕕𗴮",
@@ -80332,7 +80332,7 @@
   {
     "tangut": "𘕕𗵫",
     "chinese": "三星（星命）",
-    "english": "Three Stars (astrology)"
+    "english": "Three Stars (auspicious stellar triad; astrology)"
   },
   {
     "tangut": "𘕕𗶚",
@@ -80592,7 +80592,7 @@
   {
     "tangut": "𘕘𗊛",
     "chinese": "紫草（药名）（植物）",
-    "english": "comfrey (medicine name) (plant)"
+    "english": "gromwell root / lithospermum (Lithospermum erythrorhizon; medicinal herb, plant)"
   },
   {
     "tangut": "𘕘𗍏",
@@ -80667,7 +80667,7 @@
   {
     "tangut": "𘕘𗤩",
     "chinese": "紫菀（药名）（植物）",
-    "english": "aster (medicine name) (plant)"
+    "english": "Tatarian aster root (Aster tataricus; medicinal herb, plant)"
   },
   {
     "tangut": "𘕘𗤩𗙢",
@@ -80687,12 +80687,12 @@
   {
     "tangut": "𘕘𗧪",
     "chinese": "紫贝动物（药名）",
-    "english": "purple shellfish (medicine name)"
+    "english": "cowrie shell (Mauritia arabica; medicine)"
   },
   {
     "tangut": "𘕘𗫍𗆪",
     "chinese": "紫石英（矿物）（药名）",
-    "english": "amethyst (mineral) (medicine name)"
+    "english": "purple fluorite / amethyst (mineral, medicine)"
   },
   {
     "tangut": "𘕘𗫖",
@@ -80727,7 +80727,7 @@
   {
     "tangut": "𘕘𗴺",
     "chinese": "芝麻（药名）（植物）",
-    "english": "sesame (medicine name) (plant)"
+    "english": "sesame seed (Sesamum indicum; medicinal herb, plant)"
   },
   {
     "tangut": "𘕘𗵟",
@@ -81607,7 +81607,7 @@
   {
     "tangut": "𘖨𗥛",
     "chinese": "龙骨（动物骨骼化石）（药名）",
-    "english": "dragon bone (fossilized animal bones) (medicine name)"
+    "english": "dragon bone (fossilized mammal bone; medicine)"
   },
   {
     "tangut": "𘖨𗥛𗴂",
@@ -81622,7 +81622,7 @@
   {
     "tangut": "𘖨𗿖",
     "chinese": "龙眼（药名）（植物）",
-    "english": "longan (medicine name) (plant)"
+    "english": "longan aril / longan fruit (Dimocarpus longan; medicinal herb, plant)"
   },
   {
     "tangut": "𘖨𘉿",
@@ -81642,12 +81642,12 @@
   {
     "tangut": "𘖨𘕧",
     "chinese": "龙脑（药名）（植物）",
-    "english": "borneol (Dryobalanops camphor, medicine name) (plant)"
+    "english": "borneol camphor (Dryobalanops aromatica; medicinal herb, plant)"
   },
   {
     "tangut": "𘖨𘘄",
     "chinese": "龙齿（动物牙齿化石）（药名）",
-    "english": "dragon teeth (fossilized animal teeth) (medicine name)"
+    "english": "dragon tooth (fossilized mammal tooth; medicine)"
   },
   {
     "tangut": "𘖫𗔿",
@@ -82132,7 +82132,7 @@
   {
     "tangut": "𘗡𗎭",
     "chinese": "宫室（星命）",
-    "english": "palace (astrology)"
+    "english": "astrological houses / mansions (astrology)"
   },
   {
     "tangut": "𘗡𗝂",
@@ -82407,7 +82407,7 @@
   {
     "tangut": "𘗽𗎭",
     "chinese": "寿宫（星命）",
-    "english": "shougong (astrology)"
+    "english": "House of Longevity (astrology)"
   },
   {
     "tangut": "𘗽𗡪",
@@ -82602,7 +82602,7 @@
   {
     "tangut": "𘘄𗷲",
     "chinese": "水银（矿物）（药名）",
-    "english": "mercury (mineral) (medicine name)"
+    "english": "mercury / quicksilver (mineral, medicine)"
   },
   {
     "tangut": "𘘄𘁙",
@@ -82647,7 +82647,7 @@
   {
     "tangut": "𘘄𘴁",
     "chinese": "水旦（药名）（植物）",
-    "english": "shuidan (medicine name) (plant)"
+    "english": "lotus (Nelumbo nucifera; archaic name, medicinal herb, plant)"
   },
   {
     "tangut": "𘘅𗁏",
@@ -83787,7 +83787,7 @@
   {
     "tangut": "𘙼𗜐𗇟",
     "chinese": "觜火猴（星命）",
-    "english": "fire monkey (astrology)"
+    "english": "Zui Fire-Monkey (Turtle Beak lunar mansion; astrology)"
   },
   {
     "tangut": "𘙼𗠉",
@@ -84042,7 +84042,7 @@
   {
     "tangut": "𘚔𗦳",
     "chinese": "末主（星命）",
-    "english": "last lord (astrology)"
+    "english": "final ruler / ruling planet of late life (astrology)"
   },
   {
     "tangut": "𘚔𗱋",
@@ -84732,7 +84732,7 @@
   {
     "tangut": "𘛂𗎭",
     "chinese": "迁移宫（星命）",
-    "english": "migration palace (astrology)"
+    "english": "House of Travel and Migration (astrology)"
   },
   {
     "tangut": "𘛂𗘞",
@@ -85257,7 +85257,7 @@
   {
     "tangut": "𘛫𗐐",
     "chinese": "刘向（人名）音零香（药名）（植物）",
-    "english": "Liu Xiang (personal name); also transcribes lingxiang (fragrant herb, medicine name) (plant)"
+    "english": "Liu Xiang (personal name); also transcribes fragrant lysimachia / lingxiang (Lysimachia foenum-graecum; medicinal herb, plant)"
   },
   {
     "tangut": "𘛫𗒅",
@@ -85312,7 +85312,7 @@
   {
     "tangut": "𘛫𗰂",
     "chinese": "硫黄（矿物）（药名）",
-    "english": "sulfur (mineral) (medicine name)"
+    "english": "sulfur (mineral, medicine)"
   },
   {
     "tangut": "𘛫𗵟",
@@ -85362,7 +85362,7 @@
   {
     "tangut": "𘛫𘔘",
     "chinese": "硫磺（矿物）（药名）",
-    "english": "sulfur (mineral) (medicine name)"
+    "english": "sulfur (mineral, medicine)"
   },
   {
     "tangut": "𘛫𘝗",
@@ -85392,7 +85392,7 @@
   {
     "tangut": "𘛮𘂆",
     "chinese": "檠子（器名）",
-    "english": "tetsuko (utensil name)"
+    "english": "lampstand / wooden frame (utensil)"
   },
   {
     "tangut": "𘛯𗄋",
@@ -85542,7 +85542,7 @@
   {
     "tangut": "𘛽𗎭",
     "chinese": "身宫（星命）",
-    "english": "body palace (astrology)"
+    "english": "House of the Body (astrology)"
   },
   {
     "tangut": "𘛽𗓆",
@@ -85592,7 +85592,7 @@
   {
     "tangut": "𘛽𗤷𗎭",
     "chinese": "身命宫（星命）",
-    "english": "life palace (astrology)"
+    "english": "Houses of Body and Life (astrology)"
   },
   {
     "tangut": "𘛽𗦻",
@@ -85762,7 +85762,7 @@
   {
     "tangut": "𘜄𗎭",
     "chinese": "对宫（星命）",
-    "english": "opposite palace (astrology)"
+    "english": "opposite house (astrology)"
   },
   {
     "tangut": "𘜄𗤋",
@@ -85927,7 +85927,7 @@
   {
     "tangut": "𘜑𗊋",
     "chinese": "钵子（器名）",
-    "english": "bowl (utensil name)"
+    "english": "earthenware bowl / alms bowl (vessel)"
   },
   {
     "tangut": "𘜑𗸅𗑰",
@@ -85937,7 +85937,7 @@
   {
     "tangut": "𘜑𘂆",
     "chinese": "钵子（器名）",
-    "english": "bowl (utensil name)"
+    "english": "earthenware bowl / alms bowl (vessel)"
   },
   {
     "tangut": "𘜓𗗧",
@@ -86172,7 +86172,7 @@
   {
     "tangut": "𘜲𗏹",
     "chinese": "芍药（药名）（植物）",
-    "english": "peony (medicine name) (plant)"
+    "english": "peony root (Paeonia lactiflora; medicinal herb, plant)"
   },
   {
     "tangut": "𘜲𗜠𗨍",
@@ -86187,7 +86187,7 @@
   {
     "tangut": "𘜲𗶩𗰂",
     "chinese": "熟地黄（药名）（植物）",
-    "english": "prepared rehmannia root (medicine name) (plant)"
+    "english": "prepared rehmannia root (Rehmannia glutinosa; medicinal herb, plant)"
   },
   {
     "tangut": "𘜲𘋼𘐆",
@@ -86232,7 +86232,7 @@
   {
     "tangut": "𘜳𗊋",
     "chinese": "托子（器名）",
-    "english": "tray (utensil name)"
+    "english": "tray / saucer / cup-stand (vessel)"
   },
   {
     "tangut": "𘜳𗑙",
@@ -86387,7 +86387,7 @@
   {
     "tangut": "𘜶𗜍",
     "chinese": "大煞（星命）",
-    "english": "da sha (astrology)"
+    "english": "Great Malefic Star / major baleful influence (astrology)"
   },
   {
     "tangut": "𘜶𗞔𘇇",
@@ -86732,7 +86732,7 @@
   {
     "tangut": "𘜶𘕂",
     "chinese": "大运（星命）",
-    "english": "great luck (astrology)"
+    "english": "major fortune cycle / ten-year luck period (astrology)"
   },
   {
     "tangut": "𘜶𘕋",
@@ -86757,7 +86757,7 @@
   {
     "tangut": "𘜶𘚢",
     "chinese": "大轮（星命）",
-    "english": "big wheel (astrology)"
+    "english": "major cycle wheel / great wheel of fortune (astrology)"
   },
   {
     "tangut": "𘜶𘚻",
@@ -86817,12 +86817,12 @@
   {
     "tangut": "𘜸𗫍",
     "chinese": "磁石（矿物）（药名）",
-    "english": "magnet (mineral) (medicine name)"
+    "english": "magnetite / lodestone (mineral, medicine)"
   },
   {
     "tangut": "𘜸𗰂",
     "chinese": "雌黄（矿物）（药名）",
-    "english": "orpiment (mineral) (medicine name)"
+    "english": "orpiment (mineral, medicine)"
   },
   {
     "tangut": "𘜸𗹨",
@@ -86847,7 +86847,7 @@
   {
     "tangut": "𘜸𘔘",
     "chinese": "雌黄（矿物）（药名）",
-    "english": "orpiment (mineral) (medicine name)"
+    "english": "orpiment (mineral, medicine)"
   },
   {
     "tangut": "𘜸𘞨𗁬",
@@ -86867,7 +86867,7 @@
   {
     "tangut": "𘜻𘁂",
     "chinese": "耙叶（器名）",
-    "english": "rake (utensil name)"
+    "english": "rake blade / rake tine (utensil)"
   },
   {
     "tangut": "𘜻𘞰",
@@ -87377,7 +87377,7 @@
   {
     "tangut": "𘝞𗴢",
     "chinese": "敬文（星命）",
-    "english": "jingwen (astrology)"
+    "english": "Jingwen (name of a star or astrological configuration; astrology)"
   },
   {
     "tangut": "𘝞𗵫",
@@ -88462,7 +88462,7 @@
   {
     "tangut": "𘝾𗫍",
     "chinese": "理石（矿物）（药名）",
-    "english": "marble (mineral) (medicine name)"
+    "english": "fibrous gypsum / lishi (mineral, medicine)"
   },
   {
     "tangut": "𘝾𗬐",
@@ -88707,7 +88707,7 @@
   {
     "tangut": "𘞐𗏹",
     "chinese": "芍药（药名）（植物）",
-    "english": "peony (medicine name) (plant)"
+    "english": "peony root (Paeonia lactiflora; medicinal herb, plant)"
   },
   {
     "tangut": "𘞐𗏹𗨍",
@@ -88732,7 +88732,7 @@
   {
     "tangut": "𘞐𗶩𘔘",
     "chinese": "熟地黄（药名）（植物）",
-    "english": "prepared rehmannia root (medicine name) (plant)"
+    "english": "prepared rehmannia root (Rehmannia glutinosa; medicinal herb, plant)"
   },
   {
     "tangut": "𘞐𗽕",
@@ -89057,7 +89057,7 @@
   {
     "tangut": "𘞶𘔘𘁂",
     "chinese": "蒲公英（药名）（植物）",
-    "english": "dandelion (medicine name) (plant)"
+    "english": "dandelion (Taraxacum mongolicum; medicinal herb, plant)"
   },
   {
     "tangut": "𘞶𘕷",
@@ -89167,7 +89167,7 @@
   {
     "tangut": "𘟌𗥦",
     "chinese": "椒（药名）（植物）",
-    "english": "pepper (medicine name) (plant)"
+    "english": "prickly ash / Sichuan pepper (Zanthoxylum; medicinal herb, plant)"
   },
   {
     "tangut": "𘟌𗰞",
@@ -89177,12 +89177,12 @@
   {
     "tangut": "𘟌𗴂",
     "chinese": "白葫椒（药名）（植物）",
-    "english": "white pepper (medicine name) (plant)"
+    "english": "white pepper (Piper nigrum; medicinal herb, plant)"
   },
   {
     "tangut": "𘟌𗺉",
     "chinese": "干姜（植物）根茎（药名）",
-    "english": "dried ginger (plant) rhizome (medicine name)"
+    "english": "dried ginger rhizome (Zingiber officinale; medicinal herb, plant)"
   },
   {
     "tangut": "𘟌𘕰",
@@ -89897,7 +89897,7 @@
   {
     "tangut": "𘟩𗓈𗎭",
     "chinese": "印服宫（星命）",
-    "english": "Seal-and-Robe Palace (astrology)"
+    "english": "House of Seal and Official Robe (astrology)"
   },
   {
     "tangut": "𘟩𗫿",
@@ -90027,7 +90027,7 @@
   {
     "tangut": "𘟪𘁂",
     "chinese": "铁叶（器名）",
-    "english": "iron leaf (utensil name)"
+    "english": "iron plate / sheet-iron blade (utensil)"
   },
   {
     "tangut": "𘟪𘅩",

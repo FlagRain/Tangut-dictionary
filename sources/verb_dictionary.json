@@ -1,31 +1,31 @@
 {
-  "version": "2026-12-25.v3-14slot",
+  "version": "2026-12-26.v3.1-14slot-jiyue2023",
   "title": "西夏語動詞檢索 Verbinator",
   "titleEn": "Tangut Verbinator",
-  "totalEntries": 775,
-  "curatedCount": 162,
+  "totalEntries": 783,
+  "curatedCount": 170,
   "alternatingCount": 66,
   "withDirPrefix": 469,
-  "withTibetan": 249,
+  "withTibetan": 266,
   "volitionality": {
-    "autonomous": 335,
+    "autonomous": 341,
     "both": 295,
-    "heteronomous": 145
+    "heteronomous": 147
   },
   "transitivity": {
-    "vt": 224,
+    "vt": 230,
     "aux": 14,
-    "vi/vt": 45,
+    "vi/vt": 46,
     "vdt": 63,
-    "vi": 429
+    "vi": 430
   },
   "quadrants": {
-    "tr_auto": 206,
+    "tr_auto": 212,
     "aux": 14,
     "tr_both": 78,
-    "tr_het": 48,
+    "tr_het": 49,
     "intr_auto": 127,
-    "intr_het": 87,
+    "intr_het": 88,
     "intr_both": 215
   },
   "classes": {
@@ -36,15 +36,15 @@
     "class5": 9,
     "voicing": 20,
     "tense_vowel": 18,
-    "invariant": 679
+    "invariant": 687
   },
   "frames": {
-    "ERG-ABS/AntiERG": 196,
+    "ERG-ABS/AntiERG": 201,
     "CAUS/APPL": 11,
-    "EXP-ABS/AntiERG": 37,
+    "EXP-ABS/AntiERG": 38,
     "ERG/ABS-DAT-ABS": 64,
-    "ABS-LOC/ALL": 89,
-    "ABS": 349,
+    "ABS-LOC/ALL": 90,
+    "ABS": 350,
     "ABS-COM": 26,
     "COP/EQU": 3
   },
@@ -125,7 +125,7 @@
       "trigger": "1SG/2SG→3 或反身賓語取 B 幹 𗠔",
       "agr": "極高頻槽位 +1 助動詞：1SG→3 作 𗠔𗧓、2SG→3 作 𗠔𘉞、1/2PL→3 仍用 A 幹 𗟻𗐱",
       "tib": "bcug / 'jug par byed (使動助動詞)",
-      "note": "《文海》明言「𗟻𗫂𗠔𘃞𘒣𗡼𗗙𘘥」（指出 𗟻 與 𗠔 皆為虛詞）。雖具 1/2SG 施事變體 -𗠔 pho²，然其前永不接動詞前綴，且添加助動詞時不後移，確屬槽位 +3 派生性使役後綴而非助動詞。",
+      "note": "《文海》明言「𗟻𗫂𗠔𘃞𘒣𗡼𗗙𘘥」（指出 𗟻 與 𗠔 皆為虛詞）。雖具 1/2SG 施事變體 -𗠔 pho²，然其前永不接動詞前綴，且添加助動詞時不後移，確屬槽位 +3 派生性使役後綴而非助動詞。 【《八千頌般若經》§§10–12】使動後綴 𗟻 可於連續並列小句中逐句複現。",
       "agrAtt": [
         "-𘉞 2SG",
         "-𗧓 1SG",
@@ -190,7 +190,8 @@
       "ex": {
         "tangut": "𗍳𗤶𗯴𗋚𗡣，𗕣𗔊𘅇𗛈。",
         "chinese": "「當於心中省察，勿生瞋怒。」"
-      }
+      },
+      "note": "【《八千頌般若經》§§96, 99 考辨】與無情態限制之 𗄈 śjwo¹ 形成對立：𗛈 śjwi¹ 僅見於祈願（OPT）、道義／必要（藏將來時 bya、梵 FPP）及禁止式 𘅇𗛈 等非現實情態，且不加 𗦇。"
     },
     {
       "a": "𘜘",
@@ -486,7 +487,8 @@
         "chinese": "「今我等各自以得少智為足（字面義：自以為大）。」"
       },
       "dirFlex": "lexical_virtual",
-      "dirNote": "虛擬位移詞彙化（朝己・獲得類）：完整體／命令式傾向詞彙化搭配 𗌽-。"
+      "dirNote": "虛擬位移詞彙化（朝己・獲得類）：完整體／命令式傾向詞彙化搭配 𗌽-。",
+      "note": "【《八千頌般若經》§85】為 𘜘「得」之 B 幹，於 1SG→3 處規律作 𗵗𗧓（對譯藏 rnyed pa、梵 labhate）。"
     },
     {
       "a": "𘘭",
@@ -1238,7 +1240,7 @@
       "tplSlot": "deriv_2",
       "dirFlex": "orientable_motion",
       "dirNote": "全庫趨向可易性最高之趨向動詞（可搭 5 個系列一前綴）：高頻 𘙇- 向此方 (15)、𗱢- 朝下降雨雪 (4)、𘙌- 向心返回 (4)、𗋚- 朝外流 (1)、𗞞- 離心 (1)；詞幹 𗄼 見 𘙇-/𘙌-。緊接動詞後為槽位 +2 派生向向伴隨運動後綴（CISLOC，如 𘙌𗷝𗫡𗆐）。",
-      "note": "趨向動詞「來」（Class III）。字下另存同音同形之槽位 +2 派生性向向伴隨運動後綴 -𗄼 la¹ / -𗆐 lleh²，位於詞幹與 +1 施用之後、+3 使役之前，添加助動詞時留於主動詞後。"
+      "note": "趨向動詞「來」（Class III）。字下另存同音同形之槽位 +2 派生性向向伴隨運動後綴 -𗄼 la¹ / -𗆐 lleh²，位於詞幹與 +1 施用之後、+3 使役之前，添加助動詞時留於主動詞後。 【《八千頌般若經》§§13–15, 17, 20, 24, 31, 40】高頻用於 𗢞𘊄𘄭𗫳𗄼「惡魔懷惱害之心而來」。"
     },
     {
       "a": "𗶹",
@@ -1794,7 +1796,7 @@
         "ch": "𗓁",
         "rel": "意願性對立（非自主「聽見/聞」𗓁/𗔘 ↔ 藏 thos）"
       },
-      "note": "與 𗓁/𗔘（非意願「聽見」thos）構成嚴格意願性最小對立對：佛經中呼喚「諦聽！」用自主動詞 𘕎/𗨉，敘述「如是我聞」用非自主 𗓁/𗔘。",
+      "note": "與 𗓁/𗔘（非意願「聽見」thos）構成嚴格意願性最小對立對：佛經中呼喚「諦聽！」用自主動詞 𘕎/𗨉，敘述「如是我聞」用非自主 𗓁/𗔘。 【《八千頌般若經》§§22, 35, 38, 57, 91】2SG→3 作 𗨉𘉞；§22 𗅋𗨉𗖵 以 𗖵 構成副動詞對譯梵分詞 aśṛṇvan。",
       "dirs": [
         "𗋚 OUT(DIR1)"
       ],
@@ -1927,7 +1929,8 @@
       "agr": "與 𘎪/𘀽 同源異調，佛典引用語極常見",
       "tib": "smra / gsungs (自主「說」)",
       "dirs": [
-        "𘙇 AWAY(DIR1)"
+        "𘙇 AWAY(DIR1)",
+        "𘙇"
       ],
       "agrAtt": [
         "-𗧓 1SG",
@@ -1941,7 +1944,8 @@
       "ex": {
         "tangut": "𘕣𘀽𘉞？",
         "chinese": "「汝言何事？」"
-      }
+      },
+      "note": "【《八千頌般若經》§77】帶趨向前綴 𘙇- 與 1SG 一致作 𘙇𘀽𗧓「我已宣說」，對應藏語 bstan to、梵語 deśitaḥ。"
     },
     {
       "a": "𗣗",
@@ -3204,7 +3208,8 @@
       "ex": {
         "tangut": "𘟙𘘤𘄽𘙧𗔛，𗶤𗅄𗀔𗶠𗖵，𗀐𗰓𗳬𘉞。",
         "chinese": "「大王衣美裘、坐厚氈，何由知寒？」"
-      }
+      },
+      "note": "【《八千頌般若經》§§72, 75, 81】𗬢𘗌𗔛𗦇「應披堅固甲冑」，對應藏語 go cha bgo dgos、梵語 saṃnāhaḥ saṃnāhyaḥ。"
     },
     {
       "a": "𗠦",
@@ -3672,7 +3677,8 @@
       "ex": {
         "tangut": "𗾫𗫂𘌽𘋟𘟂𘘥𗥞𗇋𘞌𘙇𘎪。",
         "chinese": "救度者說：“想是此岸。”"
-      }
+      },
+      "note": "【《八千頌般若經》§§93, 106】置於動詞短語之後（𘜘𗟻𗦇𘟂、𘕿𘞌𘃽𘟂），主語皆為第一人稱，類比藏語句末 yin 表未來承諾之示證義。"
     },
     {
       "a": "𘒣",
@@ -3825,7 +3831,7 @@
         "chinese": "哪個東西不是存在的，那個東西就應被說成是無（非存在者即謂無）。"
       },
       "tplSlot": "deriv_4",
-      "note": "依據十四槽位動詞模板，-𗦇 lli̱w² 屬槽位 +4 派生性應然後綴而非助動詞：於 𘓟𗦇𘖑𗰁 中 -𗦇 留於主動詞 𘓟 後，而否定前綴 𘖑- 移至真正助動詞 𗰁 前。須與同形受動名化後附詞 =𗦇 嚴格區分。"
+      "note": "依據十四槽位動詞模板，-𗦇 lli̱w² 屬槽位 +4 派生性應然後綴而非助動詞：於 𘓟𗦇𘖑𗰁 中 -𗦇 留於主動詞 𘓟 後，而否定前綴 𘖑- 移至真正助動詞 𗰁 前。須與同形受動名化後附詞 =𗦇 嚴格區分。 【《八千頌般若經》§24 對勘】絕大多數用例（§§23, 35, 38, 72, 75, 81, 89, 95, 99–102, 109）表道義／必要情態，精確對應藏語將來時 bya/dgos/'tshal 與梵語必要分詞（FPP）；少數作名物化（§§25–26, 85）。"
     },
     {
       "a": "𗄈",
@@ -3867,7 +3873,8 @@
       "ex": {
         "tangut": "𗕣𗄈𘒮𗑠𗈜𘅍𘏞𘛛𗫂𗰓𘟣？",
         "chinese": "生起了嗔忿，脫離了忍耐之後，（那個人）怎麼可能擁有菩提？"
-      }
+      },
+      "note": "【《八千頌般若經》表 4.1】涵蓋 19 類藏梵對譯（現在／將來／過去與輕動詞結構），無非現實情態限制且可接 𗦇（§89），對比限用於非現實情態之 𗛈。"
     },
     {
       "a": "𘟣",
@@ -3972,7 +3979,8 @@
       "tib": "'gyur / gyur (འགྱུར，非自主「變成」)",
       "dirs": [
         "𗞞 TOW(DIR1)",
-        "𘗐 TOW(DIR2/OPT)"
+        "𘗐 TOW(DIR2/OPT)",
+        "𘗐"
       ],
       "negs": [
         "𗅋 NEG.IPFV",
@@ -3996,7 +4004,7 @@
         "chinese": "所謂菩提者，此一切皆成一味平等。"
       },
       "tplSlot": "clause_matrix",
-      "note": "變化類實義動詞「成為、變成」，可作以子句或名詞為論元的謂語並獨立攜帶動詞前綴，區別於模板內派生後綴。"
+      "note": "變化類實義動詞「成為、變成」，可作以子句或名詞為論元的謂語並獨立攜帶動詞前綴，區別於模板內派生後綴。 【《八千頌般若經》§86】帶祈願前綴 𘗐- 作 𘗐𗨻「願成為」，對應藏語 'gyur bar bya、梵語 bhavitavyam。"
     },
     {
       "a": "𗩱",
@@ -5819,7 +5827,8 @@
       "ex": {
         "tangut": "𗠁𘟛𗳒𗹪𗽀𗰣𘞌𗒘𗸸𗤋𗿳",
         "chinese": "當以勝慧破壞（諸法），連一點微粒都不攀緣的時候……"
-      }
+      },
+      "note": "【《八千頌般若經》§§53, 62】對應藏語 zhig pa「毀壞」，對比 §54 𗋃 = zad pa「耗盡」。"
     },
     {
       "a": "𗑗",
@@ -6337,7 +6346,9 @@
       "ex": {
         "tangut": "[𗠁𘟛𗳌𘋟𗫡𘝶𗦜𗆫𗦇]𗅋𗤄。",
         "chinese": "「彼不問當云何思惟般若波羅蜜多。」"
-      }
+      },
+      "tib": "rnal 'byor du byed pa / sems (梵 yogam āpadyate / bhāvayati)",
+      "note": "【《八千頌般若經》§§2, 8, 23, 52, 66, 102】既單用譯「思惟／作意／瑜伽」，亦組輕動詞 𗆫𘃡 譯藏語 sems。"
     },
     {
       "a": "𘓟",
@@ -7551,7 +7562,8 @@
       "ex": {
         "tangut": "𘓂𘙌𘏞𘛛𗹡𗹬𗋕𗍊𘌽𗫦𗥤",
         "chinese": "哪個菩提勇識像那樣知曉了這種學習，"
-      }
+      },
+      "note": "【《八千頌般若經》§§2, 59–60, 107–111】1SG→3 作 𗫦𗧓；學處名化作 𗫦𘏚（對應梵 śikṣitavyam）。"
     },
     {
       "a": "𗦁",
@@ -7680,7 +7692,7 @@
         "chinese": "之後卻用盡財物而返回的話是不可以的。"
       },
       "tplSlot": "clause_matrix",
-      "note": "以子句為論元的獨立實義動詞「盡、竭」，其前可獨立攜帶動詞前綴，非模板內派生性後綴。"
+      "note": "以子句為論元的獨立實義動詞「盡、竭」，其前可獨立攜帶動詞前綴，非模板內派生性後綴。 【《八千頌般若經》§§54, 62】精確對應藏譯 A 系統 zad pa「耗盡」，與 §53/62 𗹪 = zhig pa「毀壞」形成對勘判準。"
     },
     {
       "a": "𗢵",
@@ -7793,7 +7805,8 @@
         "chinese": "「故恐吾弟捨身。」"
       },
       "dirFlex": "lexical_virtual",
-      "dirNote": "虛擬位移詞彙化（離心・生出／離散類）：完整體／命令式傾向詞彙化搭配 𗋚-。"
+      "dirNote": "虛擬位移詞彙化（離心・生出／離散類）：完整體／命令式傾向詞彙化搭配 𗋚-。",
+      "note": "【《八千頌般若經》§§26, 72】對應藏語 'dor / ma btang、梵語 parityajati。"
     },
     {
       "a": "𗬁",
@@ -8879,7 +8892,9 @@
         "chinese": "你們二人各自竭力奔跑，先到者得之。（Leilin, 04.12B.1）"
       },
       "dirFlex": "coexpression",
-      "dirNote": "協同表意：搭 𗋚- 表「驅逐、驅趕」；搭 𗞞- 表「脫（衣）」。"
+      "dirNote": "協同表意：搭 𗋚- 表「驅逐、驅趕」；搭 𗞞- 表「脫（衣）」。",
+      "tib": "so sor bshags pa / mthol tshangs (自主「發露懺悔」，梵 pratideśayati)",
+      "note": "【《八千頌般若經》§§79, 83】𘎼𘎪 對譯藏譯 A 系統 mthol tshangs、B 系統 so sor bshags pa。"
     },
     {
       "a": "𗧯",
@@ -12178,7 +12193,9 @@
       "ex": {
         "tangut": "𗩴𗾖𘈷𗧓𘆄𘋢𗥤𗗙𘂫𗫻𗧐𗇘𘕥𘜘",
         "chinese": "善男子！我等證得菩薩解脫，名為：幻住。 (Son of Good Family, we have realized a bodhisattva liberation known as illusory"
-      }
+      },
+      "tib": "'tshang rgya bar 'gyur (非自主成佛) / mngon du byed (自主現證)",
+      "note": "【《八千頌般若經》§§4–5, 112】藏語嚴分非自主 'tshang rgya bar 'gyur 與自主 mngon (sum) du byed，西夏譯本皆統譯為 𘕥 ljạ¹「證」。"
     },
     {
       "a": "𘜄",
@@ -12410,7 +12427,9 @@
       "ex": {
         "tangut": "𘟂，𘙌𗪲𘉞𗌭𗱕𗂧𗄊𘀍𘋩𗥦𗨳。𗣭𘟙𗋕",
         "chinese": "你把他招来，则诸国皆来投奔你。”秦王"
-      }
+      },
+      "tib": "byin gyis rlob (加持／攝受，梵 adhiṣṭhāsyati)",
+      "note": "【《八千頌般若經》§55】𗪲𗒐 對應藏譯 A 系統 byin gyis rlob、梵語 adhiṣṭhāsyati。"
     },
     {
       "a": "𗽷",
@@ -12942,7 +12961,7 @@
       "frameDetail": "伴隨格構式：ABS + COM(𗑠) + V",
       "curated": false,
       "freq": 15,
-      "note": "趨向語義類：dirigée vers T, déplacement S / 朝向受事（T），主語位移。",
+      "note": "趨向語義類：dirigée vers T, déplacement S / 朝向受事（T），主語位移。 【《八千頌般若經》§§64, 68, 71, 78, 82, 84–85, 88】與 𗑸/𗔼 組成 𗑸𗉜／𗔼𗉜，對譯藏語 'thab / rtsod、梵語 kalahāyati / vivadati。",
       "dirs": [
         "𘙇 AWAY(DIR1)"
       ],
@@ -12954,7 +12973,8 @@
       "ex": {
         "tangut": "𗨻，𗱕𘟙𗑠𗦳𗦻𗉜，𘄱𗥫𗗙𘈷𘄱𗩇𗗙𗁦",
         "chinese": "与诸侯争霸，提拔田婴之子田文"
-      }
+      },
+      "tib": "rtsod par byed (自主「爭辯」，梵 vivadati)"
     },
     {
       "a": "𗊞",
@@ -15910,7 +15930,8 @@
       "curated": false,
       "freq": 9,
       "dirs": [
-        "𘙇 AWAY(DIR1)"
+        "𘙇 AWAY(DIR1)",
+        "𘙇"
       ],
       "caseStats": {
         "LOC": 3,
@@ -15920,7 +15941,9 @@
       "ex": {
         "tangut": "𗿳，𗭩𗤨𘘝𘈷𘌽𘟩𗓁𗖵，𘛽𗤶𗊉𗋞，𘚻𘅎𘙇𘇤。",
         "chinese": "於是鈍劣弟子聞此印已，身心濡澤，歡喜踊躍。（As soon as I, the unintelligent disciple, heard this seal, my body and mind we"
-      }
+      },
+      "tib": "yi rangs par 'gyur (歡喜踊躍，梵 udagra)",
+      "note": "【《八千頌般若經》§§44, 63, 69】帶趨向前綴 𘙇- 作 𗤶𘅎𘙇𘇤「內心歡喜雀躍」，對譯藏語 dga' mgu yi rangs par 'gyur。"
     },
     {
       "a": "𘏿",
@@ -16244,7 +16267,9 @@
       "ex": {
         "tangut": "𗺌𗟜𗵆𗨄𗱱𗇋𘟣",
         "chinese": "库沙国人产生了对毗卢遮那师的信心，将其奉为主。毗卢遮那师在此地居住一年并修行。如同游行灵鹫山边一样获得神足成就；而西天人有人如…一般报[^71]神足成就。"
-      }
+      },
+      "tib": "lan ldon / slar smra (自主「回答／報復」，梵 pratijalpati)",
+      "note": "【《八千頌般若經》§§85, 87】𗱱𘆏「回罵／報復」，對應藏語 lan ldon、梵語 pratijalpāmi。"
     },
     {
       "a": "𗷌",
@@ -17492,7 +17517,9 @@
       "ex": {
         "tangut": "𘄭𗫳𘘣。𗋕𗖵𗍱𗍫𘒩𘒣𗋚𗨙，𗋕𗡔𘒣𘝞",
         "chinese": "两位（先祖）因此接受诏令，将盟誓书"
-      }
+      },
+      "tib": "'tshe bar byed (自主「惱害」)",
+      "note": "【《八千頌般若經》§§9, 13–20】常與 𘄭 組成 𘄭𗫳，對譯藏語 'tshe bar byed、梵語 viheṭhā。"
     },
     {
       "a": "𗯵",
@@ -19567,7 +19594,9 @@
       "ex": {
         "tangut": "𗿷𗌭𗳱𗗙𘖑𗅫𘃡𗦇𗅔。𗿖𘕘𘉑𗗙𗧹𗞞",
         "chinese": "便不尊重他人。晏子解救了别人的苦难，"
-      }
+      },
+      "tib": "brnyas par byed（否定 𘖑𗅫「不敬／輕毀」，梵 avamanyate）",
+      "note": "【《八千頌般若經》§§41, 47】否定式 𘖑𗅫𗤶𗄈「生起不敬之心」，對譯藏語 brnyas par byed、梵語 avamanyate。"
     },
     {
       "a": "𗌠",
@@ -23211,6 +23240,185 @@
       },
       "curated": true,
       "freq": 35
+    },
+    {
+      "a": "𘄭",
+      "gxA": "tsuh¹",
+      "ghcA": "tsjụ¹",
+      "rhymeA": "1.59",
+      "zh": "傷；惱害（常組 𘄭𗫳 對譯 ḥtshe bar byed / viheṭhā）",
+      "en": "harm, injure, harass",
+      "vol": "autonomous",
+      "tr": "vt",
+      "quad": "tr_auto",
+      "cls": "invariant",
+      "frame": "ERG-ABS/AntiERG",
+      "frameDetail": "A(ABS/ERG) + PAT(𗗙) + 𘄭𗫳；《八千頌般若經》多見 𗢞𘊄……𗗙𘄭𗫳「惡魔惱害（菩薩）」。",
+      "curated": true,
+      "freq": 6,
+      "tib": "'tshe bar byed (自主「惱害」)",
+      "note": "《八千頌般若經・增上慢品》§§9, 13, 15, 17, 20, 24, 31, 40 高頻作複合動詞 𘄭𗫳，對應藏語 'tshe bar byed、梵語 viheṭhām upasaṃharati。",
+      "ex": {
+        "tangut": "𗱕𗢞𘊄𘏞𘛛𗹡𗹬𘜶𗹡𗹬𗗙𘄭𗫳",
+        "chinese": "諸惡魔惱害菩薩摩訶薩，",
+        "source": "《八千頌般若經》§9"
+      }
+    },
+    {
+      "a": "𗘈",
+      "gxA": "rŋwi̱r²",
+      "ghcA": "ŋwer²",
+      "rhymeA": "2.71",
+      "zh": "懈；退懈（𗘈𗆮𗟻 = 使退失精進）",
+      "en": "slacken, lose resolve, fall back",
+      "vol": "heteronomous",
+      "tr": "vi",
+      "quad": "intr_het",
+      "cls": "invariant",
+      "frame": "ABS",
+      "frameDetail": "S(ABS) + 𗘈𗆮（接使動後綴 𗟻 增價為他動使役）。",
+      "curated": true,
+      "freq": 6,
+      "tib": "zad par 'gyur (非自主「耗盡退失」)",
+      "note": "《八千頌般若經・增上慢品》§11 作 𗘈𗆮𗟻「使其退懈」，對應藏語 zad par 'gyur、梵語 avalīyeta。"
+    },
+    {
+      "a": "𘁞",
+      "gxA": "ġhwə̱²",
+      "ghcA": "ɣwə²",
+      "rhymeA": "2.25",
+      "zh": "圓滿；完成（𘁞𘃪𗟻 = 使願望圓滿）",
+      "en": "fulfill, complete, perfect",
+      "vol": "autonomous",
+      "tr": "vt",
+      "quad": "tr_auto",
+      "cls": "invariant",
+      "frame": "ERG-ABS/AntiERG",
+      "frameDetail": "A + Theme(ABS) + 𘁞𘃪𗟻（常配使動後綴 𗟻）。",
+      "curated": true,
+      "freq": 6,
+      "tib": "rdzogs par byed (自主「使圓滿」)",
+      "note": "《八千頌般若經・增上慢品》§§28, 30 作 𘁞𘃪𗟻，對應藏語 rdzogs par byed、梵語 paripūrayati。",
+      "ex": {
+        "tangut": "𗋕𘆄𗫂𗧓𗗙𘓞𘅣𘁞𘃪𗟻𘖑𗩱",
+        "chinese": "但他們都不能使我的願望圓滿實現。",
+        "source": "《八千頌般若經》§28"
+      }
+    },
+    {
+      "a": "𘑬",
+      "gxA": "rdwi̱wr²",
+      "ghcA": "dwewr²",
+      "rhymeA": "2.78",
+      "zh": "知；品味；領會（𗧘𘕉𗅋𘑬 = 不知義味）",
+      "en": "taste, savor, apprehend",
+      "vol": "heteronomous",
+      "tr": "vt",
+      "quad": "tr_het",
+      "cls": "invariant",
+      "frame": "EXP-ABS/AntiERG",
+      "frameDetail": "EXP(ABS) + STIMULUS(ABS) + 𘑬（非意願認知／品味感知）。",
+      "curated": true,
+      "freq": 6,
+      "tib": "myong (非自主「感受／品味」)",
+      "note": "《八千頌般若經・增上慢品》§37 作 𗧘𘕉𗅋𘑬，對應藏語 ro mi myong、梵語 āsvādaṃ na labhe。",
+      "ex": {
+        "tangut": "𗧓𘌽𗗙𗼗𗓰𗅋𗥤𗧘𘕉𗅋𘑬𘙐",
+        "chinese": "我尚且還沒領悟它的深淺，也不知道它的義味；",
+        "source": "《八千頌般若經》§37"
+      }
+    },
+    {
+      "a": "𘊋",
+      "gxA": "po¹",
+      "ghcA": "pjo¹",
+      "rhymeA": "1.51",
+      "zh": "詆毀；毀謗（𘝵𗡙𘉑𘊋 = 自讚毀他）",
+      "en": "disparage, slander, criticize",
+      "vol": "autonomous",
+      "tr": "vt",
+      "quad": "tr_auto",
+      "cls": "invariant",
+      "frame": "ERG-ABS/AntiERG",
+      "frameDetail": "A(ABS) + PAT(𘉑「他」/𗗙) + 𘊋。",
+      "curated": true,
+      "freq": 6,
+      "tib": "smod (自主「譏毀」)",
+      "note": "《八千頌般若經・增上慢品》§51 𘝵𗡙𘉑𘊋「自讚毀他」，對應藏語 gzhan la smod、梵語 parān paṃsayati。",
+      "ex": {
+        "tangut": "𗧓𘕣𗿷𗹙𗫂𗍳𘆄𗅋𗿷𘘣𘝵𗡙𘉑𘊋",
+        "chinese": "「我所有的這些法，你們都沒有。」——這就是自讚毀他。",
+        "source": "《八千頌般若經》§51"
+      }
+    },
+    {
+      "a": "𗸐",
+      "gxA": "ryər²",
+      "ghcA": "ꞏjɨr²",
+      "rhymeA": "2.77",
+      "zh": "勤；精勤；精修（𗸐𘃡 = 精勤修持）",
+      "en": "strive diligently, exert effort",
+      "vol": "autonomous",
+      "tr": "vi/vt",
+      "quad": "tr_auto",
+      "cls": "invariant",
+      "frame": "ABS-LOC/ALL",
+      "frameDetail": "A(ABS) + (目標 𘕿/𗖵) + 𗸐(𘃡)，可帶工具格修飾心態。",
+      "curated": true,
+      "freq": 6,
+      "tib": "nan tan / brtul ba (自主「勤勉精進」)",
+      "note": "《八千頌般若經・增上慢品》§§59, 60 對應藏譯 A 系統 nan tan，§95 𗸐𘃡𗦇 對應梵語 parākrāntavyam。",
+      "ex": {
+        "tangut": "𗧓𗬢𗸁𗤶𗳒𗸐𘃡𗦇",
+        "chinese": "我應當以堅固的內心精勤修持。",
+        "source": "《八千頌般若經》§95"
+      }
+    },
+    {
+      "a": "𗍓",
+      "gxA": "ri̱wr²",
+      "ghcA": "rewr²",
+      "rhymeA": "2.78",
+      "zh": "懺；懺悔（𘕋𗍓 = 懺悔罪過）",
+      "en": "confess, repent (a transgression)",
+      "vol": "autonomous",
+      "tr": "vt",
+      "quad": "tr_auto",
+      "cls": "invariant",
+      "frame": "ERG-ABS/AntiERG",
+      "frameDetail": "A(ABS) + Theme(𘕋「罪」) + 𗍓。",
+      "curated": true,
+      "freq": 6,
+      "tib": "bshags pa (自主「懺悔」)",
+      "note": "《八千頌般若經・增上慢品》§83 與 𘎼𘎪 並用：𘎼𘎪𘎼𘎪𗅉𘕋𗍓「一再懺悔又懺悔罪過」，對應藏語 bshags pa、梵語 pratideśya。",
+      "ex": {
+        "tangut": "𘎼𘎪𘎼𘎪𗅉𘕋𗍓𗏡𗧗𗧯𘌽𗍊𗤶𗄈",
+        "chinese": "如果一再發露懺悔，又懺悔罪過，之後重新受持戒律，並這樣思惟：",
+        "source": "《八千頌般若經》§83"
+      }
+    },
+    {
+      "a": "𗜓",
+      "gxA": "śa²",
+      "ghcA": "śja²",
+      "rhymeA": "2.16",
+      "zh": "顯；顯現；表露（𗕣𘍦𗅋𗜓 = 不現慍怒之色）",
+      "en": "manifest, show, display",
+      "vol": "autonomous",
+      "tr": "vt",
+      "quad": "tr_auto",
+      "cls": "invariant",
+      "frame": "ERG-ABS/AntiERG",
+      "frameDetail": "A(ABS) + Theme(ABS) + 𗜓。",
+      "curated": true,
+      "freq": 6,
+      "tib": "'byung bar byed (使顯現)",
+      "note": "《八千頌般若經・增上慢品》§96 𗧓𗕣𘍦𗅋𗜓「不顯現慍怒之色」，對應藏語 khro gnyer 'byung bar mi bya、梵語 na bhrukuṭir mukhe utpādayitavyā。",
+      "ex": {
+        "tangut": "𗓱𗤷𗀔𘙌𗧊𘂆𘛒𗀍𗤶𗅋𗛈𗧓𗕣𘍦𗅋𗜓",
+        "chinese": "即便面臨生命危險，我也不應生起雜亂之心，也不會顯現慍怒之色。",
+        "source": "《八千頌般若經》§96"
+      }
     }
   ],
   "withDirFlex": 103,

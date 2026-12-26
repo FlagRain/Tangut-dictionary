@@ -39,8 +39,8 @@ A Tangut dictionary
 | `sources/han_xiaomang_characters.json` | 补录整理：韩小忙《西夏文词典》单字条 | 5,819 字头 / 6,174 条 | 30.1 MB |
 | `sources/han_xiaomang_words.json` | 补录整理：韩小忙《西夏文词典》复词条 | 19,035 词 | 21.5 MB |
 | `sources/li_fanwen_characters.json` | 补录整理：李范文《简明夏汉字典》单字条（OCR 校录稿） | 4,420 字头 / 4,505 条 | 3.4 MB |
-| `sources/buddhist_lexicon.json` | 西夏语佛教词汇库（含 1,098 条藏文对译、397 条梵文对译） | 1,607 条 | 0.6 MB |
-| `sources/verb_dictionary.json` | 西夏语动词词典（含 A/B 词干交替、自他性、趋向前缀、论元框架） | 775 条 | 0.6 MB |
+| `sources/buddhist_lexicon.json` | 西夏语佛教词汇库（含 1,154 条藏文对译、469 条梵文对译） | 1,659 条 | 0.7 MB |
+| `sources/verb_dictionary.json` | 西夏语动词词典（含 A/B 词干交替、自他性、趋向前缀、论元框架） | 783 条 | 0.7 MB |
 
 ### 数据结构说明
 

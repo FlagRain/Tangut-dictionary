@@ -1,0 +1,27 @@
+cff-version: 1.2.0
+title: "Tangut-dictionary: Structured Open Tangut Lexicon and Specialized Glossaries"
+message: "If you use this dictionary data in academic research or software, please cite it as below."
+type: dataset
+authors:
+  - family-names: Jiang
+    given-names: Zhengshi
+    alias: FlagRain
+  - family-names: Guo
+    given-names: Xiajie
+    alias: LeonieGUO
+repository-code: "https://github.com/FlagRain/Tangut-dictionary"
+url: "https://github.com/FlagRain/Tangut-dictionary"
+abstract: >-
+  A structured UTF-8 JSON Tangut (Xixia) dictionary containing core single-character
+  and multi-character word glosses alongside specialized philological datasets
+  (Buddhist lexicon with Tibetan/Sanskrit parallels, Tangut verb dictionary with
+  stem alternation and argument frames, character phonology, and classical dictionary
+  compilations).
+keywords:
+  - Tangut
+  - Xixia
+  - dictionary
+  - historical linguistics
+  - philology
+  - Buddhist studies
+  - Sino-Tibetan

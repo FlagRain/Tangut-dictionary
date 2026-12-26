@@ -30,6 +30,26 @@ A Tangut dictionary
 
 `words.json` 的英文释义多为机器翻译，专名和官名尤其不可靠，请以中文释义为准。
 
+## 扩展辞书与专题词库（`sources/`）
+
+`sources/` 目录存放结构化辞书与专题词库，均采用 UTF-8 JSON 格式，未改动根目录 `characters.json` 与 `words.json`：
+
+| 文件 | 内容 | 词头 / 条数 | 大小 |
+| --- | --- | ---: | ---: |
+| `sources/han_xiaomang_characters.json` | 补录整理：韩小忙《西夏文词典》单字条 | 5,819 字头 / 6,174 条 | 30.1 MB |
+| `sources/han_xiaomang_words.json` | 补录整理：韩小忙《西夏文词典》复词条 | 19,035 词 | 21.5 MB |
+| `sources/li_fanwen_characters.json` | 补录整理：李范文《简明夏汉字典》单字条（OCR 校录稿） | 4,420 字头 / 4,505 条 | 3.4 MB |
+| `sources/buddhist_lexicon.json` | 西夏语佛教词汇库（含 1,282 条藏文对译、591 条梵文对译） | 1,791 条 | 0.8 MB |
+| `sources/verb_dictionary.json` | 西夏语动词词典（含 A/B 词干交替、自他性、趋向前缀、论元框架） | 829 条 | 0.7 MB |
+
+### 数据结构说明
+
+- **`han_xiaomang_characters.json` / `han_xiaomang_words.json` / `li_fanwen_characters.json`**：均为按 Unicode 码位升序排列的 JSON 数组（每行一个字头对象，同一 `tangut` 键只出现一次），形如 `{"tangut": "𗀀", "entries": [...]}`：
+  - 韩小忙条目核心字段：`t`（`head` / `word`）、`rd` / `gx`（拟音）、`rh`（韵目）、`kls`（克/李/史编号）、`fc`（四角号码）、`st`（笔画）、`ct`（汉语对音）、`gs`（简释）、`sh`（字形结构）、`ph`（音韵反切）、`sp`（册页码）、`ls`（《简明夏汉字典》页码参照）、`d`（详释，含部首 `rad`、义项与例证 `sn`、复词 `cp` 等）。
+  - 李范文条目核心字段：`ln`（李号）、`fc`（四角号码）、`pg`（页码）、`ph`（音韵反切）、`cn`（中文释义）、`en`（英文释义，含部分 OCR 噪声）、`ex`（文献例句）。
+- **`buddhist_lexicon.json`**：顶层含统计元数据与 `entries` 数组，每条含西夏文 `t`、拟音 `gx` / `ghc`、中文释义 `zh`、分类 `cat`、译风标签 `st`（藏式意译 / 汉式音译 / 对译词组等）、藏文 `tib`、梵文 `skt`、出处 `src` 及例句 `ex`。
+- **`verb_dictionary.json`**：顶层含统计元数据与 `entries` 数组，每条含 A 干 `a`（及 B 干 `b` 与交替触发条件 `trigger`）、拟音 `gxA` / `ghcA`、中英释义 `zh` / `en`、自主/非自主 `vol`、及物性 `tr`、交替类型 `cls`、论元框架 `frame` / `frameDetail`、趋向前缀 `dirs`、否定/一致统计及藏文对应 `tib`。
+
 ## 协作维护与相关项目
 
 本仓库的西夏文词典数据由 [@FlagRain](https://github.com/FlagRain) 与 [@LeonieGUO](https://github.com/LeonieGUO) 共同协作维护，并与开源西夏语文学工作台 **[Vyutpatti](https://github.com/LeonieGUO/vyutpatti)**（[线上字词检索](https://leonieguo.github.io/vyutpatti/#lexicon)）保持词典数据双向同步更新。

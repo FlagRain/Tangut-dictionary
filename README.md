@@ -50,3 +50,6 @@ A Tangut dictionary
 - **`buddhist_lexicon.json`**：顶层含统计元数据与 `entries` 数组，每条含西夏文 `t`、拟音 `gx` / `ghc`、中文释义 `zh`、分类 `cat`、译风标签 `st`（藏式意译 / 汉式音译 / 对译词组等）、藏文 `tib`、梵文 `skt`、出处 `src` 及例句 `ex`。
 - **`verb_dictionary.json`**：顶层含统计元数据与 `entries` 数组，每条含 A 干 `a`（及 B 干 `b` 与交替触发条件 `trigger`）、拟音 `gxA` / `ghcA`、中英释义 `zh` / `en`、自主/非自主 `vol`、及物性 `tr`、交替类型 `cls`、论元框架 `frame` / `frameDetail`、趋向前缀 `dirs`、否定/一致统计及藏文对应 `tib`。
 
+## 协作维护与相关项目
+
+本仓库的西夏文词典数据由 [@FlagRain](https://github.com/FlagRain) 与 [@LeonieGUO](https://github.com/LeonieGUO) 共同协作维护，并与开源西夏语文学工作台 **[Vyutpatti](https://github.com/LeonieGUO/vyutpatti)**（[线上字词检索](https://leonieguo.github.io/vyutpatti/#lexicon)）保持词典数据双向同步更新。

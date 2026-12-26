@@ -29,3 +29,7 @@ A Tangut dictionary
 ## 已知问题
 
 `words.json` 的英文释义多为机器翻译，专名和官名尤其不可靠，请以中文释义为准。
+
+## 协作维护与相关项目
+
+本仓库的西夏文词典数据由 [@FlagRain](https://github.com/FlagRain) 与 [@LeonieGUO](https://github.com/LeonieGUO) 共同协作维护，并与开源西夏语文学工作台 **[Vyutpatti](https://github.com/LeonieGUO/vyutpatti)**（[线上字词检索](https://leonieguo.github.io/vyutpatti/#lexicon)）保持词典数据双向同步更新。

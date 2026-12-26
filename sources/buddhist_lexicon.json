@@ -1,26 +1,26 @@
 {
-  "version": "2.1.0",
+  "version": "2.2.0",
   "title": "西夏語佛教詞彙庫",
   "titleEn": "Tangut Buddhist Lexicon",
-  "totalEntries": 1659,
-  "withTibetan": 1154,
-  "withSanskrit": 469,
+  "totalEntries": 1791,
+  "withTibetan": 1282,
+  "withSanskrit": 591,
   "categories": {
-    "tantra": 235,
-    "terms": 193,
-    "texts": 35,
-    "vinaya": 37,
-    "common": 983,
-    "madhyamaka": 95,
-    "yogacara": 34,
-    "pramana": 29,
-    "meditation": 18
+    "tantra": 268,
+    "terms": 204,
+    "texts": 46,
+    "vinaya": 40,
+    "common": 995,
+    "madhyamaka": 118,
+    "yogacara": 44,
+    "pramana": 50,
+    "meditation": 26
   },
   "styles": {
-    "bilingual-pair": 31,
-    "sinitic-loan": 103,
-    "general": 747,
-    "tibetan-calque": 778
+    "bilingual-pair": 37,
+    "sinitic-loan": 109,
+    "general": 770,
+    "tibetan-calque": 875
   },
   "entries": [
     {
@@ -767,6 +767,89 @@
       "note": "音譯漢語「訶利帝」（xa⁰-rjir¹-tji²）；對照藏式意譯 𗯹𗴺（奪母）。"
     },
     {
+      "t": "𗤮𘁾",
+      "gx": "nwə? ŋwo̱²",
+      "ghc": "nuə ŋwo²",
+      "zh": "辯才、無畏氣概",
+      "cat": "madhyamaka",
+      "st": "bilingual-pair",
+      "src": [
+        "《聖勝慧到彼岸功德寶集偈》"
+      ],
+      "freq": 5,
+      "lit": "辯才",
+      "tib": "spobs pa",
+      "skt": "pratibhāna",
+      "en": "eloquence, inspired confidence (pratibhāna)",
+      "note": "標準對譯藏文 spobs pa 與梵文 pratibhāna（菩薩之無畏辯才與膽識），應與對譯 rtog pa 的 𘗫𗅢（妄念、分別）嚴格區分。",
+      "ex": {
+        "tangut": "𗹙𗄑𗄑𘕿𗃬𗤋𗤮𘁾𘂆𗵆𗟻。",
+        "chinese": "對一切法毫不畏懼的辯才氣概也被完全建立起來。",
+        "source": "《聖勝慧到彼岸功德寶集偈》"
+      }
+    },
+    {
+      "t": "𗵣𗃊",
+      "gx": "tśiw² pho̱¹",
+      "ghc": "tśjiw² pho¹",
+      "zh": "灌頂",
+      "cat": "tantra",
+      "st": "bilingual-pair",
+      "src": [
+        "《大乘要道密集》西夏譯語"
+      ],
+      "freq": 5,
+      "lit": "灌頂",
+      "tib": "dbang bskur",
+      "skt": "abhiṣeka",
+      "en": "tantric empowerment; consecration",
+      "note": "源自漢傳佛教的固有譯詞；西夏藏傳密教文獻中常與藏文仿譯新詞 𗦳𗨙「主授」並置連用（如德慧《寶集》要門 𗵣𗃊𗦳𗨙），以便利讀者理解。",
+      "ex": {
+        "tangut": "𗵣𗃊𗦳𗨙𗪲𗒐𗌽𘜘。",
+        "chinese": "獲得灌頂主授的攝受。",
+        "source": "德慧《大乘瑜伽士入道大寶聚集要門》"
+      }
+    },
+    {
+      "t": "𗥃𘒁𗵘",
+      "gx": "rllər¹ duh¹ tśa¹",
+      "ghc": "ljɨr¹ djụ¹ tśja¹",
+      "zh": "四衢道、十字路口",
+      "cat": "common",
+      "st": "bilingual-pair",
+      "src": [
+        "《聖勝慧到彼岸功德寶集偈》"
+      ],
+      "freq": 5,
+      "lit": "四岔路",
+      "tib": "bzhi mdor",
+      "skt": "catuṣpatha",
+      "en": "crossroads, four-way junction",
+      "note": "對應藏文 bzhi mdor（四岔口）與梵文 catuṣpatha（四衢道）。",
+      "ex": {
+        "tangut": "𗥃𘒁𗵘",
+        "chinese": "四通八達的十字路口。",
+        "source": "《聖勝慧到彼岸功德寶集偈》"
+      }
+    },
+    {
+      "t": "𗰜𗫨𘓷",
+      "gx": "rmə̱r² rdwi̱wr² rqwə̱r¹",
+      "ghc": "mər² dwewr² kwər¹",
+      "zh": "本覺體（本元覺性）",
+      "cat": "tantra",
+      "st": "bilingual-pair",
+      "src": [
+        "西夏藏傳新舊譯密咒文獻"
+      ],
+      "freq": 5,
+      "lit": "本-覺-體",
+      "tib": "ye shes / rig pa'i ngo bo",
+      "skt": "ādibodhi / svabhāvajñāna",
+      "en": "primordial awareness-essence",
+      "note": "見於西夏《帝洛巴心性說》（#2885，亦作 𗰜𘑬𘓷），呈現大手印密修與漢傳禪宗「本覺」術語圓融的特徵。"
+    },
+    {
       "t": "𗠁𘟛𗳌𗋟𗫡",
       "gx": "mbu̱² rźər¹ teh¹ rqe̱r² nə²",
       "ghc": "bu̱² źjɨr¹ tjịj¹ kejr² njɨ²",
@@ -790,6 +873,45 @@
         "chinese": "阿難，當菩薩摩訶薩學習般若波羅蜜多、思惟般若波羅蜜多、修習般若波羅蜜多的時候，",
         "source": "《八千頌般若經》§2"
       }
+    },
+    {
+      "t": "𘞌𗒘𗫡𗦢𗜈",
+      "gx": "rźər¹ ġhae̱¹ nə² dza̱² zo̱ṃ²",
+      "ghc": "źjɨr¹ ɣiej¹ njɨ² dza² zow²",
+      "zh": "遍計所執、想像假立",
+      "cat": "madhyamaka",
+      "st": "bilingual-pair",
+      "src": [
+        "《聖勝慧到彼岸功德寶集偈》"
+      ],
+      "freq": 5,
+      "lit": "真實遍度執",
+      "tib": "yongs su brtag pa bzung",
+      "skt": "parikalpita / parikalpya",
+      "en": "conceptual fabrication, imaginary imputation",
+      "note": "漢藏疊合式佛學譯詞：𘞌𗒘 按夏藏系統譯 yongs su（pari-），𗫡 按夏漢系統譯「遍」（仍為 pari-），整體指「想像假立」而非條件連詞「假使」。",
+      "ex": {
+        "tangut": "𗋕𗄊𘞌𗒘𗫡𗦢𗜈𗳒𘗐𗢞𗨻。",
+        "chinese": "以想像假立的方式使他們成為惡魔。",
+        "source": "《聖勝慧到彼岸功德寶集偈》"
+      }
+    },
+    {
+      "t": "𘞌𗒘𗯨𗪙𗆤",
+      "gx": "rźər¹ ġhae̱¹ rur¹ rmu̱r¹ dźih²",
+      "ghc": "źjɨr¹ ɣiej¹ rjur¹ mur¹ dźjiar²",
+      "zh": "正世俗諦",
+      "cat": "madhyamaka",
+      "st": "bilingual-pair",
+      "src": [
+        "桑普中觀西夏譯本"
+      ],
+      "freq": 5,
+      "lit": "真實-世俗-諦",
+      "tib": "yang dag pa'i kun rdzob",
+      "skt": "tathyasaṃvṛtisatya",
+      "en": "correct conventional truth",
+      "note": "漢藏混合構詞範例：前二字 𘞌𗒘 對譯藏語 yang dag pa（「正確／真實」），後三字 𗯨𗪙𗆤 則源於漢語「世俗諦」，與 𘝅𗉷𗯨𗪙𗆤（倒世俗諦）相對。"
     },
     {
       "t": "𘏞𘛛",
@@ -3609,7 +3731,14 @@
       ],
       "freq": 10,
       "tib": "steng sgo rnam grol lam",
-      "note": "六法修習體系之上門解脫道（拙火、幻身、光明）。"
+      "note": "六法修習體系之上門解脫道（拙火、幻身、光明）。",
+      "lit": "上門解脫道",
+      "en": "upper-door path of liberation (caṇḍālī yoga)",
+      "ex": {
+        "tangut": "𘈩、𗨁𘗠𗧐𗇘𗵘，𗍫、𗤢𘗠𘜶𗴴𗵘。",
+        "chinese": "第一是上門解脫道，第二是下門大樂道。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
     },
     {
       "t": "𗁊𘊄",
@@ -6283,7 +6412,14 @@
       ],
       "freq": 6,
       "tib": "grol byed kyi lam",
-      "note": "密乘實修解脫之道，分生起次第與圓滿次第。"
+      "note": "密乘實修解脫之道，分生起次第與圓滿次第。",
+      "lit": "解脫之道",
+      "en": "path of liberation",
+      "ex": {
+        "tangut": "𗋕𘂤，𘌽𗫂𗧐𗇘𗵘𘟂。",
+        "chinese": "在兩者之中，這部要門屬於解脫道。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
     },
     {
       "t": "𗩴𗦍𗡸",
@@ -6939,10 +7075,20 @@
       "cat": "madhyamaka",
       "st": "sinitic-loan",
       "src": [
-        "夏藏佛典對譯詞彙表"
+        "夏藏佛典對譯詞彙表",
+        "《聖勝慧到彼岸功德寶集偈》"
       ],
       "freq": 6,
-      "tib": "shes rab kyi pha rol tu phyin pa"
+      "tib": "shes rab kyi pha rol tu phyin pa",
+      "skt": "prajñāpāramitā",
+      "lit": "勝慧至彼岸",
+      "en": "Perfection of Wisdom (Prajñāpāramitā)",
+      "ex": {
+        "tangut": "𗰓𗠁𘏐𗗙𗠁𘟛𗳌𘋟𗫡𘌽𗭍，𗋕𘋩𗣼𘉐𗹙𘜔𗉋𗄭𗄊𗶻𘃞。",
+        "chinese": "無論誰踐行勝者的這部勝慧到彼岸，一切功德善法都會跟隨到他那裡。",
+        "source": "《聖勝慧到彼岸功德寶集偈》"
+      },
+      "note": "補充藏文對譯 shes rab pha rol phyin 與梵文 prajñāpāramitā。"
     },
     {
       "t": "𗤻𗑗𘂤𘅜𘎳",
@@ -6996,6 +7142,40 @@
       "note": "佛陀尊號之一，對應藏語 ston pa、梵語 śāstṛ（《八千頌般若經・增上慢品》§§101–102）。"
     },
     {
+      "t": "𗁅𗟨",
+      "gx": "lla̱h¹ lhwi¹",
+      "ghc": "lạ¹ lhjwi¹",
+      "zh": "實修儀軌（手印行持／實踐規矩）",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "阿底峽西夏文傳記"
+      ],
+      "freq": 5,
+      "lit": "手-取／行",
+      "tib": "phyag len",
+      "skt": "anuṣṭhāna",
+      "en": "liturgical practice, practical observance",
+      "note": "逐字直譯藏語 phyag len（「手-取」，即實修慣例與儀軌實踐），見於阿底峽傳記 𗴿𗹢𗁅𗟨𗺓𗅋𗍣𘃡（「持續不間斷地實修成就法」）。"
+    },
+    {
+      "t": "𗂆𘃺",
+      "gx": "zeh¹ mmə²",
+      "ghc": "zjịj¹ mjɨ̱²",
+      "zh": "耽著境（意樂境）",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "執著-境",
+      "tib": "zhen yul",
+      "skt": "adhyavasāyaviṣaya",
+      "en": "intentional object, determined object",
+      "note": "藏傳因明術語 zhen yul 的逐語素直譯，指分別識所耽著執定的對象，與所取境（𗜈𘃺）、趣入境（𘃽𘃺）並列。"
+    },
+    {
       "t": "𗂐𗉛",
       "gx": "tshwa̱¹ źih¹",
       "ghc": "tshwa¹ źjị¹",
@@ -7033,6 +7213,27 @@
       }
     },
     {
+      "t": "𗈪𗅲",
+      "gx": "a¹ teṃh²",
+      "ghc": "ꞏja tjɨ̣j²",
+      "zh": "同一模樣、同一法理",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "《聖勝慧到彼岸功德寶集偈》"
+      ],
+      "freq": 5,
+      "lit": "一式、一理",
+      "tib": "tshul gcig",
+      "en": "of the same manner, uniform in nature",
+      "note": "語素順序與藏文 tshul gcig 相反，意為「同一個樣子」，並非單純副詞「然」。",
+      "ex": {
+        "tangut": "𗉣𗳘𘂆𗈪𗅲。",
+        "chinese": "意樂也是同一種樣子。",
+        "source": "《聖勝慧到彼岸功德寶集偈》"
+      }
+    },
+    {
       "t": "𗈪𗵘",
       "gx": "a¹ tśa¹",
       "ghc": "ꞏja tśja¹",
@@ -7050,6 +7251,28 @@
       "note": "對應藏語 lam gcig、梵語 ekamārga（《八千頌般若經・增上慢品》§104）。"
     },
     {
+      "t": "𗈲𗦫",
+      "gx": "qhwa̱¹ yiw¹",
+      "ghc": "khwa¹ ꞏjiw¹",
+      "zh": "遠緣（久遠方得度脫之助緣）",
+      "cat": "common",
+      "st": "general",
+      "src": [
+        "《大印究竟要集》"
+      ],
+      "freq": 5,
+      "lit": "遠緣",
+      "tib": "ring ba'i rkyen",
+      "skt": "dūrapratyaya",
+      "en": "remote condition (gradual/distant cause of liberation)",
+      "note": "典出《大乘起信論》（T1666, 579c）「近緣／遠緣」之分；《大印究竟要集解》借以說明唯有無念行為近緣速得度，其餘一切有取捨之行皆屬遠緣。",
+      "ex": {
+        "tangut": "𘌽𗗙𘃵𗅉𘝦𗱠𗭍𗫂𗄊𗈲𗦫𗨻𘃞。",
+        "chinese": "除這個無念行以外的其他修行，全都是遠緣。",
+        "source": "《大印究竟要集解》"
+      }
+    },
+    {
       "t": "𗉛𗔊",
       "gx": "źih¹ qwo̱ṃ²",
       "ghc": "źjị¹ kwow²",
@@ -7065,6 +7288,23 @@
       "skt": "kleśa",
       "en": "affliction; defilement and anger",
       "note": "對應藏語 nyon mongs pa、梵語 kleśa（《八千頌般若經・增上慢品》§50）。"
+    },
+    {
+      "t": "𗉺𗓁",
+      "gx": "ṣaa̱¹ mi¹",
+      "ghc": "śia¹ mji¹",
+      "zh": "沙彌（初出家勤策僧）",
+      "cat": "vinaya",
+      "st": "sinitic-loan",
+      "src": [
+        "阿底峽西夏文傳記"
+      ],
+      "freq": 5,
+      "lit": "沙-彌（音譯）",
+      "tib": "dge tshul",
+      "skt": "śrāmaṇera",
+      "en": "novice monk",
+      "note": "阿底峽傳記（Inv. 833）中敘述阿底峽在超戒寺因戒律而驅逐一位密修沙彌（實即梅紀巴 Maitrīpa）的著名因緣故事，對應藏文 dge tshul。"
     },
     {
       "t": "𗋕𗡶",
@@ -7106,6 +7346,28 @@
       }
     },
     {
+      "t": "𗌝𗅡",
+      "gx": "se² qhwaə̱¹",
+      "ghc": "sjij² khiwə¹",
+      "zh": "犀牛角、麟角（喻獨覺）",
+      "cat": "terms",
+      "st": "tibetan-calque",
+      "src": [
+        "《文殊真實名經》"
+      ],
+      "freq": 5,
+      "lit": "犀牛角",
+      "tib": "bse ru",
+      "skt": "khaḍgaviṣāṇa",
+      "en": "rhinoceros horn (metaphor for a pratyekabuddha)",
+      "note": "直譯藏文 bse ru，7578 本作 𘙦𗅡；據此可為字典原釋「龜」的 𗌝 字增補「犀牛」義項。",
+      "ex": {
+        "tangut": "𗌝𗅡𘞪𗫨𗥞𘖗𗇋。",
+        "chinese": "猶如犀牛獨角般的獨覺導師。",
+        "source": "《文殊真實名經》"
+      }
+    },
+    {
       "t": "𗍫𗀄",
       "gx": "nnə¹ ŋwu̱²",
       "ghc": "njɨ̱¹ ŋwu²",
@@ -7125,6 +7387,45 @@
         "tangut": "𘌽𗠁𘟛𗳌𗋟𗫡𗗙𘟂𗅔𘘣𗆼𗄈𗍫𗀄𗦾",
         "chinese": "產生了「這般若波羅蜜多究竟是不是這樣」的疑惑，猶豫不定。",
         "source": "《八千頌般若經》§19"
+      }
+    },
+    {
+      "t": "𗎫𗎭",
+      "gx": "rtser² mmi¹",
+      "ghc": "tsji̱r² mji̱¹",
+      "zh": "事相（定義實例／所依事）",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "性相-基址",
+      "tib": "mtshan gzhi",
+      "skt": "lakṣaṇāśraya",
+      "en": "definitional instance, basis of definition",
+      "note": "桑普因明定義論「三法」之一，對譯藏語 mtshan gzhi（如以花白牛 𘕡𗅠 為黃牛之事相）。"
+    },
+    {
+      "t": "𗏣𗜈",
+      "gx": "rer² zo̱ṃ²",
+      "ghc": "rjijr² zow²",
+      "zh": "方執（對宗派見解的偏狹執著）",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏宗義學與德慧文獻"
+      ],
+      "freq": 5,
+      "lit": "執持一方",
+      "tib": "phyogs 'dzin",
+      "skt": "pakṣagraha",
+      "en": "sectarian bias; partisan clinging",
+      "note": "直接仿譯藏語 phyogs 'dzin，同見於《大印究竟要集》註釋及《諸宗二諦顯理要集記》，是德慧學派宗義文獻的標誌性詞彙。",
+      "ex": {
+        "tangut": "𗈦𗇋𗏣𗜈𗗙𗰜、𘔼、𘊛𘊴𘒨，𗵆𗭪𘟣，𗦁𗭪𗤋，𗏣𗜈𗇋𗗙𗣼𗵘𘕿𘃽𗟻𘃞。",
+        "chinese": "為迷惑者和偏執宗見的人安立宗、因、喻，能立有、能破無，使偏執宗見者進入正道。",
+        "source": "《大印究竟要集》註釋"
       }
     },
     {
@@ -7166,7 +7467,104 @@
         "tangut": "𗪟𗫦𘟠𗫂𗒘𗲠𘟠𗫻𗫂𘗫𗅢𗌮𘕿𗫻",
         "chinese": "初学喜者喜真空，住者住妄计本身。",
         "source": "俄藏 Tang. 2892 / 2546 / 5116《令照體性》"
+      },
+      "tib": "stong pa nyid",
+      "skt": "śūnyatā",
+      "lit": "真實空性",
+      "en": "true emptiness; emptiness",
+      "note": "富有漢傳佛教色彩的譯詞，但於西夏譯阿底峽《入二諦論》與《大印宗義》中明確對譯藏語 stong pa nyid（空性），指離於四邊的勝義諦。"
+    },
+    {
+      "t": "𗒛𘂆",
+      "gx": "wu̱h² tsə¹",
+      "ghc": "ꞏụ² tsjɨ¹",
+      "zh": "小乘（中心語前置構詞「乘小」）",
+      "cat": "common",
+      "st": "tibetan-calque",
+      "src": [
+        "索羅寧《西夏語語法導論》（2026，導讀）"
+      ],
+      "freq": 5,
+      "tib": "theg pa dman pa",
+      "skt": "Hīnayāna",
+      "en": "Hīnayāna; Lesser Vehicle (head-initial N+Adj order)",
+      "note": "採西夏語與藏語固有的「名詞＋形容詞」語序（𗒛「乘」＋𘂆「小」），與直譯漢語語序的「大乘」（大＋乘）形成對照。"
+    },
+    {
+      "t": "𗓅𘎲",
+      "gx": "ŋqaa̱² lhu̱¹",
+      "ghc": "kia̱² lhu¹",
+      "zh": "增益、補增",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "《文殊真實名經》"
+      ],
+      "freq": 5,
+      "lit": "補增",
+      "en": "superimposition, augmentation",
+      "note": "罕見哲學詞彙，對譯藏文 sgro btags（增益），與損減對舉。",
+      "ex": {
+        "tangut": "𗓅𘎲𗤋𘔼𗌮𗒘𘝵𗎫𘓁𘈒𗅔𗹙𗎫𘟂。",
+        "chinese": "因為沒有增益，所以是真如自性且無異的法性。",
+        "source": "《文殊真實名經》"
       }
+    },
+    {
+      "t": "𗓈𗤋",
+      "gx": "lhwu̱¹ me¹",
+      "ghc": "lhwu¹ mjij¹",
+      "zh": "無衣派（耆那教／離繫外道）",
+      "cat": "terms",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏藏傳新舊譯密咒文獻"
+      ],
+      "freq": 5,
+      "lit": "衣-無",
+      "tib": "gcer bu pa",
+      "skt": "Nirgrantha / Digambara",
+      "en": "the unclothed ascetics (Jainas / Nirgrantha)",
+      "note": "直譯藏語 gcer bu pa（「裸形外道」），指耆那教（Jaina / Nirgrantha），見於《諸宗二諦理顯要集記》。"
+    },
+    {
+      "t": "𗖏𗵆",
+      "gx": "nwo² śeṃ¹",
+      "ghc": "njwo² śjɨj¹",
+      "zh": "法爾、任運本來",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《捺囉六法・六法自體要門》",
+        "西夏藏傳新舊譯密咒文獻"
+      ],
+      "freq": 5,
+      "lit": "本來成就",
+      "tib": "gdod nas / lhun gyis gnas pa",
+      "skt": "anābhoga / svayambhū",
+      "en": "primordial, spontaneously present",
+      "note": "常用於修飾自性光明（𘝵𗎫𗖏𗵆𘉍𗭼）、法爾中脈（𗖏𗂥𗵆𗓦𘆨）與法爾風（𗖏𗵆𘚶）。",
+      "ex": {
+        "tangut": "𘝵𗎫𗖏𗵆𘉍𗭼𗫂，𘔯𗇋𗨻𘟂。",
+        "chinese": "自性法爾光明，則是迎接者。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
+    },
+    {
+      "t": "𗖵𗴿",
+      "gx": "bu¹ kuh¹",
+      "ghc": "bju¹ kjụ¹",
+      "zh": "阿羅漢（應供／應求）",
+      "cat": "common",
+      "st": "general",
+      "src": [
+        "Yue Ji, A Tangut Primer (Ch. 7, AsP 10)"
+      ],
+      "freq": 5,
+      "tib": "dgra bcom pa",
+      "skt": "arhat",
+      "en": "Arhat (lit. worthy of request/offering)",
+      "note": "見於《八千頌般若經》第 10 品，與「如來」𗌮𗆐、「正等覺」𘞌𗒘𗩾𘃪 連稱（如 𗖏𗌮𗆐、𗖵𗴿、𘞌𗒘𗩾𘃪 𗱕𗭼𘏋「往昔諸如來、阿羅漢、正等覺佛」）。"
     },
     {
       "t": "𗗈𘆖",
@@ -7226,6 +7624,83 @@
       "skt": "avalīyeta",
       "en": "fall back; lose resolve",
       "note": "指菩薩退失菩提心與精進力（《八千頌般若經・增上慢品》§11）。"
+    },
+    {
+      "t": "𗙲𗥔",
+      "gx": "ri̱r² nlhi̱w²",
+      "ghc": "rer² lhe̱w²",
+      "zh": "先尼（梵志名，具鬘者）",
+      "cat": "texts",
+      "st": "tibetan-calque",
+      "src": [
+        "《聖勝慧到彼岸功德寶集偈》"
+      ],
+      "freq": 5,
+      "lit": "瓔珞有",
+      "tib": "phreng can / bzo sbyangs",
+      "skt": "Śreṇika",
+      "en": "Śreṇika (name of a wanderer in Prajñāpāramitā)",
+      "note": "漢譯佛典常音譯為「先尼」。藏經通行本作 bzo sbyangs，而西夏譯「𗙲𗥔（具鬘）」可還原為藏譯異本 phreng can，為底本考證提供重要證據。",
+      "ex": {
+        "tangut": "𗱕𘕂𗙲𗥔",
+        "chinese": "遊行外道先尼。",
+        "source": "《聖勝慧到彼岸功德寶集偈》"
+      }
+    },
+    {
+      "t": "𗚜𘈈",
+      "gx": "pu² mmi¹",
+      "ghc": "pju² mji¹",
+      "zh": "護摩（燒施／火供）",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《藥師七佛經》西夏譯本"
+      ],
+      "freq": 5,
+      "lit": "焚燒-布施",
+      "tib": "sbyin sreg",
+      "skt": "homa",
+      "en": "fire offering, homa ritual",
+      "note": "藏語 sbyin sreg（「布施-焚燒」）的西夏倒序意譯（符合西夏修飾語前置規則「燒-施」），見於藥師七佛護摩儀軌題名。"
+    },
+    {
+      "t": "𗛰𗔇",
+      "gx": "re̱r² wu̱h²",
+      "ghc": "lhejr² ꞏụ²",
+      "zh": "三藏（經律論三藏；亦作法師稱號）",
+      "cat": "texts",
+      "st": "general",
+      "src": [
+        "索羅寧《西夏語語法導論》（2026，第 1 章數詞）"
+      ],
+      "freq": 5,
+      "tib": "sde snod gsum",
+      "skt": "tripiṭaka",
+      "en": "Tripiṭaka; Three Baskets (using epic numeral 𗛰 lhejr²)",
+      "note": "使用史詩數詞系統的「三」𗛰 (lhejr²) 搭配「藏」𗔇 (ꞏụ²)，常見於三藏法師尊號及佛典序文。"
+    },
+    {
+      "t": "𗜈𘃺",
+      "gx": "zo̱ṃ² mmə²",
+      "ghc": "zow² mjɨ̱²",
+      "zh": "所取境（現前顯現境）",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "執取-境",
+      "tib": "gzung yul",
+      "skt": "grāhyaviṣaya",
+      "en": "apprehended object",
+      "note": "與 𗂆𘃺（耽著境 zhen yul）、𘃽𘃺（趣入境 'jug yul）並列為桑普量論依心識趣入方式所分之「三境」。",
+      "ex": {
+        "tangut": "𗹬𗗙𘃽𗡶𗅲𘁟𘗠𗖵，𘃺𘕕𘋠𗨻𘟂，𗜈𘃺𘓁𗂆𘃺𘓁𘃽𘃺𘃞。",
+        "chinese": "此外，依據心識趣入認知對象的方式不同，境分為三種：所取境、耽著境與趣入境。",
+        "source": "《思辨入門明飾》西夏譯本卷一"
+      }
     },
     {
       "t": "𗜐𘔅",
@@ -7318,6 +7793,40 @@
       }
     },
     {
+      "t": "𗠁𘓆",
+      "gx": "mbu̱² lləh¹",
+      "ghc": "bu̱² ljɨ̣¹",
+      "zh": "勝論派（印度六派哲學之一）",
+      "cat": "terms",
+      "st": "sinitic-loan",
+      "src": [
+        "西夏藏傳新舊譯密咒文獻"
+      ],
+      "freq": 5,
+      "lit": "勝-論",
+      "tib": "bye brag pa",
+      "skt": "Vaiśeṣika",
+      "en": "Vaiśeṣika school",
+      "note": "見於《諸宗二諦理顯要集記》所列五種外道（邪宗），與數論派（𘜔𘓆）、正理派（𗣼𗧘）、順句派（𗣃𗣃𘝇）、無衣派（𗓈𗤋）並列。"
+    },
+    {
+      "t": "𗠇𘈈",
+      "gx": "tih¹ mmi¹",
+      "ghc": "tjị¹ mji¹",
+      "zh": "食子（朵瑪／食施供品）",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏藏傳新舊譯密咒文獻"
+      ],
+      "freq": 5,
+      "lit": "食-施",
+      "tib": "gtor ma",
+      "skt": "bali",
+      "en": "ritual offering cake (torma / bali)",
+      "note": "見於《喜金剛成就法》（#2543）與大圓滿《大虛空》頌，直譯藏語 gtor ma「食施」（另見通假異寫 𗠇𗴥）。"
+    },
+    {
       "t": "𗢞𗎭",
       "gx": "nlle² mmi¹",
       "ghc": "lji̱j² mji̱¹",
@@ -7377,6 +7886,23 @@
         "chinese": "阿難，我說這樣的菩薩摩訶薩是有出離之法的。",
         "source": "《八千頌般若經》§97"
       }
+    },
+    {
+      "t": "𗣼𗹦",
+      "gx": "tśha² mə̱¹",
+      "ghc": "tśhja² mə¹",
+      "zh": "天尊（王室出家者／拉尊）",
+      "cat": "vinaya",
+      "st": "tibetan-calque",
+      "src": [
+        "阿底峽西夏文傳記"
+      ],
+      "freq": 5,
+      "lit": "尊／正-天",
+      "tib": "lha btsun",
+      "skt": "devabhadra / rājabhikṣu",
+      "en": "royal monk (Tib. lha btsun)",
+      "note": "藏語 lha btsun（古格王室出家尊稱，如 𗣼𗹦𘏞𘛛𘉍 = lHa btsun Byang chub 'od 菩提光）之西夏意譯，見於 Inv. 833 傳記。"
     },
     {
       "t": "𗤶𗰜",
@@ -7455,6 +7981,28 @@
       "note": "與「族姓」𘓈𘞗、「修習功德」𘞂𘉐 並列（《八千頌般若經・增上慢品》§46）。"
     },
     {
+      "t": "𗧀𗹬",
+      "gx": "li̱w¹ se²",
+      "ghc": "lew¹ sjij²",
+      "zh": "唯識（唯識宗、唯識師）",
+      "cat": "yogacara",
+      "st": "general",
+      "src": [
+        "西夏宗義學與德慧文獻"
+      ],
+      "freq": 5,
+      "lit": "唯識",
+      "tib": "sems tsam",
+      "skt": "cittamātra",
+      "en": "Mind-Only; Yogācāra school",
+      "note": "德慧《大印宗義》與《大印究竟要集解》中常加複數標記作 𗧀𗹬𗐱，指唯識論師。",
+      "ex": {
+        "tangut": "𗧀𗹬𗐱𗮀𗭼𘝵𘕈𗹬𘟣𗑩",
+        "chinese": "唯識師們主張存在昭明自證識。",
+        "source": "《大印究竟要集解》"
+      }
+    },
+    {
       "t": "𗧓𗤋",
       "gx": "ŋa̱² me¹",
       "ghc": "ŋa² mjij¹",
@@ -7530,6 +8078,51 @@
       }
     },
     {
+      "t": "𗩾𗫡",
+      "gx": "zi² nə²",
+      "ghc": "źji² njɨ²",
+      "zh": "周遍（普遍遍及）",
+      "cat": "meditation",
+      "st": "tibetan-calque",
+      "src": [
+        "《大印究竟要集》"
+      ],
+      "freq": 5,
+      "lit": "普遍遍及",
+      "tib": "kun tu / khyab pa",
+      "skt": "vyāpti / sarvatraga",
+      "en": "all-pervasive; complete pervasion",
+      "note": "《大印究竟要集解》將「遍無念」𗆫𗤋𗫡 分為遍此 𗣜𗫡、遍彼 𗳺𗫡、周遍 𗩾𗫡 三種，周遍指無念同時遍及因位與果位。",
+      "ex": {
+        "tangut": "𗩾𗫡𗫂𗦫𗫴𗍱𘆄𘋩𗫡𘃞。",
+        "chinese": "周遍，是指遍及因位與果位兩者。",
+        "source": "《大印究竟要集解》"
+      }
+    },
+    {
+      "t": "𗫡𗦢",
+      "gx": "nə² dza̱²",
+      "ghc": "njɨ² dza²",
+      "zh": "遍計所執性（遍計）",
+      "cat": "yogacara",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏藏傳新舊譯密咒文獻",
+        "西夏宗義學與德慧文獻"
+      ],
+      "freq": 5,
+      "lit": "普-測／計度",
+      "tib": "kun brtags",
+      "skt": "parikalpita",
+      "en": "the imagined nature, conceptually imputed",
+      "note": "唯識三性之一，與依他起性（𘉑𗖵）、圓成實性（𘍞𗵆）合稱三自性，見於《諸宗二諦理顯要集記》及大圓滿《大虛空》頌。",
+      "ex": {
+        "tangut": "𗵘𗄪𗐱𗧓𘟣𗑩𗫂，𗛚𗣫𗐱𗗙𗫡𗦢𘟂，𗤋𘂤𘟣𗜈𘔼𘃞。",
+        "chinese": "外道們主張有我，這在小乘看來屬於遍計，因為是在無中執著為有。",
+        "source": "《大印究竟要集》註釋"
+      }
+    },
+    {
       "t": "𗫦𘏚",
       "gx": "ġhai̱w¹ tih²",
       "ghc": "ɣiew¹ tjị²",
@@ -7550,6 +8143,40 @@
         "chinese": "對於他們所應學習的學處，我也同樣照著學習。",
         "source": "《八千頌般若經》§107"
       }
+    },
+    {
+      "t": "𗫴𗒛",
+      "gx": "mma¹ wu̱h²",
+      "ghc": "mja̱¹ ꞏụ²",
+      "zh": "果乘（密乘／金剛乘）",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏藏傳新舊譯密咒文獻"
+      ],
+      "freq": 5,
+      "lit": "果-乘",
+      "tib": "'bras bu'i theg pa",
+      "skt": "phalayāna",
+      "en": "Resultant Vehicle (Vajrayāna / Mantrayāna)",
+      "note": "藏傳密教自稱「果乘」，以果位為修道方便，與顯教因乘（𘔼𗒛）對舉。"
+    },
+    {
+      "t": "𗫻𗤋",
+      "gx": "ndźe¹ me¹",
+      "ghc": "dźji̱j¹ mjij¹",
+      "zh": "無住中觀（極無所住派）",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏藏傳新舊譯密咒文獻"
+      ],
+      "freq": 5,
+      "lit": "安住-無",
+      "tib": "rab tu mi gnas pa",
+      "skt": "Apratiṣṭhānavāda / Anadhiṣṭhāna",
+      "en": "Non-abiding Madhyamaka",
+      "note": "藏傳早期中觀二分判教之一，與如幻中觀（𘂫𗈠 Māyopamavāda）對舉，見於《諸宗二諦理顯要集記》。"
     },
     {
       "t": "𗬢𗸁",
@@ -7594,6 +8221,22 @@
       }
     },
     {
+      "t": "𗭼𗶈",
+      "gx": "swi̱w¹ di̱h¹",
+      "ghc": "swew¹ dẹ¹",
+      "zh": "明妃（密教女性本尊稱號）",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "Yue Ji, A Tangut Primer (§52)"
+      ],
+      "freq": 5,
+      "tib": "rig ma",
+      "skt": "vidyārajñī",
+      "en": "vidyārajñī; wisdom-queen / consort (with feminine suffix 𗶈 dẹ¹)",
+      "note": "由 𗭼 (swew¹「明、光明」) 加陰性構詞後綴 𗶈 (dẹ¹「女性」) 構成，對比加 𗴺 (mja¹「母」) 的空行母 𗲠𘕂𗴺。"
+    },
+    {
       "t": "𗯮𗒛",
       "gx": "nthwu̱¹ wu̱h²",
       "ghc": "thwu̱¹ ꞏụ²",
@@ -7630,6 +8273,28 @@
       }
     },
     {
+      "t": "𗱕𘕂",
+      "gx": "rur¹ dźe¹",
+      "ghc": "rjur¹ dźjij¹",
+      "zh": "遍行者、遊行苦行者",
+      "cat": "terms",
+      "st": "tibetan-calque",
+      "src": [
+        "《聖勝慧到彼岸功德寶集偈》"
+      ],
+      "freq": 5,
+      "lit": "遍行",
+      "tib": "kun du rgyu ba",
+      "skt": "parivrājaka",
+      "en": "wandering ascetic (parivrājaka)",
+      "note": "直譯藏文 kun du rgyu ba，對梵文 parivrājaka（出家遊行外道）。",
+      "ex": {
+        "tangut": "𗱕𘕂𗙲𗥔",
+        "chinese": "遊行苦行者先尼。",
+        "source": "《聖勝慧到彼岸功德寶集偈》"
+      }
+    },
+    {
       "t": "𗴴𘛇",
       "gx": "re̱r² gu²",
       "ghc": "lhejr² gju²",
@@ -7645,6 +8310,28 @@
       "skt": "sukhopadhāna",
       "en": "requisites of happiness",
       "note": "對應藏語 bde ba'i yo byad、梵語 sukhopadhāna（《八千頌般若經・增上慢品》§93）。"
+    },
+    {
+      "t": "𗵘𗄪",
+      "gx": "tśa¹ nu̱¹",
+      "ghc": "tśja¹ nu¹",
+      "zh": "外道（非佛教宗派）",
+      "cat": "terms",
+      "st": "general",
+      "src": [
+        "西夏宗義學與德慧文獻"
+      ],
+      "freq": 5,
+      "lit": "道外",
+      "tib": "mu stegs pa",
+      "skt": "tīrthika",
+      "en": "non-Buddhist; heterodox proponent",
+      "note": "宗義文獻中常作 𗵘𗄪𗐱「外道們」，指於五蘊中執著實我者。",
+      "ex": {
+        "tangut": "𗵘𗄪𗐱𗏁𗚊𘓷𘋩𗧓𗤋𘂤𗧓𗜈",
+        "chinese": "外道們在五蘊自體本無我的情況下執著有我。",
+        "source": "《大印究竟要集》註釋"
+      }
     },
     {
       "t": "𗵫𗈀",
@@ -7669,6 +8356,49 @@
       }
     },
     {
+      "t": "𗷰𗦇",
+      "gx": "te? lli̱w²",
+      "ghc": "t-² lew²",
+      "zh": "應斥（所破、應予批駁的他宗）",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏宗義學與德慧文獻"
+      ],
+      "freq": 5,
+      "lit": "所當拒斥",
+      "tib": "dgag bya",
+      "skt": "pratiṣedhya",
+      "en": "object of negation; refutandum",
+      "note": "由動詞 𗷰「拒、斥」與義務／受事名物化後綴 𗦇 構成，在《諸宗二諦顯理要集記》頌文中與 𗵆𗦇「應成（所立）」相對舉。",
+      "ex": {
+        "tangut": "𗵆𗦇𗫻𗤋𘇂𗵘𘓁𗷰𗦇𗏣𗜈𗹏𗰜",
+        "chinese": "應當成立的無住中道，以及應當批駁的偏執各宗。",
+        "source": "《諸宗二諦顯理要集記》"
+      }
+    },
+    {
+      "t": "𗷺𗾞",
+      "gx": "ma¹ nnə²",
+      "ghc": "mja¹ njɨ̱²",
+      "zh": "平常、庸常、日常",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《捺囉六法・六法自體要門》"
+      ],
+      "freq": 5,
+      "lit": "昔日、平日",
+      "tib": "tha mal pa",
+      "en": "ordinary, mundane",
+      "note": "對譯藏文 tha mal pa，如 𗷺𗾞𘛽 對應 tha mal pa'i lus（平常身、自身肉體），異於世俗文獻「昔日」義。",
+      "ex": {
+        "tangut": "𘝵𗷺𗾞𘛽𗭼𗑗𘇂𗏴𗜓𗇮𘛽𗫂，𗋕𘕿𗸸𗦇。",
+        "chinese": "應當緣念自身平常色身在明鏡中所顯現的影像身。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
+    },
+    {
       "t": "𗹙𘘚",
       "gx": "rtser¹ ndze²",
       "ghc": "tsji̱r¹ dzji̱j²",
@@ -7686,6 +8416,186 @@
         "chinese": "法師與禪師（《天盛律令》所載佛門師號）。",
         "source": "西夏量論與藏傳佛典"
       }
+    },
+    {
+      "t": "𗻔𘛳",
+      "gx": "dźu² la̱²",
+      "ghc": "dźju² la²",
+      "zh": "結界、邊界",
+      "cat": "vinaya",
+      "st": "tibetan-calque",
+      "src": [
+        "《聖勝慧到彼岸功德寶集偈》"
+      ],
+      "freq": 5,
+      "lit": "聯結門戶",
+      "tib": "'tshams / mtshams",
+      "skt": "sīmā",
+      "en": "boundary, ritual demarcation (sīmā)",
+      "note": "𗻔 本義為「聯結以示區分」（僅 𗉝𗻔 連用才指結草），𘛳 取「門戶、入口」義；合為聯結入口以分內外的「結界」，對梵文 sīmā、藏文 'tshams。",
+      "ex": {
+        "tangut": "𗻔𘛳",
+        "chinese": "劃定內外的結界邊界。",
+        "source": "《聖勝慧到彼岸功德寶集偈》"
+      }
+    },
+    {
+      "t": "𗼻𗐗",
+      "gx": "lləh² lhuh²",
+      "ghc": "ljɨ̣² lhjụ²",
+      "zh": "得地（登地，證入菩薩聖位）",
+      "cat": "common",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏宗義學與德慧文獻"
+      ],
+      "freq": 5,
+      "lit": "得地",
+      "tib": "sa thob",
+      "skt": "bhūmiprāpta",
+      "en": "attaining a bodhisattva ground (bhūmi)",
+      "note": "對應藏語 sa thob，指證得初地以上聖者果位。",
+      "ex": {
+        "tangut": "𗩾𘂤𗡱𘟂𗖵，𗼻𗐗𗼃𗇋𗗙𘃺𗐯𘟂",
+        "chinese": "因為是最極微細的，所以是登地聖者的境界。",
+        "source": "《大印究竟要集》註釋"
+      }
+    },
+    {
+      "t": "𘂫𗈠",
+      "gx": "vəh¹ dzi¹",
+      "ghc": "wjɨ̣¹ dzji¹",
+      "zh": "如幻中觀（幻喻中觀派）",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏藏傳新舊譯密咒文獻"
+      ],
+      "freq": 5,
+      "lit": "幻-術",
+      "tib": "sgyu ma lta bu",
+      "skt": "Māyopamavāda",
+      "en": "Illusion-like Madhyamaka",
+      "note": "藏傳早期中觀二分之一，主張萬法於勝義中如幻顯現，與無住中觀（𗫻𗤋）並舉，亦在大圓滿心部經文中泛指「幻術」。"
+    },
+    {
+      "t": "𘃔𗁛",
+      "gx": "ndə¹ lla̱h²",
+      "ghc": "djɨ¹ lạ²",
+      "zh": "檢驗、評測、達到標準",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "《聖勝慧到彼岸功德寶集偈》"
+      ],
+      "freq": 5,
+      "lit": "檢驗度量",
+      "tib": "drod snyom",
+      "skt": "tulyeya",
+      "en": "to measure up, qualify, test",
+      "note": "𘃔 訓「檢驗、評估」，𗁛 訓「度量」；對譯藏文 drod snyom（達到程度、合格，校改舊錄 drod nyom）及梵文 tulyeya。",
+      "ex": {
+        "tangut": "𘃔𗁛𘏞𘛛𗹡𗹬𗋕𗫂",
+        "chinese": "被檢驗評測為合格菩薩的那個人。",
+        "source": "《聖勝慧到彼岸功德寶集偈》"
+      }
+    },
+    {
+      "t": "𘃺𗥔",
+      "gx": "mmə² nlhi̱w²",
+      "ghc": "mjɨ̱² lhe̱w²",
+      "zh": "有境（能認識之心識主體）",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "境-具有",
+      "tib": "yul can",
+      "skt": "viṣayin",
+      "en": "object-bearer, cognitive subject",
+      "note": "桑普量論核心範疇，與 𘃺（yul「境／所緣境」）相對，逐語素直譯藏語 yul can（「具境者」），指能緣取認知對象的心識（𗹬 shes pa）。",
+      "ex": {
+        "tangut": "𗋕𘕿𘃽𘃺𗥔𗹬𗗙𘝵𗎫𘒦𘒦𗟻",
+        "chinese": "確定趨入彼境之有境心識的自性",
+        "source": "《思辨入門明飾》西夏譯本卷一"
+      }
+    },
+    {
+      "t": "𘃽𘃺",
+      "gx": "wo̱² mmə²",
+      "ghc": "ꞏo² mjɨ̱²",
+      "zh": "趣入境",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "進入-境",
+      "tib": "'jug yul",
+      "skt": "pravṛttiviṣaya",
+      "en": "engaged object",
+      "note": "藏傳因明術語 'jug yul 的逐語素直譯，指心識實際趣入並能達成因果作用的對象。"
+    },
+    {
+      "t": "𘄂𘓟",
+      "gx": "ŋgi¹ dẓae̱²",
+      "ghc": "gji̱¹ dźiej²",
+      "zh": "虔誠、篤信、淨信",
+      "cat": "common",
+      "st": "tibetan-calque",
+      "src": [
+        "《文殊真實名經》"
+      ],
+      "freq": 5,
+      "lit": "湛信",
+      "en": "devout faith, serene trust",
+      "note": "對譯藏文 dad pa（篤信），在夏漢對譯文獻中亦對「虔誠」「誠懇」。",
+      "ex": {
+        "tangut": "𗍳𗗙𗩾𗨁𘜄𗤋𘜶𘚻𘅎𘄂𘓟𘟠𗳘𘞌𗄈𗟻。",
+        "chinese": "令你生起最勝無上的大歡喜、虔誠與喜樂。",
+        "source": "《文殊真實名經》"
+      }
+    },
+    {
+      "t": "𘄒𗥷",
+      "gx": "pa̱² nlla̱¹",
+      "ghc": "pa² la̱¹",
+      "zh": "波辣（男根密名）",
+      "cat": "tantra",
+      "st": "general",
+      "src": [
+        "《捺囉六法・六法自體要門》"
+      ],
+      "freq": 5,
+      "lit": "音譯 bo la",
+      "tib": "bo la",
+      "en": "bola (tantric term for male organ)",
+      "note": "密教業手印儀軌術語，對音藏文 bo la，亦見異寫 𗿋𗥰，與女根密名 𗴵𘛇（天具，kakkola）對舉。",
+      "ex": {
+        "tangut": "𗥦𗴂𘓁𘅞𘟨𗤋，𘄒𗥷𗩨𘜀𘍦𗨻。",
+        "chinese": "不會白髮皺面，形色健壯如波辣少年之相。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
+    },
+    {
+      "t": "𘅣𗎫",
+      "gx": "da̱h² rtser²",
+      "ghc": "dạ² tsji̱r²",
+      "zh": "體性（本質／實體）",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "事-性",
+      "tib": "ngo bo",
+      "skt": "svabhāva",
+      "en": "identity, essential nature",
+      "note": "字面義「事物之性」，在瑪賈《思辨入門明飾》卷二對應藏那巴注疏之 ngo bo（體性），與反體 𗆮（ldog pa）並舉論析。"
     },
     {
       "t": "𘆏𗷖",
@@ -7740,6 +8650,62 @@
       "note": "死有與生有之間的中陰階段。"
     },
     {
+      "t": "𘈒𗆮",
+      "gx": "dze² lhow¹",
+      "ghc": "dzjij² lhjwo¹",
+      "zh": "他反體（他體遮遣屬性）",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "他-返／遮回",
+      "tib": "gzhan ldog",
+      "skt": "paravyāvṛtti",
+      "en": "other exclusion property, other-isolate",
+      "note": "桑普量論反體說術語，與自反體（𘝵𗆮）相對，見於《思辨入門明飾》卷二關於能相指示方式的科判。"
+    },
+    {
+      "t": "𘈒𘕈",
+      "gx": "dze² tśə¹",
+      "ghc": "dzjij² tśjɨ¹",
+      "zh": "他證（緣他心識）",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "他-覺知",
+      "tib": "gzhan rig",
+      "skt": "parasaṃvedana",
+      "en": "transitive awareness, cognition of an external object",
+      "note": "對譯藏語 gzhan rig，與自證（𘝵𘕈 rang rig）相對；見於《思辨入門明飾》卷一「安立他證現量之果（𘈒𘕈𗌮𗙼𗣼𗟭𗗙𗫴𘊴𘒨）」。"
+    },
+    {
+      "t": "𘈨𗦇",
+      "gx": "rnu̱r¹ lli̱w²",
+      "ghc": "nur¹ lew²",
+      "zh": "所相（被定義項）",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "標示-應／受事名物化",
+      "tib": "mtshon bya",
+      "skt": "lakṣya",
+      "en": "definiendum",
+      "note": "桑普因明定義論「三法（𘕕𗹙 chos gsum）」之一：與能相 𗎫𘃜（mtshan nyid）、事相 𗎫𗎭（mtshan gzhi）構成定義三角，如「黃牛」為所相。",
+      "ex": {
+        "tangut": "𗍫𗡪，𘈨𗦇𗗙𗎫𘃜",
+        "chinese": "第二，所相的定義。",
+        "source": "《思辨入門明飾》西夏譯本卷二"
+      }
+    },
+    {
       "t": "𘈩𗒛",
       "gx": "li̱w¹ wu̱h²",
       "ghc": "lew¹ ꞏụ²",
@@ -7762,6 +8728,29 @@
       }
     },
     {
+      "t": "𘉑𗖵",
+      "gx": "mə¹ bu¹",
+      "ghc": "mjɨ¹ bju¹",
+      "zh": "依他起性",
+      "cat": "yogacara",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏藏傳新舊譯密咒文獻",
+        "西夏宗義學與德慧文獻"
+      ],
+      "freq": 5,
+      "lit": "他-依",
+      "tib": "gzhan dbang",
+      "skt": "paratantra",
+      "en": "the dependent nature",
+      "note": "唯識三性之二，見於《諸宗二諦理顯要集記》，與遍計（𗫡𗦢）、圓成（𘍞𗵆）構成三性判教架構。",
+      "ex": {
+        "tangut": "𘉑𗖵𘓁𘍞𗵆𘆄𗫂，𗠁𗧘𗆤𘟂𘘣。",
+        "chinese": "依他起性與圓成實性等屬於勝義諦。",
+        "source": "《大印究竟要集》註釋"
+      }
+    },
+    {
       "t": "𘊄𗑟",
       "gx": "ṇoṃ² vih¹",
       "ghc": "niow² wjị¹",
@@ -7779,6 +8768,51 @@
       "note": "與善知識 𗩴𗄻𗹬 相對，對應藏語 sdig pa'i grogs po、梵語 pāpamitra（《八千頌般若經・增上慢品》§21）。"
     },
     {
+      "t": "𘊛𗦢",
+      "gx": "dzoh¹ dza̱²",
+      "ghc": "dzjọ¹ dza²",
+      "zh": "喻度、假定計度",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "《聖勝慧到彼岸功德寶集偈》"
+      ],
+      "freq": 5,
+      "lit": "譬喻計度",
+      "tib": "yongs su brtag bzung",
+      "skt": "pari-√kḷp",
+      "en": "to impute, conceptualize hypothetically",
+      "note": "與 𘞌𗒘𗫡𗦢𗜈 同義，表示虛妄想像與假設計度。",
+      "ex": {
+        "tangut": "𘊛𗦢",
+        "chinese": "假定計度與想像分別。",
+        "source": "《聖勝慧到彼岸功德寶集偈》"
+      }
+    },
+    {
+      "t": "𘍞𗵆",
+      "gx": "wo̱h¹ śeṃ¹",
+      "ghc": "iọ¹ śjɨj¹",
+      "zh": "圓成實性（圓成）",
+      "cat": "yogacara",
+      "st": "sinitic-loan",
+      "src": [
+        "西夏藏傳新舊譯密咒文獻",
+        "西夏宗義學與德慧文獻"
+      ],
+      "freq": 5,
+      "lit": "圓-成",
+      "tib": "yongs grub",
+      "skt": "pariniṣpanna",
+      "en": "the perfected nature",
+      "note": "唯識三性之三，見於《諸宗二諦理顯要集記》，對應藏語 yongs grub、梵語 pariniṣpanna。",
+      "ex": {
+        "tangut": "𗥃𗎘𗑠𗈜𗒘𗲠𗧘𗫂，𘍞𗵆𗎫𘟂。",
+        "chinese": "離於四邊的真空之義，就是圓成實性。",
+        "source": "《大印究竟要集》註釋"
+      }
+    },
+    {
       "t": "𘍦𗤋",
       "gx": "ye¹ me¹",
       "ghc": "ꞏjij¹ mjij¹",
@@ -7787,10 +8821,32 @@
       "st": "tibetan-calque",
       "src": [
         "夏藏佛典對譯詞彙表",
-        "西夏佛教文獻語料庫"
+        "西夏佛教文獻語料庫",
+        "西夏藏傳新舊譯密咒文獻"
       ],
       "freq": 5,
-      "tib": "mtshan ma med pa"
+      "tib": "mtshan ma med pa",
+      "skt": "Nirākāravāda",
+      "lit": "相-無",
+      "en": "Non-representational Yogācāra (Nirākāravāda)",
+      "note": "見於《諸宗二諦理顯要集記》，與有相唯識（𘍦𘟣 Sākāravāda）並列為唯識兩大派系，亦在瑪賈《思辨入門明飾》卷一被隱含評破。"
+    },
+    {
+      "t": "𘍦𘟣",
+      "gx": "ye¹ du¹",
+      "ghc": "ꞏjij¹ dju¹",
+      "zh": "有相唯識（真相唯識派）",
+      "cat": "yogacara",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏藏傳新舊譯密咒文獻"
+      ],
+      "freq": 5,
+      "lit": "相-有",
+      "tib": "rnam bden pa / rnam bcas pa",
+      "skt": "Sākāravāda",
+      "en": "Representational Yogācāra (Sākāravāda)",
+      "note": "見於《諸宗二諦理顯要集記》，與無相唯識（𘍦𗤋 Nirākāravāda）並列為唯識宗兩大分支。"
     },
     {
       "t": "𘎼𘎪",
@@ -7837,6 +8893,61 @@
       }
     },
     {
+      "t": "𘐡𗡶",
+      "gx": "ntśə¹ śe¹",
+      "ghc": "tśjɨ¹ śjij¹",
+      "zh": "次第；儀軌次第",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "索羅寧《西夏語語法導論》（2026，第 5.2 節）"
+      ],
+      "freq": 5,
+      "tib": "rim pa",
+      "skt": "krama",
+      "en": "order, sequence, ritual stage (verbal root + nominalizer 𗡶)",
+      "note": "由動詞詞根 𘐡 (tśjɨ¹「次序」) 加方式名物化後綴 𗡶 (śjij¹) 派生，精準對譯藏文密教與論典術語 rim pa（梵語 krama）。"
+    },
+    {
+      "t": "𘑐𗦇",
+      "gx": "rer² lli̱w²",
+      "ghc": "rjijr² lew²",
+      "zh": "所量（被量度之對象）",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "量度-應／受事名物化",
+      "tib": "gzhal bya",
+      "skt": "prameya",
+      "en": "the comprehended, object of valid cognition",
+      "note": "與 𘑐𗭪（能量 'jal byed）及 𗫴（量果 'bras bu）構成量論三要素，見於《思辨入門明飾》卷八所引法稱《量決擇論》I.56。",
+      "ex": {
+        "tangut": "𘑐𗦇𘑐𗭪𗫴𗎭𗫻，𘌽𗫂𗄊𘋩𘎪𗦇𘟂。",
+        "chinese": "所量、能量與量果三者皆安住於此，這一點應當適用於一切情況。",
+        "source": "《思辨入門明飾》引《量決擇論》I.56"
+      }
+    },
+    {
+      "t": "𘑐𗭪",
+      "gx": "rer² si²",
+      "ghc": "rjijr² sji²",
+      "zh": "能量（能衡量之認識手段）",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "量度-施事名物化",
+      "tib": "'jal byed",
+      "skt": "pramāṇa",
+      "en": "the comprehending, agent of valid cognition",
+      "note": "施事名物化後綴 𗭪（sji²）對應藏語 byed，與受事 𘑐𗦇（gzhal bya）構成標準施受對立。"
+    },
+    {
       "t": "𘓈𘞗",
       "gx": "dźu² swə¹",
       "ghc": "dźju² sjwɨ¹",
@@ -7854,6 +8965,27 @@
       "note": "對應藏語 rus、梵語 gotra（《八千頌般若經・增上慢品》§46）。"
     },
     {
+      "t": "𘓗𗣀",
+      "gx": "dzə̱¹ rer²",
+      "ghc": "dzə¹ rjijr²",
+      "zh": "嬉戲、嫵媚（嬉金剛譯名成分）",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《文殊真實名經》"
+      ],
+      "freq": 5,
+      "lit": "嫵媚、戲樂",
+      "skt": "līlā",
+      "en": "playful grace, charm (in Līlāvajra)",
+      "note": "修正舊釋「專注」，實對藏文 sgeg pa、梵文 līlā；𘓗𗣀𗍥𘟙 即八世紀大成就者嬉金剛（Līlāvajra）。",
+      "ex": {
+        "tangut": "𗂰𗹦𘜶𘘚𗵆𗨄𘜘𘓗𗣀𗍥𘟙𘙇𘃡𘄴𗑾。",
+        "chinese": "這是西天大師得成就者嬉金剛所造的要門。",
+        "source": "《文殊真實名經》"
+      }
+    },
+    {
       "t": "𘔮𘟠",
       "gx": "rġhwa̱r² dzu̱¹",
       "ghc": "ꞏwar² dzu¹",
@@ -7869,6 +9001,61 @@
       "skt": "lābha",
       "en": "material gain; attachment to wealth",
       "note": "與「恭敬侍奉」𘒇𗷾 並稱「利養恭敬」（lābha-satkāra），見《八千頌般若經・增上慢品》§55。"
+    },
+    {
+      "t": "𘔼𗒛",
+      "gx": "nuo¹ wu̱h²",
+      "ghc": "nio̱w¹ ꞏụ²",
+      "zh": "因乘（顯教波羅蜜多乘）",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏藏傳新舊譯密咒文獻"
+      ],
+      "freq": 5,
+      "lit": "因-乘",
+      "tib": "rgyu'i theg pa",
+      "skt": "hetuyāna",
+      "en": "Causal Vehicle (Pāramitāyāna)",
+      "note": "藏傳顯密判教核心術語，與果乘（𗫴𗒛 phalayāna）相對，見於《諸宗二諦理顯要集記》。"
+    },
+    {
+      "t": "𘕕𗎫",
+      "gx": "so̱ṃh¹ rtser²",
+      "ghc": "sọ¹ tsji̱r²",
+      "zh": "三性（三自性：遍計、依他、圓成）",
+      "cat": "yogacara",
+      "st": "general",
+      "src": [
+        "西夏宗義學與德慧文獻"
+      ],
+      "freq": 5,
+      "lit": "三性",
+      "tib": "ngo bo nyid gsum",
+      "skt": "trisvabhāva",
+      "en": "three natures (parikalpita, paratantra, pariniṣpanna)",
+      "note": "德慧《大印宗義》將小乘、唯識、中觀三宗的見地皆納入三性、二諦與中道三品架構中加以對比。",
+      "ex": {
+        "tangut": "𘈩，𘕕𗎫𗫂，𗫡𗦢、𘉑𗖵、𘍞𗵆𘆄𘟂。",
+        "chinese": "第一，三性就是遍計、依他、圓成等。",
+        "source": "《大印究竟要集》註釋"
+      }
+    },
+    {
+      "t": "𘕕𗒛",
+      "gx": "so̱ṃh¹ wu̱h²",
+      "ghc": "sọ¹ ꞏụ²",
+      "zh": "三乘（聲聞、緣覺、菩薩三乘）",
+      "cat": "common",
+      "st": "general",
+      "src": [
+        "索羅寧《西夏語語法導論》（2026，第 1 章數詞）"
+      ],
+      "freq": 5,
+      "tib": "theg pa gsum",
+      "skt": "triyāna",
+      "en": "Three Vehicles (using standard Tangut numeral 𘕕 sọ¹)",
+      "note": "使用彌藥標準數詞「三」𘕕 (sọ¹) 與「乘」𗒛 (ꞏụ²) 構成，與採用史詩數詞「三」的「三藏」𗛰𗔇 形成語體對比。"
     },
     {
       "t": "𘕕𗡞",
@@ -7890,6 +9077,39 @@
       }
     },
     {
+      "t": "𘕕𘇒",
+      "gx": "so̱ṃh¹ rvwai̱r¹",
+      "ghc": "sọ¹ wier¹",
+      "zh": "三寶（佛、法、僧三寶）",
+      "cat": "common",
+      "st": "general",
+      "src": [
+        "索羅寧《西夏語語法導論》（2026，第 3.2 節）"
+      ],
+      "freq": 5,
+      "tib": "dkon mchog gsum",
+      "skt": "triratna",
+      "en": "Three Jewels (Buddha, Dharma, Saṃgha)",
+      "note": "由標準數詞「三」𘕕 (sọ¹) 與「珍寶／愛惜」𘇒 (wier¹) 構成，見於西夏藏傳佛教發願與歸依儀軌文本。"
+    },
+    {
+      "t": "𘘚𗺓",
+      "gx": "ndze² twi̱h²",
+      "ghc": "dzji̱j² twẹ²",
+      "zh": "上師傳承（師承法脈）",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "阿底峽西夏文傳記"
+      ],
+      "freq": 5,
+      "lit": "師-續／傳承",
+      "tib": "bla ma brgyud pa",
+      "skt": "guruparamparā",
+      "en": "transmissional lineage of masters",
+      "note": "見於《虛空勝幢四十要門》卷首師承表（𘘚𗺓𗺓𗫂）及《入二諦論義釋記》2.2.4（𘘚𗺓𗺓𘄴𗑾「師承口訣」），逐字對應藏語 bla ma brgyud pa。"
+    },
+    {
       "t": "𘛣𘝿",
       "gx": "śa¹ li²",
       "ghc": "śja¹ lji²",
@@ -7905,6 +9125,79 @@
         "tangut": "𘉋【𘘔】𗥃𗝏𘛣𘝿𗧊",
         "chinese": "八斛四斗舍利出現",
         "source": "《居庸關雲台東壁〈造塔功德記〉》"
+      }
+    },
+    {
+      "t": "𘜔𘓆",
+      "gx": "rŋi̱wr² lləh¹",
+      "ghc": "ŋewr² ljɨ̣¹",
+      "zh": "數論派（僧佉派）",
+      "cat": "terms",
+      "st": "sinitic-loan",
+      "src": [
+        "西夏藏傳新舊譯密咒文獻"
+      ],
+      "freq": 5,
+      "lit": "數-論",
+      "tib": "grangs can pa",
+      "skt": "Sāṃkhya",
+      "en": "Sāṃkhya school",
+      "note": "見於《諸宗二諦理顯要集記》五種外道列舉，對應藏語 grangs can pa、梵語 Sāṃkhya。"
+    },
+    {
+      "t": "𘝵𗆮",
+      "gx": "ye¹ lhow¹",
+      "ghc": "ꞏjij¹ lhjwo¹",
+      "zh": "自反體（自體遮遣屬性）",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "自-返／遮回",
+      "tib": "rang ldog",
+      "skt": "svavyāvṛtti",
+      "en": "categorical exclusion property, self-isolate",
+      "note": "恰巴與瑪賈等桑普量論體系中「反體（ldog pa）」學說的核心概念，與 𘈒𗆮（他反體 gzhan ldog）對舉。"
+    },
+    {
+      "t": "𘝵𘎪",
+      "gx": "ye¹ ntshe¹",
+      "ghc": "ꞏjij¹ tshji̱j¹",
+      "zh": "自說（十二部經之一，無問自說經）",
+      "cat": "texts",
+      "st": "general",
+      "src": [
+        "索羅寧《西夏語語法導論》（2026，第 2.3 節）"
+      ],
+      "freq": 5,
+      "tib": "ched du brjod pa",
+      "skt": "udāna",
+      "en": "Udāna; inspired utterance spoken without being asked",
+      "note": "由反身代詞 𘝵 (ꞏjij¹「自」) 加動詞 𘎪 (tshji̱j¹「說」) 構成，意譯梵語 udāna（漢譯「優陀那／自說」）。"
+    },
+    {
+      "t": "𘝵𘕈",
+      "gx": "ye¹ tśə¹",
+      "ghc": "ꞏjij¹ tśjɨ¹",
+      "zh": "自證（自證分）",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典",
+        "西夏宗義學與德慧文獻"
+      ],
+      "freq": 5,
+      "lit": "自-覺知",
+      "tib": "rang rig",
+      "skt": "svasaṃvedana",
+      "en": "reflexive awareness, self-cognition",
+      "note": "法稱《量決擇論》I.56–57 討論心識以自身為所量時的認識結果（𘝵𘑐𗦇𘝵𘕈𗫴𗑩「承許自身為所量、自證為量果」），與 𘈒𘕈（他證 gzhan rig）相對。",
+      "ex": {
+        "tangut": "𗠁𗧘𗖵𗧀𗅋𗍫𘝵𘕈𗏴𗮀𗹬𗰣𘞌𘟣",
+        "chinese": "依據勝義諦，唯有不二自證顯明識稍許實有。",
+        "source": "《諸宗二諦顯理要集記》"
       }
     },
     {
@@ -7927,6 +9220,27 @@
         "tangut": "𗅉𗩾𘚻𘏞𘛛𗹡𗹬𗦻𗏇𘓈𘞗𘞂𘉐𘆄𘎪𗓁𘅍",
         "chinese": "再者阿難，菩薩聽到稱讚其名字、族姓和頭陀功德的話時，",
         "source": "《八千頌般若經》§46"
+      }
+    },
+    {
+      "t": "𗃲𗈐𗐯",
+      "gx": "dẓae̱ṃ² mə̱h¹ qae̱h²",
+      "ghc": "dźiəj² mə̣¹ kiẹj²",
+      "zh": "無為界",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "《聖勝慧到彼岸功德寶集偈》"
+      ],
+      "freq": 5,
+      "lit": "無為之界",
+      "tib": "'dus ma byas khams",
+      "en": "unconditioned realm (asaṃskṛtadhātu)",
+      "note": "直譯藏文 'dus ma byas khams，與 𗃲𗥔（有為，'dus byas）對舉。",
+      "ex": {
+        "tangut": "𘝶𗦜𗌗𗇋𗃲𗈐𗐯𘕿𗅋𗎭𗫻，𗃲𗥔𘕿𘂆𗋕𗍊𗅋𗫻𗫻𗤋𗭍。",
+        "chinese": "正如引導者不住於無為界，也不住於有為界而踐行無所住。",
+        "source": "《聖勝慧到彼岸功德寶集偈》"
       }
     },
     {
@@ -7966,6 +9280,27 @@
       }
     },
     {
+      "t": "𗍥𘟙𗣏",
+      "gx": "ghəh¹ ne² lluh²",
+      "ghc": "ɣjɨ̣¹ njij² ljụ²",
+      "zh": "金剛界",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《文殊真實名經》"
+      ],
+      "freq": 5,
+      "lit": "金剛體界",
+      "skt": "Vajradhātu",
+      "en": "Vajradhātu (Diamond Realm)",
+      "note": "對譯梵文 Vajradhātu、藏文 rdo rje dbyings，揭示 𗣏（lju²）不僅指「身軀」，在密典中可指「界、法界基體（dhātu）」。",
+      "ex": {
+        "tangut": "𗍥𘟙𗣏𘇂𗹰𗗙𗁦𗡙𗰗𗥃𗖍。",
+        "chinese": "讚嘆金剛界曼荼羅十四偈。",
+        "source": "《文殊真實名經》"
+      }
+    },
+    {
       "t": "𗏵𘙇𗴟",
       "gx": "ma¹ rər² pa¹",
       "ghc": "mja¹ rjɨr² pja¹",
@@ -7999,6 +9334,47 @@
       "skt": "pretaviṣaya",
       "en": "realm of hungry ghosts",
       "note": "三惡趣之一，對應藏語 yi dags kyi yul、梵語 pretaviṣaya（《八千頌般若經・增上慢品》§54）。"
+    },
+    {
+      "t": "𗑉𘂿𗙲",
+      "gx": "me̱¹ vəh¹ ri̱r²",
+      "ghc": "mej¹ wjɨ̣¹ rer²",
+      "zh": "幻術、幻法",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《文殊真實名經》"
+      ],
+      "freq": 5,
+      "lit": "眼化網",
+      "en": "magical illusion, conjuration",
+      "note": "直譯自藏文 mig 'phrul（幻術、幻法），7578 寫本作 𗑉𘅜（眼變化）。",
+      "ex": {
+        "tangut": "𘜶𘂫𘅜𗑉𘂿𗙲𗥔。",
+        "chinese": "具足大幻化中的幻術神變。",
+        "source": "《文殊真實名經》"
+      }
+    },
+    {
+      "t": "𗑗𘛧𗦳",
+      "gx": "se̱¹ leṃ² dzu²",
+      "ghc": "sej¹ ljɨj² dzju²",
+      "zh": "瓶灌頂",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《捺囉六法・六法自體要門》"
+      ],
+      "freq": 5,
+      "lit": "淨瓶主",
+      "tib": "bum dbang",
+      "en": "vase empowerment",
+      "note": "密乘四灌頂之第一，用以指示生起次第（增長次第）與三昧耶手印（記句手印）。",
+      "ex": {
+        "tangut": "𗑗𘛧𗦳𗖵𘃸𘞵𗖢，𗓦𗦳𘙞𘚶𘄴𗑾𘎪。",
+        "chinese": "依瓶灌頂開示生起次第，依秘密灌頂宣說氣脈要門。",
+        "source": "《捺囉六法・令欲樂圓融要門》"
+      }
     },
     {
       "t": "𗗉𗍥𘟙",
@@ -8072,6 +9448,42 @@
       "note": "對譯藏語 nyan thos kyi sa、梵語 śrāvakabhūmi，見《八千頌般若經・增上慢品》§4。"
     },
     {
+      "t": "𗠷𗷎𗐱",
+      "gx": "pho² rqa̱r² ni²",
+      "ghc": "phjo² kar² nji²",
+      "zh": "勝論師（印度六派哲學勝論派）",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "索羅寧《西夏語語法導論》（2026，第 3.2 節）"
+      ],
+      "freq": 5,
+      "tib": "bye brag pa",
+      "skt": "Vaiśeṣika",
+      "en": "Vaiśeṣika philosophers (lit. those who differentiate)",
+      "note": "字面為「分別的人們」（𗠷𗷎「分別」＋指人複數後綴 𗐱 -nji²），精準意譯藏語 bye brag pa（梵語 Vaiśeṣika）。"
+    },
+    {
+      "t": "𗡜𘞂𘛽",
+      "gx": "keh¹ ndzə² lluh²",
+      "ghc": "kjịj¹ dzjɨ̱² ljụ²",
+      "zh": "熏習身、習氣身",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《捺囉六法・六法自體要門》"
+      ],
+      "freq": 5,
+      "lit": "熏習身",
+      "en": "habitual-imprint body (dream body)",
+      "note": "三種中有身之第二，對應夢幻中有階段由習氣顯現的夢身。",
+      "ex": {
+        "tangut": "𗍫𗡪𗡜𘞂𘛽𘟂；𘕕𗡪𗉣𗵆𘛽𘟂。",
+        "chinese": "第二是熏習身，第三是意生身。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
+    },
+    {
       "t": "𗡡𗕎𗹙",
       "gx": "nvwə̱¹ nni̱w² rtser¹",
       "ghc": "wə̱¹ ne̱w² tsji̱r¹",
@@ -8087,6 +9499,78 @@
       "skt": "peśala kalyāṇadharma",
       "en": "gentle and wholesome qualities",
       "note": "對應藏語 des pa dge ba'i chos、梵語 peśala kalyāṇadharma（《八千頌般若經・增上慢品》§47）。"
+    },
+    {
+      "t": "𗣃𗣃𘝇",
+      "gx": "gwi² gwi² nśi²",
+      "ghc": "gjwi² gjwi² śjwi̱²",
+      "zh": "順句派（順世外道／路伽耶陀）",
+      "cat": "terms",
+      "st": "general",
+      "src": [
+        "西夏藏傳新舊譯密咒文獻"
+      ],
+      "freq": 5,
+      "lit": "句-句-順",
+      "tib": "rgyang 'phen pa / 'jig rten rgyang pan pa",
+      "skt": "Lokāyata",
+      "en": "Lokāyata (materialist school)",
+      "note": "見於《諸宗二諦理顯要集記》五種外道之首，對應印度唯物論順世外道（Lokāyata）。"
+    },
+    {
+      "t": "𗤶𗖵𗄈",
+      "gx": "nne¹ bu¹ śow¹",
+      "ghc": "nji̱j¹ bju¹ śjwo¹",
+      "zh": "心所（心所有法）",
+      "cat": "yogacara",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "心-從-生起",
+      "tib": "sems las byung ba",
+      "skt": "caitasika / caitta",
+      "en": "mental factors",
+      "note": "逐語素直譯藏語 sems las byung ba（「從心生起者」），與 𗤶（sems「心／心王」）並舉為內在覺受實事（𘑬𗨙𘓷𗎫）。"
+    },
+    {
+      "t": "𗦻𘒣𗹬",
+      "gx": "mme² da̱h² se²",
+      "ghc": "mji̱j² dạ² sjij²",
+      "zh": "名言識（世俗名言心識）",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "名-言-識",
+      "tib": "tha snyad kyi shes pa",
+      "skt": "vyavahārajñāna",
+      "en": "conventional cognition",
+      "note": "由 𗦻𘒣（tha snyad「名言／世俗約定」）與 𗹬（shes pa「識」）複合而成，用以區分正世俗（名言識不錯亂）與倒世俗（名言識錯亂）。"
+    },
+    {
+      "t": "𗧓𗤋𗴺",
+      "gx": "ŋa̱² me¹ ma¹",
+      "ghc": "ŋa² mjij¹ mja¹",
+      "zh": "無我母、無我佛母",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《捺囉六法・六法自體要門》"
+      ],
+      "freq": 5,
+      "lit": "我無母",
+      "skt": "Nairātmyā",
+      "en": "Nairātmyā (consort of Hevajra)",
+      "note": "《喜金剛本續》核心佛母，亦象徵自性本來之中脈（阿斡都帝）。",
+      "ex": {
+        "tangut": "𘝵𘛽𗗉𗍥𘟙𗆫，𗶈𘛽𗧓𗤋𗴺𘝯。",
+        "chinese": "將自身觀想為喜金剛，將女身觀想為無我母。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
     },
     {
       "t": "𗩴𗾖𘈷",
@@ -8111,6 +9595,48 @@
       }
     },
     {
+      "t": "𗫦𗠁𗫦",
+      "gx": "ġhai̱w¹ mbu̱² ġhai̱w¹",
+      "ghc": "ɣiew¹ bu̱² ɣiew¹",
+      "zh": "殊勝之學、增上學",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "《聖勝慧到彼岸功德寶集偈》"
+      ],
+      "freq": 5,
+      "lit": "學勝學",
+      "tib": "bslab lhag bslab",
+      "en": "higher training (adhiśīla / adhiśikṣā)",
+      "note": "直譯藏文 bslab lhag bslab，指無所緣的般若增上學。",
+      "ex": {
+        "tangut": "𗋕𗫂𗫦𗠁𗫦𘕿𗹠𗄎𗸸𗦇𗤋。",
+        "chinese": "那個人精通於修習殊勝之學而沒有所緣。",
+        "source": "《聖勝慧到彼岸功德寶集偈》"
+      }
+    },
+    {
+      "t": "𗫻𗤋𗫻",
+      "gx": "ndźe¹ me¹ ndźe¹",
+      "ghc": "dźji̱j¹ mjij¹ dźji̱j¹",
+      "zh": "無住之住",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "《聖勝慧到彼岸功德寶集偈》"
+      ],
+      "freq": 5,
+      "lit": "住無住",
+      "tib": "gnas med gnas",
+      "en": "abiding in non-abiding",
+      "note": "般若經典名句，直譯藏文 gnas med gnas。",
+      "ex": {
+        "tangut": "𘌽𗫂𗫻𗤋𗫻𘟂𗠁𘏐𗎭𗫻𘎪。",
+        "chinese": "這是沒有住處的住處，勝者將它說成是安住之處。",
+        "source": "《聖勝慧到彼岸功德寶集偈》"
+      }
+    },
+    {
       "t": "𗯪𗜐𗅆",
       "gx": "tu¹ mmə̱¹ deṃ²",
       "ghc": "tju¹ mə̱¹ djɨj²",
@@ -8123,6 +9649,120 @@
       "freq": 5,
       "tib": "gtum mo'i ting nge 'dzin",
       "note": "修習拙火之三摩地。"
+    },
+    {
+      "t": "𗰜𗜈𗡶",
+      "gx": "rmə̱r² zo̱ṃ² śe¹",
+      "ghc": "mər² zow² śjij¹",
+      "zh": "執宗法（宗義、學說見解）",
+      "cat": "terms",
+      "st": "general",
+      "src": [
+        "《大乘要道密集》西夏譯語"
+      ],
+      "freq": 5,
+      "lit": "執持宗之法",
+      "tib": "grub mtha'",
+      "skt": "siddhānta",
+      "en": "tenet; doctrinal system",
+      "note": "西夏譯《文殊真實名經》中對譯藏語 grub mtha' 的別譯之一（另一譯本作 𗵆𗨄𗎘𗫡「至成就邊」），反映西夏譯語的多元開放性。"
+    },
+    {
+      "t": "𗳦𘎳𘚻",
+      "gx": "qa̱¹ nvwi̱¹ di̱²",
+      "ghc": "ka¹ we̱¹ de²",
+      "zh": "俱生喜",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《捺囉六法・六法自體要門》"
+      ],
+      "freq": 5,
+      "lit": "同生喜",
+      "tib": "lhan skyes kyi dga' ba",
+      "en": "co-emergent joy (fourth of the Four Joys)",
+      "note": "密乘四喜（喜、勝喜、殊喜、俱生喜）之究竟，與空性融為樂空不二。",
+      "ex": {
+        "tangut": "𘑶𘛽𘕿𗖵𘘢𗳒𗳦𘎳𘚻𗌮𗯹𘅍，𗴴𗲠𗅋𗍫𗑠𘍞𗋅𗟻。",
+        "chinese": "依憑他身識認俱生喜之後，使大樂與空性無二圓融。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
+    },
+    {
+      "t": "𗵆𗦇𗰜",
+      "gx": "śeṃ¹ lli̱w² rmə̱r²",
+      "ghc": "śjɨj¹ lew² mər²",
+      "zh": "所成宗（宗趣、宗義）",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《大乘要道密集》西夏譯語"
+      ],
+      "freq": 5,
+      "lit": "所成之宗",
+      "tib": "grub mtha'",
+      "skt": "siddhānta",
+      "en": "established tenet; doctrinal conclusion",
+      "note": "見於《解釋道果金剛句記》對應西夏文道果文獻，用以對譯藏語 grub mtha'（漢譯作「宗趣」）。"
+    },
+    {
+      "t": "𗵘𗅉𗐱",
+      "gx": "tśa¹ nuo¹ ni²",
+      "ghc": "tśja¹ niow¹ nji²",
+      "zh": "諸外道（非佛教宗派修行者）",
+      "cat": "pramana",
+      "st": "general",
+      "src": [
+        "索羅寧《西夏語語法導論》（2026，第 3.2 節）"
+      ],
+      "freq": 5,
+      "tib": "mu stegs pa",
+      "skt": "tīrthika",
+      "en": "non-Buddhist schools; tīrthikas (lit. those outside the path)",
+      "note": "字面為「背離正道／道外的人們」（𗵘「道」＋𗅉「外／後」＋指人複數 𗐱 -nji²），對應梵語 tīrthika、藏語 mu stegs pa。"
+    },
+    {
+      "t": "𗼄𘕤𗧘",
+      "gx": "rtṣai̱r¹ yu² vwo̱²",
+      "ghc": "tśier¹ ꞏju² wo²",
+      "zh": "不了義（引導義／方便義）",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "桑普中觀西夏譯本"
+      ],
+      "freq": 5,
+      "lit": "方便／引導-尋-義",
+      "tib": "drang ba'i don",
+      "skt": "neyārtha",
+      "en": "provisional meaning, interpretable meaning",
+      "note": "見於《中觀真實抉擇》#5032 首頌，與 𘙌𗅆𗧘（了義 nges pa'i don / nītārtha）對舉。",
+      "ex": {
+        "tangut": "𘍦𗤋𘎪𗫂𘙌𗅆𗧘，𗉘𗅉𗼄𘕤𗧘𘟂𘘣。",
+        "chinese": "宣說無相者是了義，其餘則是需要進一步詮釋的不了義。",
+        "source": "《中觀真實抉擇》西夏譯本 #5032"
+      }
+    },
+    {
+      "t": "𘁟𘇲𘛽",
+      "gx": "do̱² vwi̱¹ lluh²",
+      "ghc": "do² we¹ ljụ²",
+      "zh": "異熟身",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《捺囉六法・六法自體要門》"
+      ],
+      "freq": 5,
+      "lit": "異熟身",
+      "tib": "rnam smin lus po",
+      "en": "karmically ripened body",
+      "note": "三種中有身之第一，對應生滅中有階段的肉身。",
+      "ex": {
+        "tangut": "𘈩𗡪𘁟𘇲𘛽𘟂；𗍫𗡪𗡜𘞂𘛽𘟂；𘕕𗡪𗉣𗵆𘛽𘟂。",
+        "chinese": "第一是異熟身，第二是熏習身，第三是意生身。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
     },
     {
       "t": "𘅄𘄂𘈪",
@@ -8182,6 +9822,84 @@
         "chinese": "如果他們安住在混雜行中，我不應當安住在混雜行中。",
         "source": "《八千頌般若經》§109"
       }
+    },
+    {
+      "t": "𘋠𘍦𗥔",
+      "gx": "mə̱² ye¹ nlhi̱w²",
+      "ghc": "mə² ꞏjij¹ lhe̱w²",
+      "zh": "具相（顯現行相者）",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "類-相-具有",
+      "tib": "rnam ldan",
+      "skt": "sākāra",
+      "en": "manifest feature, endowed with an aspect",
+      "note": "恰巴與瑪賈量論術語 rnam ldan 之逐語素對譯，用於刻畫分別識中時間處所混雜而不清晰之顯現行相（𗅋𗏴𗜓𗗙𘋠𘍦𗥔）。"
+    },
+    {
+      "t": "𘓐𗧓𗤋",
+      "gx": "dzwo² ŋa̱² me¹",
+      "ghc": "dzjwo² ŋa² mjij¹",
+      "zh": "人無我（補特伽羅無我）",
+      "cat": "common",
+      "st": "general",
+      "src": [
+        "西夏宗義學與德慧文獻"
+      ],
+      "freq": 5,
+      "lit": "人無我",
+      "tib": "gang zag gi bdag med",
+      "skt": "pudgalanairātmya",
+      "en": "selflessness of persons",
+      "note": "《大印宗義》將證得人無我（𘓐𗧓𗤋𗥤）判為小乘之圓成實性；另見 𘓐𗧓𗏹「恆常的人我」。",
+      "ex": {
+        "tangut": "𘍞𗵆𗫂，𘓐𗧓𗤋𗥤𘟂。",
+        "chinese": "圓成實性，就是證悟人無我。",
+        "source": "《大印究竟要集》註釋"
+      }
+    },
+    {
+      "t": "𘓠𗪆𗰛",
+      "gx": "ġha̱¹ nswə¹ dzeh¹",
+      "ghc": "ɣa¹ sjwɨ̱¹ dzjịj¹",
+      "zh": "涅槃、超越憂苦",
+      "cat": "terms",
+      "st": "tibetan-calque",
+      "src": [
+        "《文殊真實名經》",
+        "Yue Ji, A Tangut Primer (§51)"
+      ],
+      "freq": 5,
+      "lit": "超越愁苦",
+      "tib": "mya ngan las 'da' ba",
+      "skt": "nirvāṇa",
+      "en": "nirvāṇa (lit. transcending sorrow)",
+      "note": "0728 本逐字直譯藏文 mya ngan las 'das pa（超越愁苦），與 7578 本漢式意譯 𘍞𗘺𘃽（入圓寂）形成鮮明對比。",
+      "ex": {
+        "tangut": "𗅋𗂆𘓠𗪆𘕿𗰛𗇋。",
+        "chinese": "超入無住涅槃者。",
+        "source": "《文殊真實名經》"
+      }
+    },
+    {
+      "t": "𘚢𘈧𘟙",
+      "gx": "dẓae̱² nde̱¹ ne²",
+      "ghc": "dźiej² de̱j¹ njij²",
+      "zh": "轉輪王（轉輪聖王）",
+      "cat": "common",
+      "st": "general",
+      "src": [
+        "索羅寧《西夏語語法導論》（2026，第 3 章名詞）"
+      ],
+      "freq": 5,
+      "tib": "'khor los sgyur ba'i rgyal po",
+      "skt": "cakravartin",
+      "en": "Cakravartin; Wheel-turning Monarch",
+      "note": "動賓複合結構 𘚢𘈧（「轉動車輪」）修飾中心語名詞 𘟙 (njij²「王」) 構成的多音節佛教專名。"
     },
     {
       "t": "𘛒𗀍𗤶",
@@ -8270,6 +9988,28 @@
       "tib": "mal 'byor pa"
     },
     {
+      "t": "𘞌𗒘𗤶",
+      "gx": "rźər¹ ġhae̱¹ nne¹",
+      "ghc": "źjɨr¹ ɣiej¹ nji̱j¹",
+      "zh": "真實心、篤實意樂",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "《聖勝慧到彼岸功德寶集偈》"
+      ],
+      "freq": 5,
+      "lit": "實真心",
+      "tib": "bsam pa thag pa",
+      "skt": "āśaya",
+      "en": "sincere intention, genuine resolve",
+      "note": "名詞原形對藏文 bsam pa thag pa、梵文 āśaya；加具格 𘞌𗒘𗤶𗳒 才對應具格 bsam pa thag pas / āśayena。",
+      "ex": {
+        "tangut": "𘞌𗒘𗤶𗳒",
+        "chinese": "以真誠篤實的心意。",
+        "source": "《聖勝慧到彼岸功德寶集偈》"
+      }
+    },
+    {
       "t": "𘞌𗧐𗇘",
       "gx": "rźər¹ bai̱² lhi̱w²",
       "ghc": "źjɨr¹ bie² lhew²",
@@ -8287,6 +10027,49 @@
       }
     },
     {
+      "t": "𘟀𘝦𗅆",
+      "gx": "le² dźə? deṃ²",
+      "ghc": "ljij² dźjɨ djɨj²",
+      "zh": "見行定（見、行、修三法）",
+      "cat": "meditation",
+      "st": "tibetan-calque",
+      "src": [
+        "《大印究竟要集》"
+      ],
+      "freq": 5,
+      "lit": "見行定",
+      "tib": "lta spyod sgom",
+      "skt": "dṛṣṭi-caryā-bhāvanā",
+      "en": "view, conduct, and meditation",
+      "note": "德慧《大印究竟要集》核心口訣「見行定三法平等則是道」的三大綱目，其中 𗅆「定」對應藏語 sgom pa。",
+      "ex": {
+        "tangut": "𘟀、𘝦、𗅆𘕕𗣼𗳦𗌭𗵘𘟂",
+        "chinese": "見、行、定三法平等，就是道。",
+        "source": "《大印究竟要集》"
+      }
+    },
+    {
+      "t": "𘟛𘄡𗦳",
+      "gx": "rźər¹ seh² dzu²",
+      "ghc": "źjɨr¹ sjịj² dzju²",
+      "zh": "智慧灌頂",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《捺囉六法・六法自體要門》"
+      ],
+      "freq": 5,
+      "lit": "慧智主",
+      "tib": "shes rab ye shes kyi dbang",
+      "en": "prajñā-jñāna empowerment (third empowerment)",
+      "note": "密乘四灌頂之第三，指示著道與業手印修法。",
+      "ex": {
+        "tangut": "𘕕𗡪𘟛𘄡𗦳𗨙𗿳，𗔉𗌮𗒘𗧘𘟀𘘣𗫂。",
+        "chinese": "接受第三智慧灌頂的時候，有人認為已經見到了真實之義。",
+        "source": "《捺囉六法・令欲樂圓融要門》"
+      }
+    },
+    {
       "t": "𘟣𗷝𗬬",
       "gx": "du¹ me² de²",
       "ghc": "dju¹ mjij² djij²",
@@ -8299,6 +10082,43 @@
       ],
       "freq": 5,
       "tib": "rmad byang"
+    },
+    {
+      "t": "𗁾𗭪𗁾𗦇",
+      "gx": "ta̱h¹ si² ta̱h¹ lli̱w²",
+      "ghc": "tạ¹ sji² tạ¹ lew²",
+      "zh": "能止所止（寂止中的能所對立）",
+      "cat": "meditation",
+      "st": "general",
+      "src": [
+        "《大印究竟要集》"
+      ],
+      "freq": 5,
+      "lit": "止者與所止",
+      "tib": "zhi byed dang zhi bya",
+      "skt": "śamatha-grāhakagrāhya",
+      "en": "subject and object of calm abiding",
+      "note": "與 𗚁𗭪𗚁𗦇「能觀所觀」對舉，分別對應修習寂止（Śamatha）與勝觀（Vipaśyanā）時的二元能所分別。"
+    },
+    {
+      "t": "𗅋𗟭𗉣𘃡",
+      "gx": "mi¹ vwo̱² phi¹ vi¹",
+      "ghc": "mji¹ wo² phji¹ wji¹",
+      "zh": "非理作意",
+      "cat": "yogacara",
+      "st": "tibetan-calque",
+      "src": [
+        "《文殊真實名經》"
+      ],
+      "freq": 5,
+      "lit": "非理意作",
+      "en": "improper mental attention (ayoniśo manasikāra)",
+      "note": "逐語素直譯自藏文 tshul bzhin ma yin pa yid la byed pa，指顛倒虛妄的分別作意。",
+      "ex": {
+        "tangut": "𗅋𗟭𗉣𘃡𗄑𗄑𗅋𗄈𗟻。",
+        "chinese": "令一切非理作意都不再生起。",
+        "source": "《文殊真實名經》"
+      }
     },
     {
       "t": "𗆟𗥰𗓁𘟠",
@@ -8315,6 +10135,68 @@
         "tangut": "𗋕𘘚𗍫𘝦𘃡𗆟𗥰𗓁𘟠𗗙𘈧𘃡",
         "chinese": "此二师传米拉闻喜。",
         "source": "俄藏 Tang. 2892 / 2546 / 5116《令照體性》"
+      }
+    },
+    {
+      "t": "𗍥𘟙𗦀𘃨",
+      "gx": "ghəh¹ ne² huṃ? rghər¹",
+      "ghc": "ɣjɨ̣¹ njij² xo ɣjɨr¹",
+      "zh": "金剛吽迦羅、金剛作吽",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《文殊真實名經》"
+      ],
+      "freq": 5,
+      "lit": "金剛吽作",
+      "skt": "Vajrahūṃkāra",
+      "en": "Vajrahūṃkāra (wrathful bodhisattva of Akṣobhya's retinue)",
+      "note": "不動佛四親近菩薩之一，0728 本作 𗍥𘟙𗦀𘃨，直譯梵文 Vajrahūṃkāra。",
+      "ex": {
+        "tangut": "𗍥𘟙𗦀𘃨𗦀𗙏𗧊。",
+        "chinese": "金剛作吽發出吽字吼聲。",
+        "source": "《文殊真實名經》"
+      }
+    },
+    {
+      "t": "𗏴𗜓𗯿𘃸",
+      "gx": "dźu¹ śa² rvwe̱r¹ lleh¹",
+      "ghc": "dźju¹ śja² wejr¹ ljịj¹",
+      "zh": "顯現增盛、明盛",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《捺囉六法・六法自體要門》"
+      ],
+      "freq": 5,
+      "lit": "顯現增長",
+      "tib": "snang ba mched pa",
+      "en": "appearance-increase (second of the four dissolution visions)",
+      "note": "臨終與深睡光明修法「四空／四顯」第二階段，細念止息，對應大空，內相如螢火、外相如月出。",
+      "ex": {
+        "tangut": "𗋕𗅉𗏴𗜓𗯿𘃸𗦻𗨻，𗅁𘍦𘟥𗇛𗅣𗍊，𗬫𘍦𗼑𗧊𗍊𗨻。",
+        "chinese": "此後稱為「顯現增盛」，內相如同螢火蟲，外相如同月亮升起。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
+    },
+    {
+      "t": "𗐗𘜘𘉍𗭼",
+      "gx": "lhuh² rir¹ bi¹ swi̱w¹",
+      "ghc": "lhjụ² rjir¹ bji¹ swew¹",
+      "zh": "達得光明、現得光明",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《捺囉六法・六法自體要門》"
+      ],
+      "freq": 5,
+      "lit": "獲得光明",
+      "en": "attainment of clear light (fourth dissolution vision)",
+      "note": "臨終收攝次第第四階段，一切微細習氣盡滅，內相如無雲虛空，外相如黎明啟明，內外不二。",
+      "ex": {
+        "tangut": "𗋕𗅉𗐗𘜘𘉍𗭼𗦻𗨻，𗅁𘍦𗋑𗤋𘉏𗲠𗋚𗍊。",
+        "chinese": "此後稱為「達得光明」，內相如同無雲的虛空。",
+        "source": "《捺囉六法・六法自體要門》"
       }
     },
     {
@@ -8340,6 +10222,67 @@
       }
     },
     {
+      "t": "𗚁𗭪𗚁𗦇",
+      "gx": "du² si² du² lli̱w²",
+      "ghc": "dju² sji² dju² lew²",
+      "zh": "能觀所觀（勝觀中的能所對立）",
+      "cat": "meditation",
+      "st": "general",
+      "src": [
+        "《大印究竟要集》"
+      ],
+      "freq": 5,
+      "lit": "觀者與所觀",
+      "tib": "lta byed dang blta bya",
+      "skt": "vipaśyanā-grāhakagrāhya",
+      "en": "subject and object of insight contemplation",
+      "note": "利用名物化後綴 𗭪（能）與 𗦇（所）對舉構成，在《大印究竟要集解》中與 𗁾𗭪𗁾𗦇「能止所止」並稱，指出有能所對待即非無念定。",
+      "ex": {
+        "tangut": "𗢳𘛽𘝯𗆫𗚁𗭪𗚁𗦇，𗁾𗭪𗁾𗦇𘆄𘟣𗌭𗆫𗤋𗅆𗅔。",
+        "chinese": "觀想佛身時，如果存在能觀所觀、能止所止等，就不是無念定。",
+        "source": "《大印究竟要集解》"
+      }
+    },
+    {
+      "t": "𗟨𗣘𗫩𗣘",
+      "gx": "lhwi¹ tśuo¹ rdźər¹ tśuo¹",
+      "ghc": "lhjwi¹ tśiow¹ dźjɨr¹ tśiow¹",
+      "zh": "無取無捨",
+      "cat": "meditation",
+      "st": "tibetan-calque",
+      "src": [
+        "《大印究竟要集》"
+      ],
+      "freq": 5,
+      "lit": "取無捨無",
+      "tib": "blang dor med pa",
+      "skt": "heyopādeyarahita",
+      "en": "free from adopting and rejecting",
+      "note": "大手印究竟行（𘝦𘃪）之核心定義，亦作 𗟨𗫩𗑠𗈜「離於取捨」。",
+      "ex": {
+        "tangut": "𗟨𗣘𗫩𗣘𗫂𘝦𗗙𗌮𗨻。",
+        "chinese": "無取無捨才是修行的實質。",
+        "source": "《大印究竟要集解》"
+      }
+    },
+    {
+      "t": "𗤁𗉋𘇂𗵘",
+      "gx": "tśhiw¹ tṣao̱ṃ¹ ġu̱² tśa¹",
+      "ghc": "tśhjiw¹ tśiow¹ gu² tśja¹",
+      "zh": "中觀六部理聚（龍樹中觀六論）",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "六-聚-中-道",
+      "tib": "dbu ma rigs pa'i tshogs drug",
+      "skt": "Yuktiṣaṣṭikādi-madhyamakaśāstraṣaṭka",
+      "en": "the Sixfold Collection of Reasoning of the Middle Way",
+      "note": "見於《大印究竟要集》讚歎勤進上師（瑪賈）「七部量論、六聚中觀」，指藏傳龍樹中觀六論（rigs tshogs drug），並非漢傳「六聚（六根）」。"
+    },
+    {
       "t": "𗤷𗀔𘙌𗧊",
       "gx": "qa̱h¹ tśhaw¹ kə¹ to̱²",
       "ghc": "kạ¹ tśhja̱¹ kjɨ¹ to²",
@@ -8359,6 +10302,285 @@
         "tangut": "𗓱𗤷𗀔𘙌𗧊𘂆𘛒𗀍𗤶𗅋𗛈𗧓𗕣𘍦𗅋𗜓",
         "chinese": "即便面臨生命危險，我也不應生起雜亂之心，也不會顯現慍怒之色。",
         "source": "《八千頌般若經》§96"
+      }
+    },
+    {
+      "t": "𗥃𗎘𗑠𗈜",
+      "gx": "rllər¹ bau̱² rir² qa̱²",
+      "ghc": "ljɨr¹ bju² rjir² ka²",
+      "zh": "離於四邊（離有、無、亦有亦無、非有非無四邊）",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏宗義學與德慧文獻"
+      ],
+      "freq": 5,
+      "lit": "與四邊分離",
+      "tib": "mtha' bzhi las grol ba",
+      "skt": "catuṣkoṭivinirmukta",
+      "en": "free from the four extremes (tetralemma)",
+      "note": "中觀宗界定勝義真空的核心標準，承自阿底峽《入二諦論》「mtha' bzhi las ni nges grol ba」，句法上以共格 𗑠 配不及物動詞 𗈜「離」。",
+      "ex": {
+        "tangut": "𗥃𗎘𗑠𗈜𗒘𗲠𗫂，𗠁𗧘𗆤𘟂。",
+        "chinese": "離於四邊的真空，就是勝義諦。",
+        "source": "《大印究竟要集》註釋"
+      }
+    },
+    {
+      "t": "𗥃𘖑𗆄𗤶",
+      "gx": "rllər¹ mə¹ puh¹ nne¹",
+      "ghc": "ljɨr¹ mjɨ¹ pjụ¹ nji̱j¹",
+      "zh": "四無量心（慈悲喜捨）",
+      "cat": "meditation",
+      "st": "sinitic-loan",
+      "src": [
+        "《藥師七佛經》西夏譯本"
+      ],
+      "freq": 5,
+      "lit": "四-無-量-心",
+      "tib": "tshad med bzhi",
+      "skt": "catvāry apramāṇāni",
+      "en": "the Four Immeasurables",
+      "note": "《藥師七佛中圍法事》第七段核心觀修內容，偈頌逐一發願 𗈁𘏚𗆄𗤶（悲無量）、𗕿𘖑𗆄𗤶（慈無量）、𘚻𘖑𗆄𗤶（喜無量）、𗫩𘖑𗆄𗤶（捨無量）。"
+    },
+    {
+      "t": "𗩾𗡱𘓊𗽀",
+      "gx": "zi² se¹ rzər¹ lhə²",
+      "ghc": "źji² sjij¹ zjɨ̱r¹ lhjɨ²",
+      "zh": "極細微塵（極微）",
+      "cat": "terms",
+      "st": "general",
+      "src": [
+        "西夏宗義學與德慧文獻"
+      ],
+      "freq": 5,
+      "lit": "極細小塵",
+      "tib": "rdul phra rab",
+      "skt": "paramāṇu",
+      "en": "infinitesimal partless particle; atom",
+      "note": "《大印宗義》用以描述小乘有部／經部主張的物質最小實有單位（簡稱 𘓊𗽀「微塵」）。",
+      "ex": {
+        "tangut": "𗒛𗣫𗐱𗩾𗡱𘓊𗽀，𘓁𗺓𗺓𗅋𗍣𗹬𘆄𗫂，𗼃𗇋𗗙𘃺𗐯𘟂",
+        "chinese": "小乘論師認為極細微塵與相續不斷的心識是聖者的境界。",
+        "source": "《大印究竟要集》註釋"
+      }
+    },
+    {
+      "t": "𗯿𘃸𗐗𘜘",
+      "gx": "rvwe̱r¹ lleh¹ lhuh² rir¹",
+      "ghc": "wejr¹ ljịj¹ lhjụ² rjir¹",
+      "zh": "增盛達得、明近得",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《捺囉六法・六法自體要門》"
+      ],
+      "freq": 5,
+      "lit": "增長獲得",
+      "en": "near-attainment (third of the four dissolution visions)",
+      "note": "臨終與光明修法四階段之第三階段，對應極空，內相如燈光、外相如暗夜；文中亦作 𗏴𗜓𗐗𘜘。",
+      "ex": {
+        "tangut": "𗋕𗅉𗯿𘃸𗐗𘜘𗦻𗨻，𗅁𘍦𗉃𗭼𗍊，𗬫𘍦𘈚𗤼𗍊𗨻。",
+        "chinese": "此後稱為「增盛達得」，內相如同燈光，外相如同暗夜。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
+    },
+    {
+      "t": "𗰗𗍫𗴮𗖰",
+      "gx": "ġha̱h² nnə¹ deh¹ rlwə̱r²",
+      "ghc": "ɣạ² njɨ̱¹ djịj¹ lwər²",
+      "zh": "十二部經（十二分教）",
+      "cat": "texts",
+      "st": "general",
+      "src": [
+        "索羅寧《西夏語語法導論》（2026，第 1 章數詞）"
+      ],
+      "freq": 5,
+      "tib": "gsung rab yan lag bcu gnyis",
+      "skt": "dvādaśāṅga-dharmapravacana",
+      "en": "Twelve Divisions of the Buddhist Canon",
+      "note": "由標準數詞「十二」𗰗𗍫 (ɣạ²njɨ̱¹) 加「類／部」𗴮 (djịj¹) 與「經典」𗖰 (lwər²) 構成。"
+    },
+    {
+      "t": "𗰗𗼻𗏁𗎭",
+      "gx": "ġha̱h² lləh² ŋwə̱¹ mmi¹",
+      "ghc": "ɣạ² ljɨ̣² ŋwə¹ mji̱¹",
+      "zh": "十地五位（十地五道）",
+      "cat": "common",
+      "st": "general",
+      "src": [
+        "西夏宗義學與德慧文獻"
+      ],
+      "freq": 5,
+      "lit": "十地五位",
+      "tib": "sa bcu lam lnga",
+      "skt": "daśabhūmi-pañcamārga",
+      "en": "ten bodhisattva grounds and five paths",
+      "note": "大乘菩薩修行階位（亦作 𗏁𗎭𗰗𗼻「五位十地」），其中 𗎭 兼表「宮、處所、階位」。",
+      "ex": {
+        "tangut": "𘝦𗫂，𗰗𗼻𗏁𗎭𗖵𗹢𘃞。",
+        "chinese": "所謂行，就是依照十地五位來修習。",
+        "source": "《大印究竟要集》註釋"
+      }
+    },
+    {
+      "t": "𗴴𗲠𗅋𗍫",
+      "gx": "re̱r² ŋa̱¹ mi¹ nnə¹",
+      "ghc": "lhejr² ŋa¹ mji¹ njɨ̱¹",
+      "zh": "樂空不二",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《捺囉六法・六法自體要門》"
+      ],
+      "freq": 5,
+      "lit": "樂空不二",
+      "en": "non-duality of bliss and emptiness",
+      "note": "捺囉六法拙火定與業手印修持的核心證境，文中亦作 𗲠𗴴𗅋𗍫（空樂不二）。",
+      "ex": {
+        "tangut": "𗴴𗲠𗅋𗍫𘝵𗎫𗆫𗖵，𗿳𘙲𗨻𘅍，𘛽𘏋𗴴𗄈，𗒘𘄡𗏴𗜓。",
+        "chinese": "由於觀想樂空不二的自性，時間久了之後，全身便會生起大樂，顯現真實智慧。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
+    },
+    {
+      "t": "𗵆𗎘𗧯𗇋",
+      "gx": "śeṃ¹ bau̱² nye¹ rmer²",
+      "ghc": "śjɨj¹ bju² ꞏji̱j¹ mjijr²",
+      "zh": "宗義師（執持教派宗義者）",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "成-邊／宗-執持-施事",
+      "tib": "grub mtha' 'dzin pa",
+      "skt": "siddhāntavādin",
+      "en": "holder of philosophical systems, doxographical proponent",
+      "note": "逐語素直譯藏語 grub mtha' 'dzin pa，指各佛教與外道哲學宗派的立場持有者（如《思辨入門明飾》引述有相唯識與無相唯識之異說）。"
+    },
+    {
+      "t": "𗹬𗖵𘃺𘂫",
+      "gx": "se² bu¹ mmə² vəh¹",
+      "ghc": "sjij² bju¹ mjɨ̱² wjɨ̣¹",
+      "zh": "境依識變（唯識學「識變」說）",
+      "cat": "yogacara",
+      "st": "general",
+      "src": [
+        "西夏宗義學與德慧文獻"
+      ],
+      "freq": 5,
+      "lit": "由識變現境界",
+      "tib": "rnam par shes pa'i 'gyur ba",
+      "skt": "vijñānapariṇāma",
+      "en": "transformation of consciousness; objects arising from mind",
+      "note": "德慧《大印究竟要集》註釋用以界定唯識宗之依他起性：萬法外境皆由識所變現。",
+      "ex": {
+        "tangut": "𗹬𗖵𘃺𘂫𗫂，𘉑𗖵𗄈𗎫𘟂。",
+        "chinese": "外境依識而變現，這是依他起性。",
+        "source": "《大印究竟要集》註釋"
+      }
+    },
+    {
+      "t": "𘃋𘈞𘇂𘟣",
+      "gx": "dzu¹ mme¹ ġu̱² du¹",
+      "ghc": "dzju¹ mji̱j¹ gu² dju¹",
+      "zh": "夢幻中有、夢境中有",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《捺囉六法・六法自體要門》"
+      ],
+      "freq": 5,
+      "lit": "夢幻中有",
+      "tib": "rmi lam bar do",
+      "en": "bardo of dream",
+      "note": "三種中有之第二，指睡眠與作夢階段，對應熏習身，與愚癡煩惱相圓融，以觀想與發願相繫屬。",
+      "ex": {
+        "tangut": "𘃋𘈞𘇂𘟣𘛽𗫂，𗆫𘓞𗳒𘌥𗩍𘚠𗑠𗟻。",
+        "chinese": "夢幻中有身，是以觀想和發願與愚癡相繫屬的。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
+    },
+    {
+      "t": "𘈩𘕉𗣼𗳦",
+      "gx": "li̱w¹ vih¹ tśha² qa̱¹",
+      "ghc": "lew¹ wjị¹ tśhja² ka¹",
+      "zh": "一味平等",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "《聖勝慧到彼岸功德寶集偈》"
+      ],
+      "freq": 5,
+      "lit": "一味平等",
+      "tib": "ro gcig",
+      "en": "single taste, equality of flavor",
+      "note": "對譯藏文 ro gcig（原文誤植作 rog gcig），說明諸法入於菩提悉皆同一法味。",
+      "ex": {
+        "tangut": "𗤁𘏞𘛛𘘥𘌽𗄊𘈩𘕉𗣼𗳦𗨻。",
+        "chinese": "所謂六波羅蜜與菩提，這一切都成為一味平等。",
+        "source": "《聖勝慧到彼岸功德寶集偈》"
+      }
+    },
+    {
+      "t": "𘎳𗈞𘇂𘟣",
+      "gx": "nvwi̱¹ rdzar² ġu̱² du¹",
+      "ghc": "we̱¹ dzjar² gu² dju¹",
+      "zh": "生滅中有、生死中有",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《捺囉六法・六法自體要門》"
+      ],
+      "freq": 5,
+      "lit": "生滅中有",
+      "tib": "skye shi bar do",
+      "en": "bardo of birth and death (living state)",
+      "note": "三種中有之第一，指已生未死之間的現世生命階段，對應異熟身，與貪欲煩惱相圓融，以秘密灌頂相繫屬。",
+      "ex": {
+        "tangut": "𘎳𗈞𘇂𘟣𘛽𗫂，𗓦𗦳𗳒𘌥𗩍𗧠𗑠𗟻。",
+        "chinese": "生滅中有身，是以秘密灌頂與貪欲相繫屬的。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
+    },
+    {
+      "t": "𘏞𘛛𗖚𗧊",
+      "gx": "po̱¹ teṃ¹ sa̱² to̱²",
+      "ghc": "po¹ tjɨj¹ sa² to²",
+      "zh": "菩提薩埵（漢式全音譯）",
+      "cat": "common",
+      "st": "sinitic-loan",
+      "src": [
+        "Yue Ji, A Tangut Primer (§51)"
+      ],
+      "freq": 5,
+      "tib": "byang chub sems dpa'",
+      "skt": "bodhisattva",
+      "en": "bodhisattva (Sinitic phonetic transcription of pútísàduǒ)",
+      "note": "音譯漢語「菩提薩埵」（po¹tjɨj¹sa²to²），與漢式略音譯 𘏞𗢈「菩薩」、藏式意譯 𗑗𗫨𗹡𗹬 及漢藏混合詞 𘏞𘛛𗹡𗹬 並列為「菩薩」的五種西夏文譯名之一。"
+    },
+    {
+      "t": "𘏞𘛛𗵘𘔅",
+      "gx": "po̱¹ teṃ¹ tśa¹ rzur²",
+      "ghc": "po¹ tjɨj¹ tśja¹ zjur²",
+      "zh": "《菩提道燈論》",
+      "cat": "texts",
+      "st": "tibetan-calque",
+      "src": [
+        "阿底峽西夏文傳記"
+      ],
+      "freq": 5,
+      "lit": "菩-提-道-燈",
+      "tib": "Byang chub lam gyi sgron ma",
+      "skt": "Bodhipathapradīpa",
+      "en": "Lamp for the Path to Awakening",
+      "note": "阿底峽應阿里王菩提光（𗣼𗹦𘏞𘛛𘉍）祈請於托林寺所造噶當派根本名著，見於 Inv. 833 傳記。",
+      "ex": {
+        "tangut": "𗣼𗹦𘏞𘛛𘉍𘝦𘃡𘘚𘋩𘈈𘔮𗮅𘙌𘈈，𗹙𘒩𗞞𘕤𗀔，《𘏞𘛛𗵘𘔅》𘙇𘎪𘃡𘘣。",
+        "chinese": "王室出家者菩提光向大師廣作布施供養並祈請說法後，大師便宣說了《菩提道燈論》。",
+        "source": "阿底峽西夏文傳記 Inv. 833"
       }
     },
     {
@@ -8384,6 +10606,48 @@
       }
     },
     {
+      "t": "𘔼𗄈𘌥𗩍",
+      "gx": "nuo¹ śow¹ be̱¹ nvwə̱¹",
+      "ghc": "nio̱w¹ śjwo¹ bej¹ wə̣¹",
+      "zh": "緣起",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "《聖勝慧到彼岸功德寶集偈》"
+      ],
+      "freq": 5,
+      "lit": "因緣生繫屬",
+      "tib": "rten cing 'brel 'byung ba",
+      "skt": "pratītyasamutpāda",
+      "en": "dependent origination",
+      "note": "般若中觀核心術語，直譯藏文 rten cing 'brel 'byung ba。",
+      "ex": {
+        "tangut": "𘓂𘙌𘏞𘛛𗹡𗹬𘔼𗄈𘌥𗩍𘕿，𘎳𗤋𗋃𗈞𗤋𗖵𘌽𗍊𗠁𘟛𗥤。",
+        "chinese": "任何菩薩只要像這樣將緣起理解為無生無滅。",
+        "source": "《聖勝慧到彼岸功德寶集偈》"
+      }
+    },
+    {
+      "t": "𘛇𗹬𗯨𗐯",
+      "gx": "gu² se² rur¹ qae̱h²",
+      "ghc": "gju² sjij² rjur¹ kiẹj²",
+      "zh": "情器世間",
+      "cat": "terms",
+      "st": "tibetan-calque",
+      "src": [
+        "《捺囉六法・六法自體要門》"
+      ],
+      "freq": 5,
+      "lit": "器情世界",
+      "en": "animate beings and inanimate container-world",
+      "note": "總稱一切有情眾生與器世間，對應藏語 snod bcud kyi 'jig rten。",
+      "ex": {
+        "tangut": "𘉍𗀘𘛇𗹬𗯨𗐯𗂆，𗠁𗤓𗃵𘓁𘓱𘓁𘓱𗴺𗱠𗨻。",
+        "chinese": "放光照觸情器世間，使其全部轉化為勝妙宮殿與諸天男女尊。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
+    },
+    {
       "t": "𘛽𗟲𗉣𘈽",
       "gx": "lluh² ŋŋwu̱¹ phi¹ sweṃ¹",
       "ghc": "ljụ² ŋwu̱¹ phji¹ sjwɨj¹",
@@ -8403,6 +10667,28 @@
         "tangut": "𗋕𘆄𘌽𗍊𗤶𗰜𘝅𗉷𘛽𗟲𗉣𘈽𘃡𘃡𗄑𗄑𗅋𘟠",
         "chinese": "他們像這樣心相續顛倒，對一切身語意所造之業都不喜歡，",
         "source": "《八千頌般若經》§61"
+      }
+    },
+    {
+      "t": "𘝅𗉷𗯨𗪙",
+      "gx": "ntśhə² ntśhu² rur¹ rmu̱r¹",
+      "ghc": "tśhjɨ̱² tśhju̱² rjur¹ mur¹",
+      "zh": "顛倒世俗（倒世俗）",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏宗義學與德慧文獻"
+      ],
+      "freq": 5,
+      "lit": "顛倒世俗",
+      "tib": "log pa'i kun rdzob",
+      "skt": "mithyāsaṃvṛti",
+      "en": "mistaken / false conventional truth",
+      "note": "與「真實世俗」𘞌𗒘𗯨𗪙 相對，體現阿底峽《入二諦論》與早期噶當傳規對世俗諦的二分法；德慧本頌以「我執」為顛倒世俗，註釋則統攝外道我執與小乘微塵實有說。",
+      "ex": {
+        "tangut": "𗦫𘟣𘔼𘟣，𗹬𘞌𗒘𗯨𗪙𘟂；𗰜𗤋𗺉𗤋，𗧓𘝅𗉷𗯨𗨻。",
+        "chinese": "有因有緣，識是真實世俗；無根無本，我執成為顛倒世俗。",
+        "source": "《大印究竟要集》因乘第六「識觀無我道」"
       }
     },
     {
@@ -8428,6 +10714,126 @@
       }
     },
     {
+      "t": "𘝵𗧊𗒘𘄡",
+      "gx": "ye¹ to̱² ġhae̱¹ seh²",
+      "ghc": "ꞏjij¹ to² ɣiej¹ sjịj²",
+      "zh": "自生真智（本初自生智）",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏藏傳新舊譯密咒文獻"
+      ],
+      "freq": 5,
+      "lit": "自-生-真-智",
+      "tib": "rang byung ye shes",
+      "skt": "svayambhūjñāna",
+      "en": "self-arisen primordial gnosis",
+      "note": "寧瑪派舊譯大圓滿心部核心概念，頻見於西夏《五類法界》所收《金剛勇識大虛空》與《大鵬》本續，對譯藏語 rang byung ye shes。"
+    },
+    {
+      "t": "𘞙𗼜𘃡𗩱",
+      "gx": "geh¹ ġhai̱² vi¹ nwi²",
+      "ghc": "gjịj¹ ɣie² wji¹ njwi²",
+      "zh": "能作義（具有因果效用者）",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "利-益-作-能",
+      "tib": "don byed nus pa",
+      "skt": "arthakriyāsamartha",
+      "en": "causally efficacious",
+      "note": "法稱量論判別真實事物（𘓷𗎫 dngos po）與實義自相的根本標準，亦省作 𘞙𗼜𘃡（don byed）。",
+      "ex": {
+        "tangut": "𘈩𗡪𗫂，𗅢𗤋𗅋𗈦𘋩𗜓𘃜𘟣𘞙𗼜𘃡𗩱𘟂。",
+        "chinese": "第一類（實義自相），是能夠顯現於無分別不錯亂心識之前、並具有因果效用的事物。",
+        "source": "《思辨入門明飾》西夏譯本卷一"
+      }
+    },
+    {
+      "t": "𘟀𗅆𘝦𗫴",
+      "gx": "le² deṃ² dźə? mma¹",
+      "ghc": "ljij² djɨj² dźjɨ mja̱¹",
+      "zh": "見定行果（見、修、行、果）",
+      "cat": "meditation",
+      "st": "tibetan-calque",
+      "src": [
+        "《大乘要道密集》西夏譯語"
+      ],
+      "freq": 5,
+      "lit": "見定行果",
+      "tib": "lta sgom spyod 'bras",
+      "skt": "dṛṣṭi-bhāvanā-caryā-phala",
+      "en": "view, meditation, conduct, and fruition",
+      "note": "見於俄藏 Инв. No. 7216《大手印漸入頓入要門》，其中 𗅆「定」對應藏語 sgom「觀修」，與《大乘要道密集》漢譯「見行定果」譯語完全對應。",
+      "ex": {
+        "tangut": "𗤄：𘌽𘂧𘟀𗅆𘝦𗫴𗈪𘓳？𗊬：𘓳。",
+        "chinese": "問：這當中具備見、定、行、果嗎？答：都具備。",
+        "source": "《大手印漸入頓入要門》（Инв. No. 7216）"
+      }
+    },
+    {
+      "t": "𘟣𗗙𘇂𘟣",
+      "gx": "du¹ ye¹ ġu̱² du¹",
+      "ghc": "dju¹ ꞏjij¹ gu² dju¹",
+      "zh": "有之中有、輪迴中有",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《捺囉六法・六法自體要門》"
+      ],
+      "freq": 5,
+      "lit": "有之中有",
+      "tib": "srid pa'i bar do",
+      "en": "bardo of becoming (intermediate existence after death)",
+      "note": "三種中有之第三，指已死未投生之間的中陰階段，對應意生身，與瞋恚煩惱相圓融，以上師父母相繫屬。",
+      "ex": {
+        "tangut": "𘟣𗗙𘇂𘟣𘛽𗫂，𗨁𘘚𗦗𗶈𗳒𘌥𗩍𗕣𗑠𗟻。",
+        "chinese": "有之中有身，是以上師父母與瞋恚相繫屬的。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
+    },
+    {
+      "t": "𗅢𗤋𗈦𗗙𘃺",
+      "gx": "nsi̱w² me¹ lha̱h² ye¹ mmə²",
+      "ghc": "sew² mjij¹ lhạ ꞏjij¹ mjɨ̱²",
+      "zh": "無分別錯亂境",
+      "cat": "pramana",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "分別-無-錯亂-之-境",
+      "tib": "rtog med 'khrul pa'i yul",
+      "skt": "nirvikalpabhrāntiviṣaya",
+      "en": "cognitive object of non-conceptual erroneous cognition",
+      "note": "桑普量論三分所知境之第三類，指無分別卻錯亂的根識所現對象（如重月 𗍫𗼑），無因果效用，屬倒世俗諦。"
+    },
+    {
+      "t": "𗉪𗷫𗄻𗦇𘈟",
+      "gx": "tṣhae̱ṃ² nnə² nwə̱¹ lli̱w² lə̱¹",
+      "ghc": "tśhiəj² njɨ̱² nwə¹ lew² lə¹",
+      "zh": "煩惱障與所知障",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "《聖勝慧到彼岸功德寶集偈》"
+      ],
+      "freq": 5,
+      "lit": "煩惱所知障",
+      "tib": "nyon mongs shes bya'i sgrib pa",
+      "en": "afflictive and cognitive obscurations",
+      "note": "並列緊縮複合詞，對譯藏文 nyon mongs shes bya'i sgrib pa（煩惱障與所知障）。",
+      "ex": {
+        "tangut": "𗅆𗹢𘞂𗇋𗋕𗥤𗌭，𗉪𗷫𗄻𗦇𘈟𗑠𗈜。",
+        "chinese": "修習禪定的人如果認識到這一點，就能脫離煩惱障和所知障。",
+        "source": "《聖勝慧到彼岸功德寶集偈》"
+      }
+    },
+    {
       "t": "𗤶𗼻𗹙𘗠𘝞",
       "gx": "nne¹ lləh² rtser¹ ġha̱¹ rywər²",
       "ghc": "nji̱j¹ ljɨ̣² tsji̱r¹ ɣa¹ ꞏjwɨr²",
@@ -8439,6 +10845,28 @@
         "西夏藏傳新舊譯密咒文獻"
       ],
       "freq": 5
+    },
+    {
+      "t": "𘈩𘟂𗋚𗷰𗰣",
+      "gx": "li̱w¹ ŋwu̱² və² te? zeh¹",
+      "ghc": "lew¹ ŋwu² wjɨ² t-² zjịj¹",
+      "zh": "唯遮為一（僅僅遮除同一性）",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "桑普中觀西夏譯本"
+      ],
+      "freq": 5,
+      "lit": "一-是-前綴-遮遣-僅",
+      "tib": "gcig pa bkag pa tsam",
+      "skt": "ekatvapratiṣedhamātra",
+      "en": "mere negation of unicity",
+      "note": "甲瑪瓦與菩提獅子等桑普中觀學派界定世俗、勝義二諦關係的標誌性命題：二諦既非一體異法，亦非異體各別，而是僅憑「遮除是一」而在名言中安立為二。",
+      "ex": {
+        "tangut": "𘈩𘟂𗋚𗷰𗰣𗗙𗍫𘘣𗦻𘒣𘃡𘖑𗫶，𗒘𗎫𗖵𗍫𗗙𗧘𗅋𘟣𘃞。",
+        "chinese": "雖然僅憑遮除為一而在名言中安立為二，但在真實勝義中並沒有二者的實義。",
+        "source": "《中觀真實抉擇》西夏譯本 #889"
+      }
     },
     {
       "t": "𘏞𘛛𗹡𗹬𗒛",
@@ -8456,6 +10884,62 @@
       "skt": "bodhisattvayāna",
       "en": "Bodhisattva vehicle",
       "note": "對應藏語 byang chub sems dpa'i theg pa、梵語 bodhisattvayāna（《八千頌般若經・增上慢品》§§68, 77, 78, 82, 100）。"
+    },
+    {
+      "t": "𘓐𗹙𗍫𗧓𗤋",
+      "gx": "dzwo² rtser¹ nnə¹ ŋa̱² me¹",
+      "ghc": "dzjwo² tsji̱r¹ njɨ̱¹ ŋa² mjij¹",
+      "zh": "人法二無我",
+      "cat": "yogacara",
+      "st": "general",
+      "src": [
+        "西夏宗義學與德慧文獻"
+      ],
+      "freq": 5,
+      "lit": "人與法二種無我",
+      "tib": "gang zag dang chos kyi bdag med gnyis",
+      "skt": "pudgaladharmanairātmyadvaya",
+      "en": "twofold selflessness of persons and phenomena",
+      "note": "《大印宗義》唯識部以昭明自證識及人法二無我之體為勝義諦。",
+      "ex": {
+        "tangut": "𘓐𗹙𗍫𗧓𗤋𗗙𘓷𗫂，𗠁𗧘𗆤𘟂。",
+        "chinese": "人、法二無我的體性，就是勝義諦。",
+        "source": "《大印究竟要集》註釋"
+      }
+    },
+    {
+      "t": "𘓞𘃽𘏞𘛛𗤶",
+      "gx": "tih¹ wo̱² po̱¹ teṃ¹ nne¹",
+      "ghc": "tjị¹ ꞏo² po¹ tjɨj¹ nji̱j¹",
+      "zh": "願菩提心",
+      "cat": "meditation",
+      "st": "tibetan-calque",
+      "src": [
+        "阿底峽西夏文傳記"
+      ],
+      "freq": 5,
+      "lit": "願-入-菩-提-心",
+      "tib": "smon pa'i byang chub sems",
+      "skt": "praṇidhibodhicitta",
+      "en": "aspirational awakening mind",
+      "note": "見於阿底峽傳記（Inv. 833），形容被驅逐之沙彌雖違小乘戒規卻具足願菩提心且日夜修持成就法不斷，對應藏語 smon pa'i byang chub sems。"
+    },
+    {
+      "t": "𘝅𗉷𗯨𗪙𗆤",
+      "gx": "ntśhə² ntśhu² rur¹ rmu̱r¹ dźih²",
+      "ghc": "tśhjɨ̱² tśhju̱² rjur¹ mur¹ dźjiar²",
+      "zh": "倒世俗諦（邪世俗諦）",
+      "cat": "madhyamaka",
+      "st": "tibetan-calque",
+      "src": [
+        "桑普中觀西夏譯本"
+      ],
+      "freq": 5,
+      "lit": "顛倒-世俗-諦",
+      "tib": "log pa'i kun rdzob",
+      "skt": "mithyāsaṃvṛtisatya",
+      "en": "mistaken conventional truth",
+      "note": "藏傳中觀二諦細分之「倒世俗」（如水中月、陽焰、虹霓），對譯 log pa'i kun rdzob，與正世俗諦（𘞌𗒘𗯨𗪙𗆤）相對。"
     },
     {
       "t": "𗌮𗙼𗩾𘃪𗭼𘏋",
@@ -8480,6 +10964,64 @@
       }
     },
     {
+      "t": "𗏁𗴮𗹙𗐯𗦬𘁨",
+      "gx": "ŋwə̱¹ deh¹ rtser¹ qae̱h² ġu̱² bu̱¹",
+      "ghc": "ŋwə¹ djịj¹ tsji̱r¹ kiẹj² gu² bu¹",
+      "zh": "《五類法界都序》（記載毗盧遮那赴印求大圓滿法之西夏佛典）",
+      "cat": "texts",
+      "st": "general",
+      "src": [
+        "索羅寧《西夏語語法導論》（2026，前言與文選 2.7）"
+      ],
+      "freq": 5,
+      "en": "General Preface to the Five Classes of Dharmadhātu (Tangut Dzogchen narrative text)",
+      "note": "全稱字面為「五類法界總序」（𗏁「五」＋𗴮「類」＋𗹙𗐯「法界」＋𗦬「總」＋𘁨「序」），保存吐蕃前弘期譯師毗盧遮那求取大圓滿法（rdzogs chen）的珍貴西夏文敘事。"
+    },
+    {
+      "t": "𗣼𘟙𗏕𘖗𘓱𗴺",
+      "gx": "tśha² ne² ri̱r² dźə? ŋwə̱¹ ma¹",
+      "ghc": "tśhja² njij² rer² dźjɨ̣ ŋwə¹ mja¹",
+      "zh": "德王救度天母（至尊度母）",
+      "cat": "tantra",
+      "st": "tibetan-calque",
+      "src": [
+        "《大乘要道密集》西夏譯語"
+      ],
+      "freq": 5,
+      "lit": "德王救度天母",
+      "tib": "rje btsun sgrol ma lha mo",
+      "skt": "bhaṭṭārikā tārādevī",
+      "en": "Venerable Goddess Tārā",
+      "note": "完整逐詞仿譯藏語尊稱格式 rje btsun + sgrol ma + lha mo，其中 𗣼𘟙「德王」即 rje btsun「至尊」。",
+      "ex": {
+        "tangut": "𗯨𗙏𘝯𘋢𗥤𘂆𗐵𗧓，𗣼𘟙𗏕𘖗𘓱𗴺𘂆𗐵𗧓",
+        "chinese": "我見到了觀世音菩薩，也見到了至尊救度天母。",
+        "source": "西夏文《大寶上師問答錄》殘葉"
+      }
+    },
+    {
+      "t": "𗅢𗗙𘃽𗡶𗏴𗭪𗵽𘆡",
+      "gx": "nsi̱w² ye¹ wo̱² śe¹ dźu¹ si² nllu² tsheh²",
+      "ghc": "sew² ꞏjij¹ ꞏo² śjij¹ dźju¹ sji² lju̱² tshjịj²",
+      "zh": "《思辨入門明飾》（《入思辨明莊嚴論》）",
+      "cat": "texts",
+      "st": "tibetan-calque",
+      "src": [
+        "西夏量論與藏傳佛典"
+      ],
+      "freq": 5,
+      "lit": "思辨-之-入-名物化-明-施事-莊嚴",
+      "tib": "rTog ge la 'jug pa gsal bar byed pa'i rgyan",
+      "skt": "Tarkāvatāraprakāśālaṃkāra",
+      "en": "The Ornament that Clarifies the Introduction to Speculative Thinking",
+      "note": "十二世紀桑普派大師瑪賈・絳秋尊珠（rMa bya Byang chub brtson 'grus）所著量論「攝類（bsdus pa）」類著作，藏文原本已佚，今存黑水城西夏文譯本五種殘卷（#5073、#5112、#5114、#5801、#7905），於甘州馬蹄山大覺寺面譯。",
+      "ex": {
+        "tangut": "𘞌𗒘𗅢𗗙𘃽𗡶𗏴𗭪𗡮，𗈁𗳒𘇄𘌥𗩍𗗙𘒦𘒦𘏒。",
+        "chinese": "我將以悲心在《正思辨入門明飾》中，如實闡明相違與相屬的實相。",
+        "source": "《思辨入門明飾》西夏譯本卷一"
+      }
+    },
+    {
       "t": "𗩾𗨁𘞌𗒘𗩾𘃪𘏞𘛛",
       "gx": "zi² phu² rźər¹ ġhae̱¹ zi² dźwa¹ po̱¹ teṃ¹",
       "ghc": "źji² phju² źjɨr¹ ɣiej¹ źji² dźjwa¹ po¹ tjɨj¹",
@@ -8500,6 +11042,73 @@
         "chinese": "這個菩薩就遠離了無上正等菩提。",
         "source": "《八千頌般若經》§45"
       }
+    },
+    {
+      "t": "𗍫𗆤𘕿𘃽𗡶𗰜𗴺𗗙𗧘𘏒𘐆",
+      "gx": "nnə¹ dźih² ġha̱² wo̱² śe¹ rmə̱r² ma¹ ye¹ vwo̱² phai̱² la̱¹",
+      "ghc": "njɨ̱¹ dźjiar² ɣa² ꞏo² śjij¹ mər² mja¹ ꞏjij¹ wo² phie² la¹",
+      "zh": "《入二諦論根本義釋記》",
+      "cat": "texts",
+      "st": "tibetan-calque",
+      "src": [
+        "《二諦論》桑普注疏西夏譯本"
+      ],
+      "freq": 5,
+      "lit": "二-諦-於-入-名物化-根本-母-之-義-釋-記",
+      "tib": "bDen pa gnyis la 'jug pa'i rtsa ba'i don 'grel pa",
+      "skt": "Satyadvayāvatāraṭīkā",
+      "en": "Commentary that Explains the Meaning of the Introduction to the Two Truths",
+      "note": "十二世紀桑普論師菩提獅子（𘏞𘛛𘆅𗹛 *Byang chub seng ge）注釋阿底峽《入二諦論》之作（黑水城 #833，西夏乾祐戌年淨本抄竟），藏文原本已佚，卷首保留早期阿底峽入藏傳記。"
+    },
+    {
+      "t": "𗯨𗪙𗠁𗧘𗍫𗆤𗗙𗧘𗋒𘄴𗰖𘐇",
+      "gx": "rur¹ rmu̱r¹ mbu̱² vwo̱² nnə¹ dźih² ye¹ vwo̱² keh¹ tshi¹ nṣao̱¹ la̱¹",
+      "ghc": "rjur¹ mur¹ bu̱² wo² njɨ̱¹ dźjiar² ꞏjij¹ wo² kjịj¹ tshji¹ śjo̱¹ la¹",
+      "zh": "《世俗勝義二諦義釋攝略記》",
+      "cat": "texts",
+      "st": "tibetan-calque",
+      "src": [
+        "桑普中觀西夏譯本"
+      ],
+      "freq": 5,
+      "lit": "世俗-勝義-二-諦-之-義-釋-要-集-記",
+      "tib": "Kun rdzob dang don dam pa bden pa gnyis kyi don bshad pa bsdus pa'i zin bris",
+      "en": "Commentary on the Summary that Explains the Meaning of the Two Truths of the Conventional and Ultimate",
+      "note": "黑水城 #883，光定壬午年（1222）抄畢，實為甲瑪瓦《中觀真實抉擇》的節要注疏，文中稱甲瑪瓦為「菩提稱師」（𘏞𘛛𗦻𗪛𘘚），並引用俄譯師（𗉣𗥔𘄡𗿷）觀點。"
+    },
+    {
+      "t": "𗿧𘘚𗋡𗍥𘉍𗒹𗢳𗗙𗚜𘈈𗹙𘅫",
+      "gx": "tsə̱h¹ ndze² nnaa̱² ghəh¹ bi¹ śah¹ tha̱¹ ye¹ pu² mmi¹ rtser¹ tśu¹",
+      "ghc": "tsə̣¹ dzji̱j² nia̱² ɣjɨ̣¹ bji¹ śjạ¹ tha¹ ꞏjij¹ pju² mji¹ tsji̱r¹ tśju¹",
+      "zh": "《藥師琉璃光七佛燒施法事》（護摩儀軌）",
+      "cat": "texts",
+      "st": "tibetan-calque",
+      "src": [
+        "《藥師七佛經》西夏譯本"
+      ],
+      "freq": 5,
+      "lit": "藥-師-琉-璃-光-七-佛-之-燒-施-法-事",
+      "tib": "De bzhin gshegs pa bdun gyi sman gyi bla bai ḍūrya'i 'od kyi sbyin sreg gi chog sgrigs",
+      "skt": "Saptatathāgata-bhaiṣajyaguruvaiḍūryaprabha-homavidhi",
+      "en": "Fire Offering (Homa) Liturgy of the Seven Buddhas including Bhaiṣajyaguruvaiḍūryaprabha",
+      "note": "英藏黑水城殘件 Or. 12380-2627（K.K. II. 076.r），題記稱由西夏德慧上師輯錄，𗚜𘈈 逐字直譯藏語 sbyin sreg（護摩／火供）。"
+    },
+    {
+      "t": "𗿧𘘚𗋡𗍥𘉍𘟙𗒹𗢳𘇂𗹰𗹙𘅫",
+      "gx": "tsə̱h¹ ndze² nnaa̱² ghəh¹ bi¹ ne² śah¹ tha̱¹ ġu̱² tṣaə̱h¹ rtser¹ tśu¹",
+      "ghc": "tsə̣¹ dzji̱j² nia̱² ɣjɨ̣¹ bji¹ njij² śjạ¹ tha¹ gu² tśjɨ̣¹ tsji̱r¹ tśju¹",
+      "zh": "《藥師琉璃光王七佛中圍法事》",
+      "cat": "texts",
+      "st": "tibetan-calque",
+      "src": [
+        "《藥師七佛經》西夏譯本"
+      ],
+      "freq": 5,
+      "lit": "藥-師-琉-璃-光-王-七-佛-中-圍-法-事",
+      "tib": "sMan bla bai ḍūrya'i 'od kyi rgyal po'i de bzhin gshegs pa bdun gyi dkyil 'khor gyi chog sgrigs",
+      "skt": "Bhaiṣajyaguruvaiḍūryaprabharāja-saptabuddha-maṇḍalavidhi",
+      "en": "Maṇḍala Liturgy of the Seven Buddhas of King Bhaiṣajyaguruvaiḍūryaprabha",
+      "note": "俄藏黑水城寫本 Inv. 5167（卷六）及英藏 Or. 12380-2490（卷三至五），今存唯一西夏文藥師七佛曼荼羅修法儀軌，以藏譯本為底本並融合普賢七支供。"
     },
     {
       "t": "𗂆𗈜",
@@ -8811,7 +11420,14 @@
       ],
       "freq": 4,
       "tib": "ngos gzung",
-      "note": "於夢境、中有或光明現前時當下識認自心本性。"
+      "note": "於夢境、中有或光明現前時當下識認自心本性。",
+      "lit": "現捕",
+      "en": "recognition (of clear light or illusory body)",
+      "ex": {
+        "tangut": "𗗟𗭪𗈶𗿳，𘉍𗭼𗌮𗯹𘗐𗩱𗧓。",
+        "chinese": "願我在將死的時候能夠識認光明。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
     },
     {
       "t": "𗍣𘕜",
@@ -9712,7 +12328,8 @@
       "st": "tibetan-calque",
       "src": [
         "夏藏佛典對譯詞彙表",
-        "西夏佛教文獻語料庫"
+        "西夏佛教文獻語料庫",
+        "《捺囉六法・六法自體要門》"
       ],
       "freq": 4,
       "tib": "thod pa",
@@ -9720,7 +12337,10 @@
         "tangut": "𘐡𗠇𘈈𘐉𗡶𗫂𗙼𗙷𗴵𘛇𗅁",
         "chinese": "其次，至於放施食（torma）之法，於前方顱器中……",
         "source": "俄藏 Инв. No. 6776《準提天母修習次第》"
-      }
+      },
+      "lit": "天具、顱具",
+      "en": "skull-cup (kapāla); kakkola (female organ in tantric yoga)",
+      "note": "補充藏文對譯 thod pa（嘎巴拉顱器，漢譯「法梡」），在業手印雙運儀軌中又指女根 kakkola。"
     },
     {
       "t": "𗹏𗵘",
@@ -10084,7 +12704,14 @@
       ],
       "freq": 4,
       "tib": "bsres pa",
-      "note": "將晝夜禪修、夢境與光明融為一味之合修法。"
+      "note": "將晝夜禪修、夢境與光明融為一味之合修法。",
+      "lit": "圓合",
+      "en": "mingling, fusion, integration",
+      "ex": {
+        "tangut": "𘂫𘛽𘓁𘉍𗭼𗑠𘍞𗋅𗟻𗳒𗹢𘃞。",
+        "chinese": "讓幻身和光明相互圓融地修習。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
     },
     {
       "t": "𘎟𗥕",
@@ -10804,7 +13431,14 @@
       ],
       "freq": 4,
       "tib": "smin byed kyi lam",
-      "note": "密乘灌頂成熟相續之道，與解脫道相對。"
+      "note": "密乘灌頂成熟相續之道，與解脫道相對。",
+      "lit": "成熟之道",
+      "en": "path of maturation (empowerment)",
+      "ex": {
+        "tangut": "𗵆𘇲𗵘𗫂𗥃𗦳，𗇘𗵘𗫂𗥃𗁅𘟩。",
+        "chinese": "成熟道是四種灌頂，解脫道是四種手印。",
+        "source": "《捺囉六法・令欲樂圓融要門》"
+      }
     },
     {
       "t": "𗶅𗓑𘚢",
@@ -11297,7 +13931,16 @@
       "src": [
         "《文殊真實名經》"
       ],
-      "freq": 4
+      "freq": 4,
+      "skt": "Nāmasaṃgīti",
+      "lit": "名真實誦",
+      "en": "Chanting the Real Names (Nāmasaṃgīti)",
+      "ex": {
+        "tangut": "𗦻𘞌𗒘𘆖𗩾𗨁𗡪。",
+        "chinese": "最殊勝的真實名誦。",
+        "source": "《文殊真實名經》"
+      },
+      "note": "補充梵文對譯 Nāmasaṃgīti，為《文殊真實名經》西夏文標準經題核心語。"
     },
     {
       "t": "𗧘𘟣𗳠𘇗",
@@ -11581,7 +14224,14 @@
       ],
       "freq": 4,
       "tib": "'og sgo bde ba chen po'i lam",
-      "note": "六法修習體系之下門方便大樂道（業印修法）。"
+      "note": "六法修習體系之下門方便大樂道（業印修法）。",
+      "lit": "下門大樂道",
+      "en": "lower-door path of great bliss (karmamudrā)",
+      "ex": {
+        "tangut": "𘈩、𗨁𘗠𗧐𗇘𗵘，𗍫、𗤢𘗠𘜶𗴴𗵘；𘕕、𗹬𘛂𗫦𘞂𗵘；𗥃、𘇂𘟣𗄻𗹬𗵘。",
+        "chinese": "第一上門解脫道，第二下門大樂道，第三遷識修習道，第四中有知覺道。",
+        "source": "《捺囉六法・六法自體要門》"
+      }
     },
     {
       "t": "𗰜𗢳𘃸𘞵𗅆",
@@ -13328,14 +15978,20 @@
       "cat": "common",
       "st": "general",
       "src": [
-        "西夏佛教文獻語料庫"
+        "西夏佛教文獻語料庫",
+        "西夏量論與藏傳佛典"
       ],
       "freq": 3,
       "ex": {
         "tangut": "𘈩𗡪𗫂，𗧘𗦬𗯨𗪙𘟂；𗍫𗡪𗫂，𘝵𗎫𘃜𗌮𗙼、𗖵𘐷𘂆𗂆𗖵𘎪𗦇𘟂𘃞。",
         "chinese": "第一者，乃世俗名言之義共相；第二者，即自相現量與比量，是為所耽著之所詮。",
         "source": "西夏量論與藏傳佛典"
-      }
+      },
+      "tib": "don spyi",
+      "skt": "arthasāmānya",
+      "lit": "義-共／總",
+      "en": "concept, meaning-universal",
+      "note": "藏傳量論中分別識所顯現之概念共相，缺乏因果效用（𘞙𗼜𘃡𗳒𗲠），與實義自相（𗧘𘝵𗎫𘃜）相對。"
     },
     {
       "t": "𗧠𗴴",
@@ -13818,7 +16474,12 @@
         "西夏宗義學與德慧文獻",
         "西夏佛教文獻語料庫"
       ],
-      "freq": 3
+      "freq": 3,
+      "tib": "grub mtha'",
+      "skt": "siddhānta",
+      "lit": "諸宗",
+      "en": "tenets; doxography; doctrinal schools",
+      "note": "借自漢傳佛教（如宗密《禪源諸詮集都序》），在西夏譯《入二諦論》及《諸宗二諦顯理要集記》中不採字面仿譯「成邊」，而以「諸宗」對譯藏語 grub mtha'。"
     },
     {
       "t": "𗱱𗑩",
@@ -15325,10 +17986,20 @@
       "cat": "common",
       "st": "tibetan-calque",
       "src": [
-        "夏藏佛典對譯詞彙表"
+        "夏藏佛典對譯詞彙表",
+        "《聖勝慧到彼岸功德寶集偈》"
       ],
       "freq": 3,
-      "tib": "mam rtog"
+      "tib": "mam rtog",
+      "skt": "parikalpa / vikalpa",
+      "lit": "妄計",
+      "en": "conceptual thought, false imagination",
+      "ex": {
+        "tangut": "𘐊𘗫𗅢𗈞，𗏴𗜓𘕿𘃽。",
+        "chinese": "粗重的妄念滅盡，進入顯現階段。",
+        "source": "《捺囉六法・六法自體要門》"
+      },
+      "note": "補充藏文 rtog pa / rnam par rtog pa / yongs su rtog pa 及梵文 parikalpa，屬般若經主張離遣的分別意識；偈 99 誤以之對 spobs pa 疑因梵文 parikalpa 與 pratibhāna 形近而混。"
     },
     {
       "t": "𘗽𘓳",
@@ -16960,10 +19631,15 @@
       "cat": "tantra",
       "st": "tibetan-calque",
       "src": [
-        "夏藏佛典對譯詞彙表"
+        "夏藏佛典對譯詞彙表",
+        "阿底峽西夏文傳記"
       ],
       "freq": 3,
-      "tib": "mal 'byor ma"
+      "tib": "mal 'byor ma",
+      "skt": "yoginī",
+      "lit": "瑜伽-具-母",
+      "en": "yoginī, female tantric adept",
+      "note": "見於阿底峽傳記（Inv. 833），記述瑜伽母化作老婦示現並勸誡阿底峽赴藏弘法以懺除驅逐密行菩薩之過失，逐語素對譯藏語 rnal 'byor ma。"
     },
     {
       "t": "𘝳𗥔𗸐",
@@ -18686,7 +21362,12 @@
         "桑普中觀西夏譯本",
         "西夏宗義學與德慧文獻"
       ],
-      "freq": 3
+      "freq": 3,
+      "tib": "dBu ma de kho na nyid rnam par dpyod pa",
+      "skt": "Madhyamakatattvavicāra",
+      "lit": "中-道-真實-性-分析-解釋",
+      "en": "Analysis of the Essence of Madhyamaka",
+      "note": "桑普大師甲瑪瓦・絳秋札（rGya dmar ba Byang chub grags）代表作，黑水城存 #889 與 #5032 兩份上卷寫本；舊目錄誤譯「中道真性根釋」，馬洲洋考證 𗺉𗋒 為動詞「分析／抉擇」（dpyod pa）。"
     },
     {
       "t": "𘌽𗍊𗹙𗄑𗄑𗲠",
@@ -19171,10 +21852,15 @@
       "cat": "tantra",
       "st": "tibetan-calque",
       "src": [
-        "西夏佛教文獻語料庫"
+        "西夏佛教文獻語料庫",
+        "《大乘要道密集》西夏譯語"
       ],
       "freq": 2,
-      "tib": "dbang bskur"
+      "tib": "dbang bskur",
+      "skt": "abhiṣeka-saṃvara",
+      "lit": "主戒",
+      "en": "empowerment and its accompanying tantric vows",
+      "note": "《大乘要道密集》常作「受主戒」，並沿用至大理所出元代藏傳密教寫本；趙一凡（2025）指出其不等同於單純的「灌頂（dbang bskur）」，而兼指隨灌頂所須護持的律儀（dbang sdom / dbang dang sdom pa）。"
     },
     {
       "t": "𗧘𘟣",
@@ -20471,7 +23157,16 @@
       "src": [
         "《文殊真實名經》"
       ],
-      "freq": 2
+      "freq": 2,
+      "skt": "Vajravārāhī",
+      "lit": "金剛亥母",
+      "en": "Vajravārāhī",
+      "ex": {
+        "tangut": "𘀄𘓄𗙕𘏻𘊾、𗍥𘟙𗘅𗴺、𗲠𘕂𗴺。",
+        "chinese": "吉祥嘿魯迦、金剛亥母與空行母。",
+        "source": "《文殊真實名經》"
+      },
+      "note": "補充梵文對譯 Vajravārāhī，見於俄藏 7578 號所收《六十二佛》大樂輪。"
     },
     {
       "t": "𗍥𘟙𗡦𘆖",
@@ -20493,14 +23188,19 @@
       "cat": "tantra",
       "st": "tibetan-calque",
       "src": [
-        "西夏佛教文獻語料庫"
+        "西夏佛教文獻語料庫",
+        "《文殊真實名經》"
       ],
       "freq": 2,
       "ex": {
         "tangut": "𗍥𘟙𗹡𗹬𘎟𗄭𗘬-𗯴𗜍𗗎𗯖𗤋-𗳒𗄭𘋠𗭼-𗗙𘎟𗘬",
         "chinese": "石王勇氣聚集在一起，宣說的時候，有人勸他不要殺人，他卻切斷了話說：「我們要聚集起來對抗種明",
         "source": "俄藏 Инв. No. 2821《吉祥普賢金剛勇識解惑下卷》"
-      }
+      },
+      "skt": "Vajrasattva",
+      "lit": "金剛勇識",
+      "en": "Vajrasattva",
+      "note": "補充梵文對譯 Vajrasattva，不動佛四親近菩薩之首，亦見於《六十二佛》身輪本尊。"
     },
     {
       "t": "𗍥𘟙𘞪𘞧",
@@ -20654,9 +23354,20 @@
       "cat": "common",
       "st": "general",
       "src": [
-        "西夏佛教文獻語料庫"
+        "西夏佛教文獻語料庫",
+        "西夏量論與藏傳佛典"
       ],
-      "freq": 2
+      "freq": 2,
+      "tib": "don rang gi mtshan nyid",
+      "skt": "svalakṣaṇa",
+      "lit": "義-自-性-相",
+      "en": "real particular, specifically characterized phenomenon",
+      "ex": {
+        "tangut": "𘈩𗡪𗉣𗗙𘃺𗨻𘃜𘟣𗹬𗦇𗰣𗫂𘕕𘟂：𗧘𘝵𗎫𘃜𘓁，𗧘𗦬𘓁，𗅢𗤋𗈦𗗙𘃺𘃞。",
+        "chinese": "第一，凡能成為心識認知對象的所知境分為三類：實義自相、義共相，以及無分別錯亂境。",
+        "source": "《思辨入門明飾》西夏譯本卷一"
+      },
+      "note": "瑪賈《思辨入門明飾》將所知境三分為實義自相（𗧘𘝵𗎫𘃜）、義共相（𗧘𗦬）與無分別錯亂境（𗅢𗤋𗈦𗗙𘃺）；此詞屬法稱量論核心範疇，具有因果效用（𘞙𗼜𘃡𗩱）。"
     },
     {
       "t": "𗨨𗉅𘀍𘘚",
@@ -21507,7 +24218,12 @@
       "src": [
         "桑普中觀西夏譯本"
       ],
-      "freq": 1
+      "freq": 1,
+      "tib": "ma yin dgag",
+      "skt": "paryudāsapratiṣedha",
+      "lit": "非-遮遣",
+      "en": "implicative negation, non-affirming/affirming contrast (implicative)",
+      "note": "印度與藏傳中觀論辯中的「非遮」（ma yin dgag，遮遣某物同時隱含肯定他法），與「無遮」（med dgag）相對，見於《中觀真實抉擇》引《中觀光明論》處。"
     },
     {
       "t": "𗆠𘈪",
@@ -24229,7 +26945,12 @@
       "src": [
         "西夏宗義學與德慧文獻"
       ],
-      "freq": 1
+      "freq": 1,
+      "tib": "rab tu mi gnas pa'i dbu ma",
+      "skt": "sarvadharmāpratiṣṭhānavāda",
+      "lit": "無住中道",
+      "en": "non-abiding Madhyamaka",
+      "note": "月官《文殊真實名經廣釋》、彌勒巴傳規與《諸宗二諦顯理要集記》所推重的最究竟中觀立場，對應藏語 rab tu mi gnas dbu ma。"
     },
     {
       "t": "𗰖𗨨𘌥𗩍",
@@ -24473,7 +27194,17 @@
       "src": [
         "西夏宗義學與德慧文獻"
       ],
-      "freq": 1
+      "freq": 1,
+      "tib": "yang dag pa'i kun rdzob",
+      "skt": "bhūtasaṃvṛti / tathyasaṃvṛti",
+      "lit": "真實世俗",
+      "en": "authentic / correct conventional truth",
+      "ex": {
+        "tangut": "𗧀𗹬𗐱𘉑𗖵𘓁𘍞𗵆𘆄𗫂，𘞌𗒘𗯨𗪙𘟂。",
+        "chinese": "唯識宗所說的依他起性與圓成實性等，屬於真實世俗。",
+        "source": "《大印究竟要集》註釋"
+      },
+      "note": "與「顛倒世俗」𘝅𗉷𗯨𗪙 對舉，源自阿底峽《入二諦論》與中晚期印藏中觀二諦分判；德慧本頌稱因緣和合之「識」為真實世俗。"
     },
     {
       "t": "𗄱𗨨𗉅𘀍𘘚",
@@ -24704,9 +27435,20 @@
       "cat": "pramana",
       "st": "general",
       "src": [
-        "《大印究竟要集》"
+        "《大印究竟要集》",
+        "西夏宗義學與德慧文獻"
       ],
-      "freq": 1
+      "freq": 1,
+      "tib": "gsal bar rang rig shes pa",
+      "skt": "prabhāsvara-svasaṃvedana-vijñāna",
+      "lit": "昭明自證之識",
+      "en": "luminous reflexively aware consciousness",
+      "ex": {
+        "tangut": "𘌽𗮀𗭼𘝵𘕈𗹬𗫂，𗅋𗍫𗹙𘟂，𘕕𘗽𘝦𘃡，𗓆𗯗𘖑𗩱。",
+        "chinese": "這個昭明自證識是不二法，三世的行為造作都無法改變它。",
+        "source": "《大印究竟要集》註釋"
+      },
+      "note": "德慧及其學派宗義體系中代表唯識宗究竟見解的核心本體概念（可還原為藏語 *gsal bar rang rig shes pa）；在中觀部則被判入真實世俗。"
     },
     {
       "t": "𗯨𗪙𗆤𗾟𘎪",
@@ -24932,9 +27674,14 @@
       "cat": "texts",
       "st": "general",
       "src": [
-        "西夏藏傳佛教文獻"
+        "西夏藏傳佛教文獻",
+        "阿底峽西夏文傳記"
       ],
-      "freq": 1
+      "freq": 1,
+      "tib": "Nam mkha' rgyal mtshan gyi man ngag bzhi bcu pa",
+      "lit": "四-十-種-空-勝幢-要-門",
+      "en": "The Forty Quintessential Instructions of Nam mkha' rgyal mtshan (attributed to Atiśa)",
+      "note": "黑水城 Inv. 871，題署「西天大師燃燈智（𗂰𗹦𘜶𘘚𗤂𗴟𘊾𘃜）造」，屬噶當派修心（blo sbyong）文類，卷首保存早期阿底峽傳記（Bio B）及師承表。"
     },
     {
       "t": "𘜶𘟩𗫡𘃪𘄴𗰖𘐆",

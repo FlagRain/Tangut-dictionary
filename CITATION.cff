@@ -11,6 +11,9 @@ authors:
     alias: LeonieGUO
 repository-code: "https://github.com/FlagRain/Tangut-dictionary"
 url: "https://github.com/FlagRain/Tangut-dictionary"
+license: CC-BY-SA-4.0
+version: "1.0.0"
+date-released: "2026-12-26"
 abstract: >-
   A structured UTF-8 JSON Tangut (Xixia) dictionary containing core single-character
   and multi-character word glosses alongside specialized philological datasets

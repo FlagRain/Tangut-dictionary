@@ -6,7 +6,7 @@ A Tangut dictionary
 | 文件 | 内容 | 条数 |
 | --- | --- | ---: |
 | `characters.json` | 单字 | 6,074 |
-| `words.json` | 词汇（两字及以上） | 18,042 |
+| `words.json` | 词汇（两字及以上，含新增西夏佛典词汇 1,179 条） | 19,221 |
 
 两个文件都是数组，按 Unicode 码位排序，同一个字或词只出现一次。每条有三个字段：
 
@@ -28,7 +28,7 @@ A Tangut dictionary
 
 ## 已知问题
 
-`words.json` 的英文释义早期源于机器翻译；现已对佛教术语、官名／官署／封号、人名、地名、番姓、节气、诗歌名、药名／植物／矿物、星命／器名及高频明显机翻错误完成两轮系统校订（共 4,099 条），其余一般词条如遇细微偏差仍请以中文释义为准。
+`words.json` 的英文释义早期源于机器翻译；现已对佛教术语、官名／官署／封号、人名、地名、番姓、节气、诗歌名、药名／植物／矿物、星命／器名及高频明显机翻错误完成两轮系统校订（共 4,099 条），并新增经筛选校订的西夏佛典词条 1,179 条；其余一般词条如遇细微偏差仍请以中文释义为准。
 
 ## 扩展辞书与专题词库（`sources/`）
 
@@ -54,4 +54,16 @@ A Tangut dictionary
 
 ## 协作维护与相关项目
 
-本仓库的西夏文词典数据由 [@FlagRain](https://github.com/FlagRain) 与 [@LeonieGUO](https://github.com/LeonieGUO) 共同协作维护，并与开源西夏语文学工作台 **[Vyutpatti](https://github.com/LeonieGUO/vyutpatti)**（[线上字词检索](https://leonieguo.github.io/vyutpatti/#lexicon)）保持词典数据双向同步更新。
+本仓库的西夏文词典数据由 [@FlagRain](https://github.com/FlagRain) 与 [@LeonieGUO](https://github.com/LeonieGUO) 共同协作维护，并与开源西夏语文学工作台 **[Vyutpatti](https://github.com/LeonieGUO/vyutpatti)**（[线上字词检索](https://leonieguo.github.io/vyutpatti/#lexicon)）保持词典数据双向同步更新。协作规范见 [CONTRIBUTING.md](CONTRIBUTING.md)。
+
+## 发行包下载（Releases）
+
+若只需轻量核心数据，可直接在 [GitHub Releases](https://github.com/FlagRain/Tangut-dictionary/releases) 下载对应压缩包：
+
+- **`tangut-dictionary-core-*.zip`**：轻量核心包（`characters.json` + `words.json` + `sources/phonology.json`，解压前约 1 MB），适合应用集成与 NLP 工具快速接入。
+- **`tangut-dictionary-full-*.zip`**：完整学术包（包含 `sources/` 全部扩展辞书与专题词库）。
+
+## 许可协议与学术署名
+
+- 本仓库的原创整理、校订释义、结构化索引与脚本采用 **[CC BY-SA 4.0](LICENSE)**（知识共享署名-相同方式共享 4.0 国际许可协议）发布。
+- `sources/` 中的部分资料整理自现代西夏学辞书与音韵拟音成果（韩小忙《西夏文词典》、李范文《简明夏汉字典》、龚煌城 2005 拟音、龚勋 2024 拟音及已发表西夏佛典对勘研究），仅供非商业学术研究与教学参照使用；引用时请按学术规范注明原始辞书与本仓库（可使用 GitHub 侧栏 `CITATION.cff` 引用信息）。

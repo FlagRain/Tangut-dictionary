@@ -36,6 +36,7 @@ A Tangut dictionary
 
 | 文件 | 内容 | 词头 / 条数 | 大小 |
 | --- | --- | ---: | ---: |
+| `sources/phonology.json` | 单字音韵与检字索引表（龚煌城 GHC、龚勋 GX 拟音、《文海》韵目、《同音》声类、李号、四角号码） | 6,175 字 | 0.8 MB |
 | `sources/han_xiaomang_characters.json` | 补录整理：韩小忙《西夏文词典》单字条 | 5,819 字头 / 6,174 条 | 30.1 MB |
 | `sources/han_xiaomang_words.json` | 补录整理：韩小忙《西夏文词典》复词条 | 19,035 词 | 21.5 MB |
 | `sources/li_fanwen_characters.json` | 补录整理：李范文《简明夏汉字典》单字条（OCR 校录稿） | 4,420 字头 / 4,505 条 | 3.4 MB |
@@ -44,6 +45,7 @@ A Tangut dictionary
 
 ### 数据结构说明
 
+- **`phonology.json`**：按 Unicode 码位升序排列的轻量单字音韵与检字表（6,175 字，0.8 MB），每条含 `tangut`、李范文编号 `li`、四角号码 `four_corner`、《同音》声类 `homophones`（1–9）、《文海》韵目 `rhyme`、龚煌城拟音 `ghc`（2005）、龚勋最新拟音 `gx`（2024.11）及 `gx2021`。
 - **`han_xiaomang_characters.json` / `han_xiaomang_words.json` / `li_fanwen_characters.json`**：均为按 Unicode 码位升序排列的 JSON 数组（每行一个字头对象，同一 `tangut` 键只出现一次），形如 `{"tangut": "𗀀", "entries": [...]}`：
   - 韩小忙条目核心字段：`t`（`head` / `word`）、`rd` / `gx`（拟音）、`rh`（韵目）、`kls`（克/李/史编号）、`fc`（四角号码）、`st`（笔画）、`ct`（汉语对音）、`gs`（简释）、`sh`（字形结构）、`ph`（音韵反切）、`sp`（册页码）、`ls`（《简明夏汉字典》页码参照）、`d`（详释，含部首 `rad`、义项与例证 `sn`、复词 `cp` 等）。
   - 李范文条目核心字段：`ln`（李号）、`fc`（四角号码）、`pg`（页码）、`ph`（音韵反切）、`cn`（中文释义）、`en`（英文释义，含部分 OCR 噪声）、`ex`（文献例句）。

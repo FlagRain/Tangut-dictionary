@@ -790,6 +790,11 @@
     "english": "nurture"
   },
   {
+    "tangut": "𗁅𗍥𘟙𘋢𗥤",
+    "chinese": "金剛手菩薩",
+    "english": "Vajrapāṇi Bodhisattva"
+  },
+  {
     "tangut": "𗁅𗐼",
     "chinese": "抚掌",
     "english": "palm"
@@ -2128,6 +2133,11 @@
     "tangut": "𗂧𗦻",
     "chinese": "国名",
     "english": "country name"
+  },
+  {
+    "tangut": "𗂧𗧯𘓺𘟙",
+    "chinese": "持國天王",
+    "english": "Dhṛtarāṣṭra; Guardian King of the East"
   },
   {
     "tangut": "𗂧𗧹",
@@ -3740,6 +3750,11 @@
     "english": "gathered"
   },
   {
+    "tangut": "𗄭𘚢𗴿𗒀𘃡𗡶𘐡",
+    "chinese": "《聚輪供養儀軌》；會供儀軌",
+    "english": "Gaṇacakra Feast-Offering Ritual"
+  },
+  {
     "tangut": "𗄭𘜍",
     "chinese": "集日",
     "english": "set day"
@@ -4240,6 +4255,11 @@
     "english": "hazard"
   },
   {
+    "tangut": "𗅆𗇫𘍦𗑠𗈪𗡶𘄴𗑾",
+    "chinese": "《對治定相劑門》",
+    "english": "Essential Instructions on Antidotes to Meditative Signs"
+  },
+  {
     "tangut": "𗅆𗈶",
     "chinese": "必死",
     "english": "must die"
@@ -4423,6 +4443,11 @@
     "tangut": "𗅋𗚛",
     "chinese": "不动；不动佛、阿閦如来",
     "english": "unmoving; Aksobhya Buddha (Skt. Akṣobhya; Tib. mi bskyod pa)"
+  },
+  {
+    "tangut": "𗅋𗚛𗕣𗴧",
+    "chinese": "不動忿怒；不動明王",
+    "english": "Acala; Immovable Wrathful Deity (guardian of the Uṣṇīṣavijayā maṇḍala)"
   },
   {
     "tangut": "𗅋𗟭𗉣𘃡",
@@ -5490,6 +5515,11 @@
     "english": "highly superior"
   },
   {
+    "tangut": "𗆤𗈜",
+    "chinese": "羅剎",
+    "english": "rākṣasa; flesh-eating demon"
+  },
+  {
     "tangut": "𗆤𗲆",
     "chinese": "尼乙（封号）",
     "english": "Niyi (title of nobility)"
@@ -5573,6 +5603,11 @@
     "tangut": "𗆫𗅆𗤁𗧘",
     "chinese": "禅定六义",
     "english": "six meanings of meditative concentration"
+  },
+  {
+    "tangut": "𗆫𗅆𗦁𗷰𘄴𗑾",
+    "chinese": "《除念定礙劑門》",
+    "english": "Essential Instructions on Removing Obstacles to Mindfulness and Meditation"
   },
   {
     "tangut": "𗆫𗆫",
@@ -13010,6 +13045,11 @@
     "english": "Vajrayāna; Diamond Vehicle (Skt. Vajrayāna)"
   },
   {
+    "tangut": "𗍥𘟙𗒛𗰗𗥃𘋠𗺉𘄩𗒯",
+    "chinese": "《金剛乘十四種根本犯墮》",
+    "english": "Fourteen Root Downfalls of the Vajrayāna"
+  },
+  {
     "tangut": "𗍥𘟙𗘅𗴺",
     "chinese": "金刚亥母",
     "english": "Vajravārāhī (Skt. Vajravārāhī)"
@@ -13658,6 +13698,11 @@
     "tangut": "𗍺𘐔",
     "chinese": "敬礼",
     "english": "pay homage; venerate, prostrate (Skt. namas / vandana)"
+  },
+  {
+    "tangut": "𗍺𘐔𗖍",
+    "chinese": "敬禮頌；禮讚偈",
+    "english": "verses of homage and veneration"
   },
   {
     "tangut": "𗍺𘐔𘏚",
@@ -14445,6 +14490,11 @@
     "english": "five heinous offenses of immediate retribution (Skt. pañcānantaryakarma)"
   },
   {
+    "tangut": "𗏁𗅋𗍣𘍒",
+    "chinese": "五無間罪；五不斷罪",
+    "english": "five heinous crimes of immediate retribution (pañcānantarya)"
+  },
+  {
     "tangut": "𗏁𗇒",
     "chinese": "五捆",
     "english": "five bundles"
@@ -14650,6 +14700,11 @@
     "english": "five penalties"
   },
   {
+    "tangut": "𗏁𗮀",
+    "chinese": "五明（聲明、因明、工巧明、醫方明、內明）",
+    "english": "five sciences; five fields of traditional Buddhist learning"
+  },
+  {
     "tangut": "𗏁𗰗",
     "chinese": "五十",
     "english": "fifty"
@@ -14668,6 +14723,11 @@
     "tangut": "𗏁𗴇",
     "chinese": "五岭（地名）",
     "english": "Wuling (place name)"
+  },
+  {
+    "tangut": "𗏁𗴮𗖰𗚩",
+    "chinese": "《五部經》；《五守護經》",
+    "english": "Pañcarakṣā; Five Protective Dhāraṇī Sūtras"
   },
   {
     "tangut": "𗏁𗴮𗹙𗐯",
@@ -16810,6 +16870,16 @@
     "english": "eyebrows"
   },
   {
+    "tangut": "𗑉𗾟𘓺𘟙",
+    "chinese": "廣目天王",
+    "english": "Virūpākṣa; Guardian King of the West"
+  },
+  {
+    "tangut": "𗑉𗾟𘜶𘓺𘟙",
+    "chinese": "廣目大天王",
+    "english": "Great Heavenly King Virūpākṣa"
+  },
+  {
     "tangut": "𗑉𘂿𗙲",
     "chinese": "幻术、幻法",
     "english": "magical illusion, conjuration"
@@ -16960,9 +17030,34 @@
     "english": "indeed"
   },
   {
+    "tangut": "𗑗𗂧",
+    "chinese": "淨土；清淨佛國",
+    "english": "Pure Land; purified Buddha-field"
+  },
+  {
+    "tangut": "𗑗𗂧𘎳𗴿",
+    "chinese": "求生淨土",
+    "english": "aspiration for rebirth in the Pure Land"
+  },
+  {
+    "tangut": "𗑗𗂧𘎳𗴿𗖍",
+    "chinese": "求生淨土頌",
+    "english": "aspiration verses for rebirth in the Pure Land"
+  },
+  {
+    "tangut": "𗑗𗂧𘎳𗴿𗡶𘄴𗑾",
+    "chinese": "《求生淨土法要門》；《淨土求生順要論》",
+    "english": "Essential Gate of Seeking Rebirth in the Pure Land (Tangut title, parallel to T1984)"
+  },
+  {
     "tangut": "𗑗𗋽",
     "chinese": "净水",
     "english": "water purification"
+  },
+  {
+    "tangut": "𗑗𗎭𘓺𘈷",
+    "chinese": "淨居天子；善住天子",
+    "english": "Devaputra of the Pure Abodes (liturgical figure in Uṣṇīṣavijayā ritual)"
   },
   {
     "tangut": "𗑗𗏆𘝦𗭍",
@@ -17018,6 +17113,11 @@
     "tangut": "𗑗𗼻",
     "chinese": "净土",
     "english": "Pure Land; Buddha-field (Skt. sukhāvatī / buddhakṣetra)"
+  },
+  {
+    "tangut": "𗑗𘈈",
+    "chinese": "淨居",
+    "english": "Pure Abodes (Śuddhāvāsa heavens)"
   },
   {
     "tangut": "𗑗𘉍",
@@ -18435,6 +18535,11 @@
     "english": "seven kinds"
   },
   {
+    "tangut": "𗒹𘋠𗣼𘉐𘀼",
+    "chinese": "《七種功德譚》",
+    "english": "Discourse on the Seven Virtuous Qualities"
+  },
+  {
     "tangut": "𗒹𘏨",
     "chinese": "七宝",
     "english": "qibao"
@@ -18538,6 +18643,11 @@
     "tangut": "𗓀𗶷",
     "chinese": "蛰伏",
     "english": "dormant"
+  },
+  {
+    "tangut": "𗓁𗁬",
+    "chinese": "彌陀；阿彌陀佛（略稱）",
+    "english": "Amitābha Buddha (abbreviated phonetic form)"
   },
   {
     "tangut": "𗓁𗱈",
@@ -21000,9 +21110,19 @@
     "english": "grudge"
   },
   {
+    "tangut": "𗕣𗴧",
+    "chinese": "忿怒；明王；忿怒尊",
+    "english": "wrathful deity; Krodha"
+  },
+  {
     "tangut": "𗕣𗴧𗶈𗦗",
     "chinese": "忿怒父母、忿怒双身尊",
     "english": "wrathful father-mother deities in union (Tib. khro bo yab yum)"
+  },
+  {
+    "tangut": "𗕣𗴧𘟙",
+    "chinese": "忿怒王；明王",
+    "english": "Wrathful King; Krodharāja"
   },
   {
     "tangut": "𗕣𗹠",
@@ -22293,6 +22413,11 @@
     "tangut": "𗖻𗇋",
     "chinese": "尊者",
     "english": "Venerable One; Honored One"
+  },
+  {
+    "tangut": "𗖻𗠁",
+    "chinese": "尊勝",
+    "english": "victorious; supreme; Vijaya"
   },
   {
     "tangut": "𗖻𗦻",
@@ -24110,6 +24235,11 @@
     "english": "Wutai Guanyin Puxian Hall (monastery / temple)"
   },
   {
+    "tangut": "𗙏𘝯𘋢𗥤",
+    "chinese": "觀音菩薩",
+    "english": "Avalokiteśvara Bodhisattva (short form)"
+  },
+  {
     "tangut": "𗙏𘟔",
     "chinese": "柔声",
     "english": "soft voice"
@@ -24330,9 +24460,29 @@
     "english": "Jianping (era name of Emperor Ai of Han)"
   },
   {
+    "tangut": "𗙫𗍏𗟱𘃜𘆨𗶴𗏤𗍣𗱩𘃜𗗟𗢀𗶴",
+    "chinese": "《鞏固善住咒》",
+    "english": "Mantra of Firm Consecration (supratiṣṭha consecration mantra)"
+  },
+  {
     "tangut": "𗙫𗏵𗐱𗴟𗘺𗦀",
     "chinese": "唵嘛呢叭𠺗吽",
     "english": "oṃ ma ṇi pa dme hūṃ"
+  },
+  {
+    "tangut": "𗙫𗠝𗓁𘈪𗠝𘌈𘙇𗞞𗿿𗢀𗶴",
+    "chinese": "《尊勝親心咒》",
+    "english": "Uṣṇīṣavijayā Close-Heart Mantra (longevity dhāraṇī on Juyongguan East Wall)"
+  },
+  {
+    "tangut": "𗙫𗠝𗦀",
+    "chinese": "三字總持咒（唵阿吽）",
+    "english": "Three-Syllable Dhāraṇī (oṃ āḥ hūṃ, representing body, speech, and mind)"
+  },
+  {
+    "tangut": "𗙫𗲫𗨬𗢀𗓌𗶴𗓌",
+    "chinese": "尊勝心咒（唵沒隆莎訶）",
+    "english": "Uṣṇīṣavijayā Heart Mantra (oṃ bhrūṃ svāhā)"
   },
   {
     "tangut": "𗙬𗴼",
@@ -25873,6 +26023,11 @@
     "tangut": "𗜐𘔚",
     "chinese": "火红",
     "english": "fiery red"
+  },
+  {
+    "tangut": "𗜐𘕴",
+    "chinese": "火隅；東南方（火天方位）",
+    "english": "southeast; fire-corner (directional position of Agni in maṇḍala)"
   },
   {
     "tangut": "𗜐𘙶",
@@ -27480,6 +27635,11 @@
     "english": "pouch sac"
   },
   {
+    "tangut": "𗞩𘛧",
+    "chinese": "甕睾；鳩槃荼",
+    "english": "kumbhāṇḍa (class of guardian spirits under Virūḍhaka)"
+  },
+  {
     "tangut": "𗞫𗞫",
     "chinese": "吱吱",
     "english": "squeak"
@@ -28625,6 +28785,11 @@
     "english": "ultimate truth (Skt. paramārthasatya; Tib. don dam bden pa)"
   },
   {
+    "tangut": "𗠁𗫻𗟻𗡶𗹙𘅫",
+    "chinese": "《勝住法事》；《勝住儀軌》（開光安座儀軌）",
+    "english": "Consecration Ritual (Rab gnas / Pratiṣṭhāvidhi)"
+  },
+  {
     "tangut": "𗠁𗹙",
     "chinese": "胜法",
     "english": "supreme Dharma (Skt. agradharma; Tib. chos rab)"
@@ -28648,6 +28813,11 @@
     "tangut": "𗠁𘍳",
     "chinese": "殊胜",
     "english": "supreme, extraordinary, excellent (Skt. viśiṣṭa / uttama)"
+  },
+  {
+    "tangut": "𗠁𘍳𗩴𗺉",
+    "chinese": "殊勝善根",
+    "english": "supreme roots of virtue"
   },
   {
     "tangut": "𗠁𘏐",
@@ -28713,6 +28883,11 @@
     "tangut": "𗠁𘟛𗳌𘋟𗫡𗤶",
     "chinese": "《般若波罗蜜多心经》（佛经）",
     "english": "Heart Sutra; Prajnaparamitahrdaya (Skt. Prajñāpāramitāhṛdaya; Tib. shes rab snying po)"
+  },
+  {
+    "tangut": "𗠁𘟛𗳌𘋟𗫡𘄴𗑾𘘝𗫦𗌮𗙼𗥤𗵽𘆡𘓆𗏴𗖍",
+    "chinese": "《勝慧到彼岸要門教學現前解莊嚴論顯頌》（《現觀莊嚴論》）",
+    "english": "Abhisamayālaṅkāra (Ornament of Clear Realization)"
   },
   {
     "tangut": "𗠁𘟛𗶈",
@@ -31340,6 +31515,16 @@
     "english": "Buddhist monk; Buddha and saṃgha"
   },
   {
+    "tangut": "𗢳𗗒𗾤",
+    "chinese": "召請佛；迎請諸佛",
+    "english": "invocation of the Buddhas into the maṇḍala"
+  },
+  {
+    "tangut": "𗢳𗗒𗾤𗡶",
+    "chinese": "召請佛法；迎請儀軌",
+    "english": "ritual of invoking the Buddhas"
+  },
+  {
     "tangut": "𗢳𗥩",
     "chinese": "佛会",
     "english": "assembly of Buddhas; Buddha's congregation"
@@ -31400,6 +31585,11 @@
     "english": "Buddhas and deities"
   },
   {
+    "tangut": "𗢳𗿢𗨉𗨙",
+    "chinese": "聞受佛敕；奉承佛旨",
+    "english": "receiving and upholding the Buddha's command"
+  },
+  {
     "tangut": "𗢳𘈷",
     "chinese": "佛子",
     "english": "son of the Buddha; bodhisattva (Skt. buddhaputra; Tib. rgyal sras)"
@@ -31408,6 +31598,16 @@
     "tangut": "𗢳𘍦",
     "chinese": "佛像",
     "english": "Buddha image, Buddha statue"
+  },
+  {
+    "tangut": "𗢳𘎪𗠝𗓁𗁬𗖰𗚩",
+    "chinese": "《佛說阿彌陀經》",
+    "english": "Shorter Sukhāvatīvyūha Sūtra (Amitābha Sūtra)"
+  },
+  {
+    "tangut": "𗢳𘎪𘗽𘙲𗖰𗚩",
+    "chinese": "《佛說長壽經》",
+    "english": "Sūtra of Boundless Longevity (Tangut title)"
   },
   {
     "tangut": "𗢳𘛽",
@@ -32148,6 +32348,11 @@
     "tangut": "𗣩𗶋",
     "chinese": "托子",
     "english": "tray"
+  },
+  {
+    "tangut": "𗣩𘉐",
+    "chinese": "功能；功德利益",
+    "english": "spiritual benefits; efficacious virtues (of a dhāraṇī or practice)"
   },
   {
     "tangut": "𗣪𗧈",
@@ -33343,6 +33548,11 @@
     "tangut": "𗤒𘜔",
     "chinese": "年数",
     "english": "years"
+  },
+  {
+    "tangut": "𗤓𗒪",
+    "chinese": "妙壇；曼荼羅勝壇",
+    "english": "wondrous maṇḍala altar"
   },
   {
     "tangut": "𗤓𗣼",
@@ -35160,6 +35370,16 @@
     "english": "four friends"
   },
   {
+    "tangut": "𗥃𗒪",
+    "chinese": "四壇；四曼荼羅",
+    "english": "four maṇḍalas"
+  },
+  {
+    "tangut": "𗥃𗒪𗵆𗨄",
+    "chinese": "四壇成就；四種曼荼羅悉地",
+    "english": "accomplishment of the four maṇḍalas"
+  },
+  {
     "tangut": "𗥃𗕑",
     "chinese": "四万",
     "english": "forty thousand"
@@ -35455,9 +35675,19 @@
     "english": "four great elements (earth, water, fire, wind; Skt. catvāri mahābhūtāni)"
   },
   {
+    "tangut": "𗥃𘜶𗕣𗴧",
+    "chinese": "四大忿怒；四大明王",
+    "english": "Four Great Wrathful Deities (Acala, Ṭakkirāja, Nīladaṇḍa, Mahābala)"
+  },
+  {
     "tangut": "𗥃𘜶𗗚𗋽",
     "chinese": "四大海水",
     "english": "waters of the four great oceans (Tib. rgya mtsho chen po bzhi'i chu)"
+  },
+  {
+    "tangut": "𗥃𘜶𘓺𘟙",
+    "chinese": "四大天王；四天王",
+    "english": "Four Heavenly Kings; Four Guardian Kings of the Directions"
   },
   {
     "tangut": "𗥃𘞌𗆤",
@@ -37515,6 +37745,11 @@
     "english": "uncontaminated; free from outflows (Skt. anāsrava)"
   },
   {
+    "tangut": "𗦎𗤋𗒘𘄡",
+    "chinese": "無漏真智；無漏正智",
+    "english": "untainted true gnosis; uncontaminated wisdom"
+  },
+  {
     "tangut": "𗦎𗩰",
     "chinese": "度过",
     "english": "spend"
@@ -38998,6 +39233,11 @@
     "tangut": "𗧠𗴴𘍞𗋅𗟻𗡶𘄴𗑾",
     "chinese": "《令欲乐圆融要门》（密宗论典）",
     "english": "Essential Instructions on Harmonizing Bliss and Desire (tantric treatise)"
+  },
+  {
+    "tangut": "𗧠𘟙𗕣𗴧",
+    "chinese": "欲王忿怒；愛染明王；大欲明王",
+    "english": "Ṭakkirāja; Wrathful King of Desire (one of the four wrathful guardians in Uṣṇīṣavijayā ritual)"
   },
   {
     "tangut": "𗧠𘟠",
@@ -41330,6 +41570,16 @@
     "english": "supreme bliss; Sukhāvatī, Pure Land of Ultimate Bliss (Skt. sukhāvatī)"
   },
   {
+    "tangut": "𗩾𗴴𗑗𗂧",
+    "chinese": "極樂淨土；安樂淨國",
+    "english": "Sukhāvatī; Pure Land of Ultimate Bliss"
+  },
+  {
+    "tangut": "𗩾𗴴𗑗𗂧𘎳𗡶𗆫𗅆",
+    "chinese": "《極樂淨土求生念定》",
+    "english": "Mindfulness and Contemplation for Rebirth in Sukhāvatī"
+  },
+  {
     "tangut": "𗩾𗶚",
     "chinese": "甚近",
     "english": "very close"
@@ -42405,6 +42655,11 @@
     "english": "exhaustion"
   },
   {
+    "tangut": "𗪺𗕣𗕣𗴧",
+    "chinese": "大力忿怒（異寫）；大力明王",
+    "english": "Mahābala (variant Tangut orthography in Khara-Khoto ritual manuscripts)"
+  },
+  {
     "tangut": "𗪺𗗦",
     "chinese": "工价",
     "english": "wage"
@@ -42508,6 +42763,11 @@
     "tangut": "𗪺𘜶",
     "chinese": "大力",
     "english": "great strength, mighty"
+  },
+  {
+    "tangut": "𗪺𘜶𗕣𗴧",
+    "chinese": "大力忿怒；大力明王",
+    "english": "Mahābala; Great-Strength Wrathful Deity"
   },
   {
     "tangut": "𗪺𘜶𗣕",
@@ -44785,6 +45045,11 @@
     "english": "to walk on and on; travel continuously"
   },
   {
+    "tangut": "𗭐𗙴𗟲𗧤𗂧𘘚",
+    "chinese": "波羅斷言國師",
+    "english": "State Preceptor Pāla-Duan'yan (Tangut Buddhist lineage title)"
+  },
+  {
     "tangut": "𗭑𗁂",
     "chinese": "桎梏",
     "english": "shackles"
@@ -45755,6 +46020,16 @@
     "english": "many eons; many kalpas (Tib. bskal pa mang po)"
   },
   {
+    "tangut": "𗮅𗓁𘓺𘟙",
+    "chinese": "多聞天王；毗沙門天",
+    "english": "Vaiśravaṇa; Guardian King of the North"
+  },
+  {
+    "tangut": "𗮅𗓁𘜶𘓺𘟙",
+    "chinese": "多聞大天王",
+    "english": "Great Heavenly King Vaiśravaṇa"
+  },
+  {
     "tangut": "𗮅𗤒",
     "chinese": "多年",
     "english": "years"
@@ -46595,6 +46870,11 @@
     "english": "Universal Gate Chapter of Avalokiteśvara (Buddhist scripture; Lotus Sūtra ch. 25)"
   },
   {
+    "tangut": "𗯨𗙏𘝯𘋢𗥤",
+    "chinese": "觀世音菩薩",
+    "english": "Avalokiteśvara Bodhisattva"
+  },
+  {
     "tangut": "𗯨𗙏𘝯𘋤𗥤",
     "chinese": "观世音菩萨",
     "english": "Avalokiteśvara Bodhisattva (Skt. Avalokiteśvara)"
@@ -47365,6 +47645,11 @@
     "english": "ten kingdoms"
   },
   {
+    "tangut": "𗰗𗅋𗩴𘈽",
+    "chinese": "十不善業；十惡業",
+    "english": "ten unwholesome deeds; ten non-virtuous actions"
+  },
+  {
     "tangut": "𗰗𗆔",
     "chinese": "十干",
     "english": "ten dry"
@@ -47428,6 +47713,11 @@
     "tangut": "𗰗𗍫𗿳",
     "chinese": "十二时",
     "english": "twelve o'clock"
+  },
+  {
+    "tangut": "𗰗𗍫𘔼𗄈𗥺",
+    "chinese": "十二緣起咒；緣起法頌陀羅尼",
+    "english": "Dhāraṇī of Dependent Origination (Ye dharmā consecration verse)"
   },
   {
     "tangut": "𗰗𗍬",
@@ -47518,6 +47808,11 @@
     "tangut": "𗰗𗤁𗍬",
     "chinese": "十六两",
     "english": "sixteen taels"
+  },
+  {
+    "tangut": "𗰗𗤁𘋠𘄴𗧘",
+    "chinese": "《十六種要義》",
+    "english": "Sixteen Essential Meanings (Tangut Buddhist treatise)"
   },
   {
     "tangut": "𗰗𗤒",
@@ -50225,6 +50520,11 @@
     "english": "meditative absorption; samādhi (Skt. samādhi)"
   },
   {
+    "tangut": "𗳦𗧯𗄭𗶅",
+    "chinese": "《等持集品》；《三摩地集品》",
+    "english": "Chapter on the Accumulation of Samādhi"
+  },
+  {
     "tangut": "𗳦𗧯𘃽",
     "chinese": "等引、定、平等住",
     "english": "meditative equipoise; samahita (Skt. samāhita; Tib. mnyam par bzhag pa)"
@@ -51720,6 +52020,16 @@
     "english": "offering; make offerings, venerate (Skt. pūjā)"
   },
   {
+    "tangut": "𗴿𗒀𗪲𗒐",
+    "chinese": "攝受供養；加持供品",
+    "english": "consecration and blessing of ritual offerings"
+  },
+  {
+    "tangut": "𗴿𗒀𗪲𗒐𗡶",
+    "chinese": "攝受供養法",
+    "english": "rite of consecrating ritual offerings"
+  },
+  {
     "tangut": "𗴿𗖵",
     "chinese": "随行、随求",
     "english": "to follow closely; to pursue (Skt. pratisarā; Tib. so sor 'brang ba)"
@@ -52480,9 +52790,19 @@
     "english": "Diamond Sūtra (Buddhist scripture; Skt. Vajracchedikā Prajñāpāramitā Sūtra)"
   },
   {
+    "tangut": "𗵒𘗁𘄒𘎑𘏞𗓽𗕥𗸰𗖰𗚩",
+    "chinese": "《金剛般若波羅蜜多經》（漢譯系西夏本）",
+    "english": "Diamond Sūtra (Sinitic-lineage Tangut translation)"
+  },
+  {
     "tangut": "𗵒𘗁𘛃",
     "chinese": "金刚座",
     "english": "vajra throne, diamond seat (Skt. vajrāsana)"
+  },
+  {
+    "tangut": "𗵒𘗁𘛃𗹙𘘚",
+    "chinese": "金剛座法師",
+    "english": "Master Vajrāsana (Indian tantric lineage master)"
   },
   {
     "tangut": "𗵒𘙶",
@@ -52958,6 +53278,41 @@
     "tangut": "𗵣𗖖",
     "chinese": "稽首",
     "english": "kowtow"
+  },
+  {
+    "tangut": "𗵣𗖻",
+    "chinese": "頂尊；佛頂",
+    "english": "uṣṇīṣa; crown protuberance of the Buddha"
+  },
+  {
+    "tangut": "𗵣𗖻𗄊𗧯",
+    "chinese": "頂尊總持；佛頂尊勝陀羅尼",
+    "english": "Uṣṇīṣavijayā Dhāraṇī (abbreviated Tangut title)"
+  },
+  {
+    "tangut": "𗵣𗖻𘍦𗠁𗄊𗧯𗣩𘉐𗖰𗖵𗰖",
+    "chinese": "《勝相頂尊總持功能依經錄》（《佛頂尊勝陀羅尼經》西夏譯本）",
+    "english": "Uṣṇīṣavijayādhāraṇīsūtra (Tangut canonical title compiled from Tibetan)"
+  },
+  {
+    "tangut": "𗵣𗖻𘍦𗠁𗢳𗴺",
+    "chinese": "勝相頂尊佛母；佛頂尊勝佛母",
+    "english": "Uṣṇīṣavijayā; Goddess of the Victorious Crown Protuberance"
+  },
+  {
+    "tangut": "𗵣𗖻𘍦𗠁𗢳𗴺𗗙𗡞𗢶𘝵𗒀𘃡𗡶",
+    "chinese": "《勝相頂尊佛母千遍自供儀軌》",
+    "english": "Thousand-Offering Ritual of Uṣṇīṣavijayā (Khara-Khoto Inv. No. 4896)"
+  },
+  {
+    "tangut": "𗵣𗖻𘍦𗠁𗢳𗴺𗴿𗒀𗺉",
+    "chinese": "《勝相頂尊佛母供養典》",
+    "english": "Offering Manual of Uṣṇīṣavijayā (Khara-Khoto Inv. No. 5140)"
+  },
+  {
+    "tangut": "𗵣𗖻𘍦𗠁𗢳𗴺𘆄𗗙𗴿𗒀𘕋𗍓𘃡𗡶",
+    "chinese": "《勝相頂尊佛母供養懺罪儀軌》",
+    "english": "Offering and Confession Ritual of Uṣṇīṣavijayā (Khara-Khoto Inv. No. 4869)"
   },
   {
     "tangut": "𗵣𗱈𗵽",
@@ -54045,6 +54400,11 @@
     "english": "rejoice sympathetically (in others' merit; Skt. anumodanā)"
   },
   {
+    "tangut": "𗶻𘚻𗛆",
+    "chinese": "隨喜支（七支供之一）",
+    "english": "branch of rejoicing in merit (in the Seven-Branch Offering)"
+  },
+  {
     "tangut": "𗶼𗭬",
     "chinese": "虫名",
     "english": "bug name"
@@ -54188,6 +54548,11 @@
     "tangut": "𗷏𗐤",
     "chinese": "奉送",
     "english": "sending"
+  },
+  {
+    "tangut": "𗷏𗐤𗖍",
+    "chinese": "奉獻頌；奉送諸尊頌",
+    "english": "verses of offering and requesting the deities to return to their pure lands"
   },
   {
     "tangut": "𗷑𗥫",
@@ -55910,6 +56275,11 @@
     "english": "realm of Dharma-nature; dharmatadhatu (Skt. dharmadhātu; Tib. chos nyid kyi dbyings)"
   },
   {
+    "tangut": "𗹙𗏴𗂧𘘚",
+    "chinese": "詮教國師（西夏譯場佛教僧官號）",
+    "english": "State Preceptor Expounding the Teaching (Tangut imperial Buddhist title)"
+  },
+  {
     "tangut": "𗹙𗐯",
     "chinese": "法界",
     "english": "realm of reality; dharmadhātu (Skt. dharmadhātu)"
@@ -55975,6 +56345,11 @@
     "english": "Dharmakirti (Indian Buddhist logician; Skt. Dharmakīrti; Tib. chos kyi grags pa)"
   },
   {
+    "tangut": "𗹙𗨉𘔼",
+    "chinese": "因聽法；聞法故",
+    "english": "because of listening to the Dharma"
+  },
+  {
     "tangut": "𗹙𗭹",
     "chinese": "法鼓",
     "english": "normal drum"
@@ -56038,6 +56413,11 @@
     "tangut": "𗹙𘚢",
     "chinese": "法轮",
     "english": "Wheel of Dharma; Dharmacakra (Skt. dharmacakra; Tib. chos kyi 'khor lo)"
+  },
+  {
+    "tangut": "𗹙𘚢𘈧",
+    "chinese": "轉法輪",
+    "english": "turning the Wheel of the Dharma"
   },
   {
     "tangut": "𗹙𘛇",
@@ -58000,6 +58380,11 @@
     "english": "shenquan"
   },
   {
+    "tangut": "𗼃𗍥𘟙𗧤𗩱𗠁𘟛𗳌𘋟𗫡𘜶𗖰𗚩",
+    "chinese": "《聖金剛能斷到勝慧彼岸大經》（《金剛經》藏譯系西夏本）",
+    "english": "Diamond Sūtra (Tibetan-lineage Tangut translation)"
+  },
+  {
     "tangut": "𗼃𗎭",
     "chinese": "圣殿",
     "english": "temple"
@@ -58110,6 +58495,11 @@
     "english": "holy way"
   },
   {
+    "tangut": "𗼃𗵣𗖻𘍦𗠁𗴺𗴿𗡶",
+    "chinese": "《聖佛頂尊勝母成就法》",
+    "english": "Sādhana of Noble Uṣṇīṣavijayā"
+  },
+  {
     "tangut": "𗼃𗸮",
     "chinese": "圣主",
     "english": "holy lord"
@@ -58185,6 +58575,11 @@
     "english": "holy grace"
   },
   {
+    "tangut": "𗼃𘜶𗥤𗶈𘟙𗴿𗖵𗄊𘜘𗖰𗚩",
+    "chinese": "《聖大隨求陀羅尼經》",
+    "english": "Mahāpratisarā Dhāraṇī Sūtra"
+  },
+  {
     "tangut": "𗼃𘝞",
     "chinese": "圣文",
     "english": "holy text"
@@ -58193,6 +58588,11 @@
     "tangut": "𗼃𘝯𘝵𗦳",
     "chinese": "圣观自在菩萨",
     "english": "Noble Avalokitesvara Bodhisattva (Skt. Āryāvalokiteśvara; Tib. 'phags pa spyan ras gzigs dbang phyug)"
+  },
+  {
+    "tangut": "𗼃𘝯𘝵𗦳𘜶𗈁𗤶𗄊𗧯𗣩𘉐𗖰𗖵𗰖",
+    "chinese": "《聖觀自在大悲心總持功能依經錄》",
+    "english": "Ārya-Avalokiteśvara Great Compassion Dhāraṇī Sūtra (Tangut title)"
   },
   {
     "tangut": "𗼃𘟙",
@@ -59708,6 +60108,16 @@
     "tangut": "𗼻𗎭",
     "chinese": "地宅",
     "english": "house"
+  },
+  {
+    "tangut": "𗼻𗎭𗪲𗒐",
+    "chinese": "攝受地宮；加持壇地",
+    "english": "consecration and blessing of the ritual site/ground"
+  },
+  {
+    "tangut": "𗼻𗎭𗪲𗒐𗡶",
+    "chinese": "攝受地宮法",
+    "english": "rite of consecrating the ritual ground"
   },
   {
     "tangut": "𗼻𗐗",
@@ -61283,6 +61693,11 @@
     "tangut": "𗾈𘄡",
     "chinese": "贤智",
     "english": "hyun chi"
+  },
+  {
+    "tangut": "𗾈𘄡𗰖",
+    "chinese": "《賢智集》",
+    "english": "Compendium of the Wise and Learned"
   },
   {
     "tangut": "𗾈𘇻",
@@ -66735,6 +67150,11 @@
     "english": "semi-clear phonology"
   },
   {
+    "tangut": "𘄎𘞐𘉌𗗘",
+    "chinese": "清涼甘露",
+    "english": "cooling ambrosia; refreshing nectar (amṛta)"
+  },
+  {
     "tangut": "𘄏𗄛",
     "chinese": "相遇",
     "english": "meet"
@@ -68715,6 +69135,16 @@
     "english": "dedication of merit (Skt. pariṇāmanā; Tib. bsngo ba)"
   },
   {
+    "tangut": "𘆏𗷖𘃡𗡶",
+    "chinese": "回向法；回向儀軌",
+    "english": "rite of dedicating merit"
+  },
+  {
+    "tangut": "𘆏𗷖𘃡𗡶𗖍",
+    "chinese": "回向法頌",
+    "english": "verses for the dedication of merit"
+  },
+  {
     "tangut": "𘆏𘄇",
     "chinese": "回告",
     "english": "call back"
@@ -69405,6 +69835,11 @@
     "english": "Hayagriva (Horse-Headed wrathful deity; Skt. Hayagrīva; Tib. rta mgrin)"
   },
   {
+    "tangut": "𘆽𗒕𗕣𗴧𘟙",
+    "chinese": "馬頭忿怒王；馬頭明王",
+    "english": "Hayagrīva; Horse-Headed Wrathful King"
+  },
+  {
     "tangut": "𘆽𗜐",
     "chinese": "午火（星命）",
     "english": "Wu Fire (Earthly Branch Wu associated with the Fire phase; astrology)"
@@ -69783,6 +70218,11 @@
     "tangut": "𘇚𗋿",
     "chinese": "治养",
     "english": "recuperation"
+  },
+  {
+    "tangut": "𘇚𗓑",
+    "chinese": "饒益；利益安樂",
+    "english": "benefit; welfare; spiritual nourishment"
   },
   {
     "tangut": "𘇚𗡶",
@@ -70188,6 +70628,11 @@
     "tangut": "𘈈𗫩",
     "chinese": "施舍",
     "english": "shi"
+  },
+  {
+    "tangut": "𘈈𗸮",
+    "chinese": "施主；檀越",
+    "english": "patron; benefactor; donor (dānapati)"
   },
   {
     "tangut": "𘈈𘓯",
@@ -71958,6 +72403,11 @@
     "tangut": "𘉋𘋠",
     "chinese": "八种",
     "english": "eight kinds"
+  },
+  {
+    "tangut": "𘉋𘋠𗁊𗊢𘄩𗒯",
+    "chinese": "《八種粗重犯墮》",
+    "english": "Eight Gross Tantric Downfalls"
   },
   {
     "tangut": "𘉋𘍦",
@@ -76065,6 +76515,16 @@
     "english": "appear"
   },
   {
+    "tangut": "𘍦𗠁𗄊𗧯",
+    "chinese": "勝相總持；頂尊總持",
+    "english": "Uṣṇīṣavijayā Dhāraṇī (short title in Khara-Khoto Inv. No. 7832)"
+  },
+  {
+    "tangut": "𘍦𗠁𗢳𗴺",
+    "chinese": "勝相佛母；尊勝佛母",
+    "english": "Uṣṇīṣavijayā (abbreviated title); Victorious Mother"
+  },
+  {
     "tangut": "𘍦𗤋",
     "chinese": "无形",
     "english": "formless, shapeless; signless, Non-representational Yogācāra (Skt. nirākāra)"
@@ -76860,6 +77320,11 @@
     "english": "increase or decrease"
   },
   {
+    "tangut": "𘎲𘞵𘓺𘟙",
+    "chinese": "增長天王",
+    "english": "Virūḍhaka; Guardian King of the South"
+  },
+  {
     "tangut": "𘎳𗂥",
     "chinese": "初生",
     "english": "newborn"
@@ -77548,6 +78013,11 @@
     "tangut": "𘏞𘛛𗹡𗹬𗒛",
     "chinese": "菩萨乘",
     "english": "Bodhisattva vehicle (Skt. bodhisattvayāna)"
+  },
+  {
+    "tangut": "𘏞𘛛𗹡𗹬𗗙𘝦𘂤𘃽𗡶",
+    "chinese": "《入菩提行論》",
+    "english": "Bodhicaryāvatāra (Entering the Way of the Bodhisattva)"
   },
   {
     "tangut": "𘏞𘛛𘈬𗦺",
@@ -78663,6 +79133,16 @@
     "tangut": "𘐬𗏫",
     "chinese": "棍棒",
     "english": "stick"
+  },
+  {
+    "tangut": "𘐬𗘍𗕣𗴧",
+    "chinese": "青杖忿怒；藍杖明王",
+    "english": "Nīladaṇḍa; Blue-Staff Wrathful Deity"
+  },
+  {
+    "tangut": "𘐬𗘍𗕣𗴧𘟙",
+    "chinese": "青杖忿怒王；藍杖明王",
+    "english": "Nīladaṇḍa Krodharāja; Blue-Staff Wrathful King"
   },
   {
     "tangut": "𘐬𗡅",
@@ -80813,6 +81293,16 @@
     "tangut": "𘒮𘇎",
     "chinese": "镇压",
     "english": "repression"
+  },
+  {
+    "tangut": "𘒮𘒩𘕤",
+    "chinese": "乞忍納；祈請寬恕儀軌過失",
+    "english": "requesting forbearance for ritual omissions or errors"
+  },
+  {
+    "tangut": "𘒮𘒩𘕤𗖍",
+    "chinese": "乞忍納頌",
+    "english": "verses requesting forbearance (concluding ritual section)"
   },
   {
     "tangut": "𘒮𘒵",
@@ -83055,6 +83545,11 @@
     "english": "heaven's prison"
   },
   {
+    "tangut": "𘓺𗸮𗷅𘋨",
+    "chinese": "帝釋天主；天主帝釋",
+    "english": "Śakra, Lord of the Gods (principal interlocutor of the Uṣṇīṣavijayādhāraṇīsūtra)"
+  },
+  {
     "tangut": "𘓺𗹦",
     "chinese": "皇天",
     "english": "god"
@@ -84800,6 +85295,11 @@
     "english": "confession"
   },
   {
+    "tangut": "𘕋𗍓𗛆",
+    "chinese": "懺罪支；懺悔支（七支供之一）",
+    "english": "branch of confession of faults (in the Seven-Branch Offering)"
+  },
+  {
     "tangut": "𘕋𗍝",
     "chinese": "罪刑",
     "english": "crimes"
@@ -85533,6 +86033,11 @@
     "tangut": "𘕕𘏨",
     "chinese": "三宝",
     "english": "Three Jewels (Buddha, Dharma, Saṃgha; Skt. triratna)"
+  },
+  {
+    "tangut": "𘕕𘏨𗁦𗡙𗡶",
+    "chinese": "高讚三寶法",
+    "english": "rite of exalted praise to the Three Jewels"
   },
   {
     "tangut": "𘕕𘒎",
@@ -89675,6 +90180,11 @@
     "english": "wind blows"
   },
   {
+    "tangut": "𘚶𗦁𗇫𗡶𘄴𗑾",
+    "chinese": "《治風礙劑門》",
+    "english": "Essential Instructions on Remedying Wind-Channel Obstacles"
+  },
+  {
     "tangut": "𘚶𗨭",
     "chinese": "伤风病症",
     "english": "cold disease"
@@ -89768,6 +90278,11 @@
     "tangut": "𘚶𘔶",
     "chinese": "煸𫖔",
     "english": "stir-fried"
+  },
+  {
+    "tangut": "𘚶𘕴",
+    "chinese": "風隅；西北方（風天方位）",
+    "english": "northwest; wind-corner (directional position of Vāyu in maṇḍala)"
   },
   {
     "tangut": "𘚶𘙹",
@@ -90008,6 +90523,11 @@
     "tangut": "𘛂𘕧",
     "chinese": "游行",
     "english": "parade"
+  },
+  {
+    "tangut": "𘛂𘝿𗀌",
+    "chinese": "彌戾車；邊地野人",
+    "english": "mleccha; borderland barbarian (phonetic transcription)"
   },
   {
     "tangut": "𘛂𘝿𗵻",
@@ -91715,6 +92235,11 @@
     "english": "power of great compassion (Skt. mahākaruṇābala)"
   },
   {
+    "tangut": "𘜶𗈁𗰜𘓞",
+    "chinese": "大悲本願",
+    "english": "original vow of great compassion"
+  },
+  {
     "tangut": "𘜶𗍚",
     "chinese": "大惭",
     "english": "ashamed"
@@ -91763,6 +92288,11 @@
     "tangut": "𘜶𗓦𗤱",
     "chinese": "大密咒",
     "english": "great secret mantra; Mahamantra (Skt. mahāmantra)"
+  },
+  {
+    "tangut": "𘜶𗓦𗥺𗒐𗧯𗖰𗚩",
+    "chinese": "《大密咒受持經》",
+    "english": "Mahāmantrānudhāriṇī Sūtra (one of the Pañcarakṣā)"
   },
   {
     "tangut": "𘜶𗓦𘞌𗣃",
@@ -91858,6 +92388,11 @@
     "tangut": "𘜶𗣼𗫔𗎭",
     "chinese": "大德寺（寺庙）",
     "english": "Dade (monastery / temple)"
+  },
+  {
+    "tangut": "𘜶𗣼𘉐𗗚",
+    "chinese": "大功德海",
+    "english": "great ocean of meritorious qualities"
   },
   {
     "tangut": "𘜶𗣼𘓺𗴢𗤛",
@@ -92095,6 +92630,11 @@
     "english": "Dafatian (monastery / temple)"
   },
   {
+    "tangut": "𘜶𗹙𘆊𗨻",
+    "chinese": "大法根源；大法所生處",
+    "english": "source of the great Dharma"
+  },
+  {
     "tangut": "𘜶𗹡𗸐",
     "chinese": "大勇勤",
     "english": "great heroic vigor; great diligence (Skt. mahāvīrya)"
@@ -92158,6 +92698,11 @@
     "tangut": "𘜶𘀝",
     "chinese": "大饥",
     "english": "big"
+  },
+  {
+    "tangut": "𘜶𘂀𗌗𗫔𗎭",
+    "chinese": "大度民寺（西夏皇家大寺）",
+    "english": "Dadu Min Monastery (major Tangut imperial Buddhist monastery)"
   },
   {
     "tangut": "𘜶𘃡",
@@ -92348,6 +92893,11 @@
     "tangut": "𘜶𘝦",
     "chinese": "大业",
     "english": "great cause"
+  },
+  {
+    "tangut": "𘜶𘞐𘊳𗖰𗚩",
+    "chinese": "《大寒林經》",
+    "english": "Mahāśītavatī Sūtra (one of the Pañcarakṣā)"
   },
   {
     "tangut": "𘜶𘟏𗪺",
@@ -94415,6 +94965,11 @@
     "english": "true liberation; authentic emancipation"
   },
   {
+    "tangut": "𘞌𗬢𗸁",
+    "chinese": "實堅固；堅實",
+    "english": "truly firm and steadfast"
+  },
+  {
     "tangut": "𘞌𗯩",
     "chinese": "处实",
     "english": "real"
@@ -94513,6 +95068,11 @@
     "tangut": "𘞗𗥺",
     "chinese": "明咒",
     "english": "vidyamantra; knowledge-mantra (Skt. vidyāmantra; Tib. rig sngags)"
+  },
+  {
+    "tangut": "𘞗𗥺𘟙𗶈𘜶𗀝𗀪𗖰𗚩",
+    "chinese": "《佛母大孔雀明王經》",
+    "english": "Mahāmāyūrī Vidyārājñī Sūtra (Great Peacock Queen of Spells)"
   },
   {
     "tangut": "𘞗𗺉",
@@ -94843,6 +95403,11 @@
     "tangut": "𘞵𗧬",
     "chinese": "长大",
     "english": "grow up"
+  },
+  {
+    "tangut": "𘞵𘁂𗠝𘀍𘃕",
+    "chinese": "拶也阿難捺（西夏傳法上師）",
+    "english": "Jayānanda (Kashmiri paṇḍita and master active in Tangut Xia)"
   },
   {
     "tangut": "𘞵𘃸",

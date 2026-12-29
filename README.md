@@ -6,7 +6,7 @@ A Tangut dictionary
 | 文件 | 内容 | 条数 |
 | --- | --- | ---: |
 | `characters.json` | 单字 | 6,074 |
-| `words.json` | 词汇（两字及以上，含新增西夏佛典词汇 1,292 条） | 19,932 |
+| `words.json` | 词汇（两字及以上，含新增西夏佛典词汇 1,125 条） | 19,765 |
 
 两个文件都是数组，按 Unicode 码位排序，同一个字或词只出现一次。每条有三个字段：
 
@@ -40,7 +40,7 @@ A Tangut dictionary
 | `sources/han_xiaomang_characters.json` | 补录整理：韩小忙《西夏文词典》单字条 | 5,819 字头 / 6,174 条 | 30.1 MB |
 | `sources/han_xiaomang_words.json` | 补录整理：韩小忙《西夏文词典》复词条 | 19,035 词 | 21.5 MB |
 | `sources/li_fanwen_characters.json` | 补录整理：李范文《简明夏汉字典》单字条（OCR 校录稿） | 4,420 字头 / 4,505 条 | 3.4 MB |
-| `sources/buddhist_lexicon.json` | 西夏语佛教词汇库（v2.4.0 · 含 1,644 条藏文对译、764 条梵文对译） | 2,162 条 | 0.7 MB |
+| `sources/buddhist_lexicon.json` | 西夏语佛教词汇库（v2.4.0 · 含 1,389 条藏文对译、739 条梵文对译） | 1,866 条 | 0.65 MB |
 | `sources/verb_dictionary.json` | 西夏语动词词典（含 A/B 词干交替、自他性、趋向前缀、论元框架） | 831 条 | 0.7 MB |
 
 ### 数据结构说明

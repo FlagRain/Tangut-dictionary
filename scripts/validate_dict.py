@@ -99,6 +99,20 @@ def check_structured_source(path: Path, errors: list[str]) -> None:
             errors,
             f"{path.relative_to(ROOT)}: totalEntries ({data['totalEntries']}) != len(entries) ({len(entries)})",
         )
+    if path.name == "buddhist_lexicon.json":
+        top_allow = {"𗢪𗫂𘊹𘃜𘃸𗶴"}
+        trailing_clitics = set("𗫂𘘣𘘥𘃞𗳒𗗙𘅍𗖌")
+        leading_clitics = set("𗫂𗗙𗳒𘃞𘘣𘘥𗖀")
+        for e in entries:
+            t = e.get("t", "")
+            if len(t) < 2:
+                fail(errors, f"{path.relative_to(ROOT)}: 1-char headword '{t}' not allowed in Buddhist compound lexicon")
+            if "𗫂" in t and t not in top_allow:
+                fail(errors, f"{path.relative_to(ROOT)}: disallowed topic marker 𗫂 in '{t}'")
+            if t and t[-1] in trailing_clitics:
+                fail(errors, f"{path.relative_to(ROOT)}: disallowed trailing grammatical clitic in '{t}'")
+            if t and t[0] in leading_clitics:
+                fail(errors, f"{path.relative_to(ROOT)}: disallowed leading grammatical clitic in '{t}'")
     print(f"OK {path.relative_to(ROOT)}: {len(entries):,} entries ({size/1024/1024:.2f} MB)")
 
 

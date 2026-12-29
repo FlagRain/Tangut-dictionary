@@ -350,6 +350,11 @@
     "english": "request"
   },
   {
+    "tangut": "𗀔𗬵",
+    "chinese": "上浮",
+    "english": "Float up"
+  },
+  {
     "tangut": "𗀔𘒰",
     "chinese": "大氅",
     "english": "cloak"
@@ -413,6 +418,11 @@
     "tangut": "𗀚𘘚",
     "chinese": "导师",
     "english": "spiritual teacher; guide (Skt. śāstṛ)"
+  },
+  {
+    "tangut": "𗀚𘘚𗇋𘞪",
+    "chinese": "导师者独",
+    "english": ""
   },
   {
     "tangut": "𗀚𘘝",
@@ -483,6 +493,11 @@
     "tangut": "𗀥𗈈",
     "chinese": "蛋卵",
     "english": "egg"
+  },
+  {
+    "tangut": "𗀥𗿋",
+    "chinese": "孵卵",
+    "english": "Incubate eggs"
   },
   {
     "tangut": "𗀧𗠖",
@@ -628,6 +643,11 @@
     "tangut": "𗀺𘎶",
     "chinese": "屈指",
     "english": "flexure fingers"
+  },
+  {
+    "tangut": "𗀺𘘃",
+    "chinese": "咬指",
+    "english": "Bite your finger"
   },
   {
     "tangut": "𗀺𘜮",
@@ -860,9 +880,24 @@
     "english": "empty-handed"
   },
   {
+    "tangut": "𗁅𘍴",
+    "chinese": "入手",
+    "english": "Get it"
+  },
+  {
     "tangut": "𗁅𘏂",
     "chinese": "痉挛",
     "english": "spasm"
+  },
+  {
+    "tangut": "𗁅𘏩",
+    "chinese": "垂手",
+    "english": "Hands down"
+  },
+  {
+    "tangut": "𗁅𘐏",
+    "chinese": "動手",
+    "english": "hands-on"
   },
   {
     "tangut": "𗁅𘐒",
@@ -1375,6 +1410,11 @@
     "english": "buy meat warehouse"
   },
   {
+    "tangut": "𗁮𗗥",
+    "chinese": "賣肉",
+    "english": "Selling meat"
+  },
+  {
     "tangut": "𗁮𗗦",
     "chinese": "肉价",
     "english": "meat price"
@@ -1390,14 +1430,39 @@
     "english": "carrion"
   },
   {
+    "tangut": "𗁮𗡅",
+    "chinese": "食肉",
+    "english": "Carnivorous"
+  },
+  {
     "tangut": "𗁮𗢪",
     "chinese": "赤壁（地名）",
     "english": "Chibi (place name)"
   },
   {
+    "tangut": "𗁮𗮛",
+    "chinese": "分肉",
+    "english": "Divide meat"
+  },
+  {
     "tangut": "𗁮𗮝",
     "chinese": "肉块",
     "english": "meat cubes"
+  },
+  {
+    "tangut": "𗁮𗰸",
+    "chinese": "割肉",
+    "english": "Cut meat"
+  },
+  {
+    "tangut": "𗁮𘐠",
+    "chinese": "傷肉",
+    "english": "hurt meat"
+  },
+  {
+    "tangut": "𗁮𘒡",
+    "chinese": "燜肉",
+    "english": "Braised pork"
   },
   {
     "tangut": "𗁮𘔚",
@@ -1438,6 +1503,11 @@
     "tangut": "𗁲𗐉",
     "chinese": "毛发",
     "english": "mao"
+  },
+  {
+    "tangut": "𗁲𗜔",
+    "chinese": "（量論藏對譯：spulong）",
+    "english": "Tib. spulong"
   },
   {
     "tangut": "𗁲𗜭",
@@ -2355,6 +2425,11 @@
     "english": "king"
   },
   {
+    "tangut": "𗂧𘟙𗥥𘅣𗑠𗄛",
+    "chinese": "遇國王之訟事",
+    "english": "Tib. rgyal po'i gyod la thogs pa"
+  },
+  {
     "tangut": "𗂧𘟙𘜶",
     "chinese": "大国王",
     "english": "great king"
@@ -2605,9 +2680,19 @@
     "english": "clean official"
   },
   {
+    "tangut": "𗂸𗓁",
+    "chinese": "臣聞",
+    "english": "I heard"
+  },
+  {
     "tangut": "𗂸𗦉",
     "chinese": "臣妾",
     "english": "concubine"
+  },
+  {
+    "tangut": "𗂸𗫡",
+    "chinese": "",
+    "english": ""
   },
   {
     "tangut": "𗂸𗵘",
@@ -2628,6 +2713,11 @@
     "tangut": "𗂸𘂀",
     "chinese": "臣民",
     "english": "subjects"
+  },
+  {
+    "tangut": "𗂸𘃡",
+    "chinese": "為臣",
+    "english": "minister"
   },
   {
     "tangut": "𗂸𘄡",
@@ -2890,6 +2980,11 @@
     "english": "strong"
   },
   {
+    "tangut": "𗃎𗣗",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𗃎𗭍",
     "chinese": "强行",
     "english": "forcibly"
@@ -2988,6 +3083,11 @@
     "tangut": "𗃗𗵫",
     "chinese": "逊星",
     "english": "xunxing"
+  },
+  {
+    "tangut": "𗃘𗎭",
+    "chinese": "试译：清净适意的居所",
+    "english": ""
   },
   {
     "tangut": "𗃘𗣀",
@@ -3500,9 +3600,24 @@
     "english": "vertical convergence"
   },
   {
+    "tangut": "𗄈𗫡",
+    "chinese": "起止",
+    "english": "Start and end"
+  },
+  {
+    "tangut": "𗄈𗬁",
+    "chinese": "起止",
+    "english": "Start and end"
+  },
+  {
     "tangut": "𗄊𗄊",
     "chinese": "全都",
     "english": "completely"
+  },
+  {
+    "tangut": "𗄊𗟨",
+    "chinese": "皆取、全取",
+    "english": "Tib. yongs su blangs pa"
   },
   {
     "tangut": "𗄊𗧯",
@@ -3510,9 +3625,24 @@
     "english": "dharani; retention; mnemonic incantation (Skt. dhāraṇī; Tib. gzungs)"
   },
   {
+    "tangut": "𗄊𗶻𘚻",
+    "chinese": "皆悉隨喜（隨喜支）",
+    "english": "rejoicing branch of seven-branch offering"
+  },
+  {
     "tangut": "𗄊𘅜𗫏𘜀",
     "chinese": "普施童子",
     "english": "Sanatkumāra; Ever-Youthful One (Skt. Sanatkumāra)"
+  },
+  {
+    "tangut": "𗄊𘕋𗍓",
+    "chinese": "悉皆懺悔（懺悔支）",
+    "english": "confession branch of seven-branch offering"
+  },
+  {
+    "tangut": "𗄊𘟀",
+    "chinese": "皆見",
+    "english": "Tib. yongs su mthong ba"
   },
   {
     "tangut": "𗄋𗐺",
@@ -3543,6 +3673,11 @@
     "tangut": "𗄑𗄑𗄻𗥤",
     "chinese": "一切智、一切知者",
     "english": "omniscience; omniscient one (Skt. sarvajña; Tib. thams cad mkhyen pa)"
+  },
+  {
+    "tangut": "𗄑𗄑𗥔𗗙𗨨𗹰𗋕𘜔",
+    "chinese": "彼等一切之眷屬",
+    "english": "Tib. thams cad dang ldan pa'i 'khor de"
   },
   {
     "tangut": "𗄑𗄑𘄡",
@@ -3780,6 +3915,11 @@
     "english": "Bingzhou (place name)"
   },
   {
+    "tangut": "𗄱𗨨𗉅",
+    "chinese": "毗卢遮那",
+    "english": ""
+  },
+  {
     "tangut": "𗄱𗨨𗉅𘀍",
     "chinese": "毗卢遮那、大日如来",
     "english": "Vairocana Buddha (Skt. Vairocana)"
@@ -3790,9 +3930,19 @@
     "english": "Master Vairocana (Vairotsana, early Tibetan translator; Skt. Vairocana)"
   },
   {
+    "tangut": "𗄱𗨨𗉅𘀍𘘣",
+    "chinese": "毗卢遮那",
+    "english": ""
+  },
+  {
     "tangut": "𗄴𗄴",
     "chinese": "双双",
     "english": "double double"
+  },
+  {
+    "tangut": "𗄴𗑾",
+    "chinese": "教授／教誡",
+    "english": "instruction; precept"
   },
   {
     "tangut": "𗄴𗫻",
@@ -4290,9 +4440,19 @@
     "english": "twelve division days"
   },
   {
+    "tangut": "𗅆𘃡",
+    "chinese": "定為",
+    "english": "set as"
+  },
+  {
     "tangut": "𗅆𘉥",
     "chinese": "必中",
     "english": "must hit"
+  },
+  {
+    "tangut": "𗅆𘕿𗋚𗣈",
+    "chinese": "從定而起",
+    "english": "Tib. yang dag 'jog las langs te"
   },
   {
     "tangut": "𗅆𘘚",
@@ -4343,6 +4503,16 @@
     "tangut": "𗅉𗏣",
     "chinese": "然后",
     "english": "then"
+  },
+  {
+    "tangut": "𗅉𗣛𗫡𗄼",
+    "chinese": "又來至本處",
+    "english": "Tib. phyir 'dir 'ong ba"
+  },
+  {
+    "tangut": "𗅉𗣜𗫡𗄼",
+    "chinese": "又來至本處",
+    "english": "Tib. phyir 'dir 'ong ba"
   },
   {
     "tangut": "𗅉𗣦",
@@ -4430,6 +4600,11 @@
     "english": "without remainder; completely; entirely (Skt. aśeṣa)"
   },
   {
+    "tangut": "𗅋𗈦𘇄𗄪",
+    "chinese": "錯亂",
+    "english": "Tib. gal bami'khrul pacan"
+  },
+  {
     "tangut": "𗅋𗍫",
     "chinese": "不二、不二法",
     "english": "non-duality; non-dual Dharma (Skt. advaya; Tib. gnyis su med pa)"
@@ -4470,6 +4645,11 @@
     "english": "unwholesome sin; evil transgression (Tib. mi dge ba'i sdig pa)"
   },
   {
+    "tangut": "𗅋𗯮𗏣",
+    "chinese": "同品",
+    "english": "Tib. mimthun pa'i phyogs"
+  },
+  {
     "tangut": "𗅋𗳜𗆮",
     "chinese": "不退转",
     "english": "irreversible (on the bodhisattva path; Skt. avaivartika)"
@@ -4508,6 +4688,11 @@
     "tangut": "𗅓𗲞",
     "chinese": "月山",
     "english": "moon mountain"
+  },
+  {
+    "tangut": "𗅔𗤋",
+    "chinese": "無非",
+    "english": "nothing more than"
   },
   {
     "tangut": "𗅔𗦻",
@@ -5055,6 +5240,11 @@
     "english": "fire of desire; flame of lust (Skt. kāmāgni; Tib. 'dod pa'i me)"
   },
   {
+    "tangut": "𗅴𗜐𘔉𗯼",
+    "chinese": "欲火燃燒",
+    "english": "Tib. 'dod pa'i me mched pa"
+  },
+  {
     "tangut": "𗅴𗣎𗊓",
     "chinese": "贪泉",
     "english": "greedy spring"
@@ -5525,6 +5715,11 @@
     "english": "Niyi (title of nobility)"
   },
   {
+    "tangut": "𗆤𘜔",
+    "chinese": "諸諦（四聖諦等）",
+    "english": "the truths"
+  },
+  {
     "tangut": "𗆦𗺈",
     "chinese": "凹凸",
     "english": "concave and convex"
@@ -5823,6 +6018,11 @@
     "tangut": "𗆼𗦁",
     "chinese": "疑碍",
     "english": "doubt"
+  },
+  {
+    "tangut": "𗆼𗦇",
+    "chinese": "（量論藏對譯：thetshom）",
+    "english": "Tib. thetshom"
   },
   {
     "tangut": "𗆼𗧤",
@@ -6135,6 +6335,11 @@
     "english": "stretch"
   },
   {
+    "tangut": "𗇖𗄑𗄑𘕿𘞌𗇘",
+    "chinese": "系缚一切于实解脱",
+    "english": ""
+  },
+  {
     "tangut": "𗇖𗨨",
     "chinese": "缠缚",
     "english": "entanglement"
@@ -6265,6 +6470,11 @@
     "english": "random"
   },
   {
+    "tangut": "𗇬𘃡",
+    "chinese": "亂動",
+    "english": "tamper"
+  },
+  {
     "tangut": "𗇬𘎪",
     "chinese": "乱说",
     "english": "nonsense"
@@ -6293,6 +6503,11 @@
     "tangut": "𗇮𗰞",
     "chinese": "黑影",
     "english": "shadow"
+  },
+  {
+    "tangut": "𗇮𗱝",
+    "chinese": "",
+    "english": ""
   },
   {
     "tangut": "𗇮𗴭",
@@ -6413,6 +6628,11 @@
     "tangut": "𗈁𗆪",
     "chinese": "节哀",
     "english": "condolences"
+  },
+  {
+    "tangut": "𗈁𗖀𗖵𗜓",
+    "chinese": "大悲随应现",
+    "english": ""
   },
   {
     "tangut": "𗈁𗤶",
@@ -6930,6 +7150,11 @@
     "english": "one side"
   },
   {
+    "tangut": "𗈪𗏣𗋚𗶠",
+    "chinese": "一面坐下、退坐一面",
+    "english": "Tib. phyogs gcig tu 'dug pa"
+  },
+  {
     "tangut": "𗈪𗑁",
     "chinese": "一样：同样",
     "english": "same: same"
@@ -7043,6 +7268,11 @@
     "tangut": "𗈪𗢶",
     "chinese": "一遍",
     "english": "once"
+  },
+  {
+    "tangut": "𗈪𗢶𗋚𘆖",
+    "chinese": "已誦一遍",
+    "english": "Tib. lan cig bklags pa"
   },
   {
     "tangut": "𗈪𗣃",
@@ -7248,6 +7478,11 @@
     "tangut": "𗈪𘆝",
     "chinese": "一马",
     "english": "yima"
+  },
+  {
+    "tangut": "𗈪𘆨𘛣",
+    "chinese": "阿底峽（尊者）",
+    "english": "Atiśa Dīpaṃkaraśrījñāna"
   },
   {
     "tangut": "𗈪𘇳",
@@ -8010,6 +8245,11 @@
     "english": "fever"
   },
   {
+    "tangut": "𗉅𗥓𗀘",
+    "chinese": "染熱病",
+    "english": "Tib. tsha ba'i nad kyis nyen pa"
+  },
+  {
     "tangut": "𗉅𗥓𗇫𗡶𘄴𗑾",
     "chinese": "《治热病法要门》",
     "english": "\"the key door to treating heat diseases\""
@@ -8023,6 +8263,11 @@
     "tangut": "𗉅𗵝",
     "chinese": "冷暖",
     "english": "cold and warm"
+  },
+  {
+    "tangut": "𗉅𘀍",
+    "chinese": "毗卢遮那",
+    "english": ""
   },
   {
     "tangut": "𗉅𘃕",
@@ -8785,6 +9030,11 @@
     "english": "scheming"
   },
   {
+    "tangut": "𗉣𗧀",
+    "chinese": "心識，唯……",
+    "english": ""
+  },
+  {
     "tangut": "𗉣𗪳",
     "chinese": "皮嵬（封号）",
     "english": "Piwei (title of nobility)"
@@ -8833,6 +9083,11 @@
     "tangut": "𗉣𘂬",
     "chinese": "有谋",
     "english": "scheming"
+  },
+  {
+    "tangut": "𗉣𘃸𗭪",
+    "chinese": "增長覺慧",
+    "english": "Tib. blo 'phel ba"
   },
   {
     "tangut": "𗉣𘄡",
@@ -9020,9 +9275,19 @@
     "english": "solo play"
   },
   {
+    "tangut": "𗉷𗤶𗷰𗩱",
+    "chinese": "能除邪心",
+    "english": "Tib. log pa'i sems bsal 'gyur"
+  },
+  {
     "tangut": "𗉷𗥤",
     "chinese": "颠倒解、错解",
     "english": "erroneous understanding; inverted cognition (Skt. viparyāsa)"
+  },
+  {
+    "tangut": "𗉷𗥤𗄈",
+    "chinese": "顛倒解起（錯解）",
+    "english": ""
   },
   {
     "tangut": "𗉺𗉔",
@@ -9188,6 +9453,11 @@
     "tangut": "𗊂𘘚",
     "chinese": "舟师、船夫",
     "english": "boatman; ferryman (Tib. mnyan pa)"
+  },
+  {
+    "tangut": "𗊂𘘚𗊂𗹪𗍊",
+    "chinese": "如舟師毁舟",
+    "english": "Tib. mnyan pa gru zhig bzhin"
   },
   {
     "tangut": "𗊂𘜶",
@@ -10005,6 +10275,11 @@
     "english": "\"the great poem \""
   },
   {
+    "tangut": "𗊱𘃡",
+    "chinese": "作詩",
+    "english": "write poetry"
+  },
+  {
     "tangut": "𗊱𘃨",
     "chinese": "为诗",
     "english": "for poetry"
@@ -10480,6 +10755,11 @@
     "english": "situation"
   },
   {
+    "tangut": "𗋒𗦇",
+    "chinese": "所量",
+    "english": "Tib. gzhal byanyid"
+  },
+  {
     "tangut": "𗋒𘙄",
     "chinese": "损失（“𗋒𘙄”直译“茎坏”，指事物的主体已坏，故意译为“损失”）",
     "english": "loss (Tangut compound literally 'broken stem', meaning the main body is damaged, hence 'loss')"
@@ -10530,6 +10810,11 @@
     "english": "thus; in that very way (Tib. de bzhin du)"
   },
   {
+    "tangut": "𗋕𗋸𗅉",
+    "chinese": "然後",
+    "english": "Then"
+  },
+  {
     "tangut": "𗋕𗌮",
     "chinese": "彼即、如是、真如",
     "english": "reality; thatness; suchness (Skt. tattva)"
@@ -10545,9 +10830,59 @@
     "english": "therefore; since it is so (Tib. de lta bas na)"
   },
   {
+    "tangut": "𗋕𗐱",
+    "chinese": "彼人",
+    "english": "That person"
+  },
+  {
+    "tangut": "𗋕𗑠𘙰𗴭",
+    "chinese": "與彼相同",
+    "english": "Tib. de dang 'dra ba"
+  },
+  {
+    "tangut": "𗋕𗑩𗧘𗷰𘎪",
+    "chinese": "解釋遮遣彼宗義",
+    "english": ""
+  },
+  {
     "tangut": "𗋕𗖵",
     "chinese": "若是、因此；真如",
     "english": "thus; therefore; suchness (Skt. tathatva; Tib. de ltar na)"
+  },
+  {
+    "tangut": "𗋕𗖵𗄈",
+    "chinese": "（量論藏對譯：de lasbyung ba）",
+    "english": "Tib. de lasbyung ba"
+  },
+  {
+    "tangut": "𗋕𗖵𘅍𗌭𘛐",
+    "chinese": "如是則、是故",
+    "english": "Tib. de lta bas na"
+  },
+  {
+    "tangut": "𗋕𗗙𗨉",
+    "chinese": "爾時",
+    "english": "Tib. de'i tshe"
+  },
+  {
+    "tangut": "𗋕𗗙𗼫𘃡",
+    "chinese": "爾時",
+    "english": "Tib. de'i tshe"
+  },
+  {
+    "tangut": "𗋕𗗙𘝵𗎫",
+    "chinese": "自體／自性",
+    "english": "Tib. de'ibdag nyid"
+  },
+  {
+    "tangut": "𗋕𗗙𘝵𘓷",
+    "chinese": "自體／自性",
+    "english": "Tib. de'ibdag nyid"
+  },
+  {
+    "tangut": "𗋕𗟲",
+    "chinese": "其言",
+    "english": "His words"
   },
   {
     "tangut": "𗋕𗡶",
@@ -10555,14 +10890,109 @@
     "english": "natural"
   },
   {
+    "tangut": "𗋕𗡸",
+    "chinese": "其婦",
+    "english": "his wife"
+  },
+  {
+    "tangut": "𗋕𗤒",
+    "chinese": "其年",
+    "english": "Its year"
+  },
+  {
+    "tangut": "𗋕𗧁",
+    "chinese": "其才",
+    "english": "Their talent"
+  },
+  {
+    "tangut": "𗋕𗧘",
+    "chinese": "其",
+    "english": "Its"
+  },
+  {
+    "tangut": "𗋕𗫌",
+    "chinese": "其家",
+    "english": "Their home"
+  },
+  {
+    "tangut": "𗋕𗯩",
+    "chinese": "其處",
+    "english": "its place"
+  },
+  {
+    "tangut": "𗋕𗵘",
+    "chinese": "其道",
+    "english": "Its way"
+  },
+  {
+    "tangut": "𗋕𗾞",
+    "chinese": "是日",
+    "english": "That day"
+  },
+  {
+    "tangut": "𗋕𗿧𘘚",
+    "chinese": "此藥師",
+    "english": ""
+  },
+  {
+    "tangut": "𗋕𗿳",
+    "chinese": "其時",
+    "english": "at that time"
+  },
+  {
+    "tangut": "𗋕𗿳𘓐",
+    "chinese": "時人",
+    "english": "Time people"
+  },
+  {
     "tangut": "𗋕𘅍",
     "chinese": "此后、尔时",
     "english": "thereafter; at that time (Tib. de nas)"
   },
   {
+    "tangut": "𗋕𘅣",
+    "chinese": "其事",
+    "english": "Its matter"
+  },
+  {
+    "tangut": "𗋕𘅫",
+    "chinese": "其職",
+    "english": "his job"
+  },
+  {
+    "tangut": "𗋕𘇂",
+    "chinese": "其中",
+    "english": "Among them"
+  },
+  {
+    "tangut": "𗋕𘎪",
+    "chinese": "其言",
+    "english": "His words"
+  },
+  {
     "tangut": "𗋕𘒣",
     "chinese": "彼言、如是",
     "english": "those words; thus spoken (Tib. de skad)"
+  },
+  {
+    "tangut": "𗋕𘓐",
+    "chinese": "彼人",
+    "english": "That person"
+  },
+  {
+    "tangut": "𗋕𘔮",
+    "chinese": "其物",
+    "english": "Its object"
+  },
+  {
+    "tangut": "𗋕𘕋",
+    "chinese": "其罪",
+    "english": "Their crimes"
+  },
+  {
+    "tangut": "𗋕𘕿𗋚𗧊",
+    "chinese": "（量論藏對譯：de lasbyung ba）",
+    "english": "Tib. de lasbyung ba"
   },
   {
     "tangut": "𗋕𘛲𗨨",
@@ -10573,6 +11003,11 @@
     "tangut": "𗋕𘜔",
     "chinese": "彼等",
     "english": "those; they (Tib. de dag)"
+  },
+  {
+    "tangut": "𗋕𘞌",
+    "chinese": "其實",
+    "english": "actually"
   },
   {
     "tangut": "𗋖𗐐",
@@ -10640,6 +11075,11 @@
     "english": "Wucang (Tangut surname)"
   },
   {
+    "tangut": "𗋚𗈲𗹦𗼻𗍊",
+    "chinese": "遠如天地之隔",
+    "english": "Tib. ring 'gyur gnam sa bzhin"
+  },
+  {
     "tangut": "𗋚𗍊",
     "chinese": "犹如",
     "english": "as if"
@@ -10648,6 +11088,11 @@
     "tangut": "𗋚𗦎",
     "chinese": "过去",
     "english": "past; bygone (Skt. atīta)"
+  },
+  {
+    "tangut": "𗋚𗷰𗧘𗰖𗨨𘎪",
+    "chinese": "解釋總攝遮遣之義",
+    "english": ""
   },
   {
     "tangut": "𗋛𗋫",
@@ -10728,6 +11173,11 @@
     "tangut": "𗋪𗹰",
     "chinese": "周围",
     "english": "around"
+  },
+  {
+    "tangut": "𗋪𗹰𗑠𗈪𗡶",
+    "chinese": "第四轮功德",
+    "english": ""
   },
   {
     "tangut": "𗋪𗼻",
@@ -10895,6 +11345,11 @@
     "english": "then"
   },
   {
+    "tangut": "𗋸𗜍𗧓",
+    "chinese": "恐殺我",
+    "english": "Tib. bdag ni bsad par 'gyur du 'ong"
+  },
+  {
     "tangut": "𗋻𗞁",
     "chinese": "桥柱",
     "english": "bridge column"
@@ -10973,6 +11428,11 @@
     "tangut": "𗋽𗉅",
     "chinese": "热水",
     "english": "hot water"
+  },
+  {
+    "tangut": "𗋽𗉅𘒡𘟍𘗐𗡡𗕎",
+    "chinese": "熱水炭自息",
+    "english": "Tib. chu tshan me mur rang zhir chog"
   },
   {
     "tangut": "𗋽𗉝",
@@ -11260,6 +11720,11 @@
     "english": "makara; sea monster (Skt. makara; Tib. chu srin)"
   },
   {
+    "tangut": "𗋽𗹴𗁊𘊄",
+    "chinese": "兇惡摩竭魚",
+    "english": "Tib. chu srin ma rungs pa"
+  },
+  {
     "tangut": "𗋽𗹺",
     "chinese": "水落",
     "english": "falling water"
@@ -11358,6 +11823,11 @@
     "tangut": "𗋽𘆖",
     "chinese": "排水",
     "english": "drainage"
+  },
+  {
+    "tangut": "𗋽𘇂",
+    "chinese": "水中",
+    "english": "In the water"
   },
   {
     "tangut": "𗋽𘇂𗌡",
@@ -12005,6 +12475,11 @@
     "english": "real"
   },
   {
+    "tangut": "𗌮𗖵",
+    "chinese": "現前（藏語 mngon du 直譯）",
+    "english": "direct; manifestly present"
+  },
+  {
     "tangut": "𗌮𗗥",
     "chinese": "现卖",
     "english": "sell now"
@@ -12018,6 +12493,11 @@
     "tangut": "𗌮𗙼𗩾𘃪𗭼𘏋",
     "chinese": "现等觉、正等觉",
     "english": "fully and completely awakened (Skt. abhisaṃbuddha)"
+  },
+  {
+    "tangut": "𗌮𗙼𗩾𘃪𗭼𘏋𘕥",
+    "chinese": "現等覺、將證得成等正覺、將成佛",
+    "english": "Tib. mngon par rdzogs par 'tshang rgya bar 'gyur"
   },
   {
     "tangut": "𗌮𗜈",
@@ -13035,6 +13515,11 @@
     "english": "vajra hair (Skt. vajraroma)"
   },
   {
+    "tangut": "𗍥𘟙𗃬𗟻𘕫𗃬𗟻",
+    "chinese": "金刚令畏令怖畏",
+    "english": ""
+  },
+  {
     "tangut": "𗍥𘟙𗎷𗶠",
     "chinese": "金刚跏趺坐",
     "english": "vajra lotus posture (Skt. vajraparyaṅka)"
@@ -13120,6 +13605,11 @@
     "english": "Vajrasattva (Skt. Vajrasattva)"
   },
   {
+    "tangut": "𗍥𘟙𗿷",
+    "chinese": "金刚有",
+    "english": ""
+  },
+  {
     "tangut": "𗍥𘟙𘁙",
     "chinese": "金刚尖",
     "english": "vajra tip; vajra peak (Skt. vajrakoṭi)"
@@ -13130,9 +13620,19 @@
     "english": "Vajragarbha (Skt. Vajragarbha)"
   },
   {
+    "tangut": "𗍥𘟙𘜶",
+    "chinese": "金刚大",
+    "english": ""
+  },
+  {
     "tangut": "𗍥𘟙𘝵𗦳",
     "chinese": "金刚自在",
     "english": "Lord of the Vajra (Skt. Kuliśeśvara / Vajreśvara)"
+  },
+  {
+    "tangut": "𗍥𘟙𘞪𘞧",
+    "chinese": "金刚独一",
+    "english": ""
   },
   {
     "tangut": "𗍥𘟙𘟫",
@@ -13188,6 +13688,21 @@
     "tangut": "𗍫𗆤",
     "chinese": "二谛",
     "english": "Two Truths (conventional and ultimate; Skt. satyadvaya)"
+  },
+  {
+    "tangut": "𗍫𗆤𗗙𗧘",
+    "chinese": "二諦之義",
+    "english": ""
+  },
+  {
+    "tangut": "𗍫𗆤𗗙𘜔𘏒",
+    "chinese": "二諦之劃分",
+    "english": ""
+  },
+  {
+    "tangut": "𗍫𗆤𗗙𘝵𘓷",
+    "chinese": "二諦之體性",
+    "english": ""
   },
   {
     "tangut": "𗍫𗆤𘕿𘃽𗡶𗰜𗴺𗗙𗧘𘏒𘐆",
@@ -13510,9 +14025,19 @@
     "english": "two copies"
   },
   {
+    "tangut": "𗍫𘊲𘂤𗈪𘊲",
+    "chinese": "二分之一",
+    "english": "Half"
+  },
+  {
     "tangut": "𗍫𘋠",
     "chinese": "二种",
     "english": "two kinds"
+  },
+  {
+    "tangut": "𗍫𘋠𗗙𗜔𗅆",
+    "chinese": "二數決定（二諦數目決定）",
+    "english": "determination of the number two"
   },
   {
     "tangut": "𗍫𘋨",
@@ -13645,6 +14170,26 @@
     "english": "middle"
   },
   {
+    "tangut": "𗍳𗫡",
+    "chinese": "",
+    "english": ""
+  },
+  {
+    "tangut": "𗍳𘀆",
+    "chinese": "你他",
+    "english": "You him"
+  },
+  {
+    "tangut": "𗍳𘝦𘃡𘝶𗦜𘙌𗖢",
+    "chinese": "如汝所教",
+    "english": "Tib. ji ltar khyod kyis bstan pa"
+  },
+  {
+    "tangut": "𗍳𘝶𗦜𘙇𘎪",
+    "chinese": "如汝所說",
+    "english": "Tib. jiltar khyod kyis bstan pa"
+  },
+  {
     "tangut": "𗍶𗏇",
     "chinese": "刻字",
     "english": "engraving"
@@ -13775,6 +14320,11 @@
     "english": "Zhemao (Tangut surname)"
   },
   {
+    "tangut": "𗎀𘉒𘁂𗲁𗫍",
+    "chinese": "蔣揚扎西（妙音吉祥）",
+    "english": "'Jam dbyangs bkra shis (1502 Pillar One #10)"
+  },
+  {
     "tangut": "𗎃𗇣",
     "chinese": "厌恶",
     "english": "disgust"
@@ -13863,6 +14413,11 @@
     "tangut": "𗎇𗣒",
     "chinese": "肾",
     "english": "kidney"
+  },
+  {
+    "tangut": "𗎈𗌛",
+    "chinese": "",
+    "english": ""
   },
   {
     "tangut": "𗎈𗝐",
@@ -14063,6 +14618,16 @@
     "tangut": "𗎘𗧥",
     "chinese": "沿边",
     "english": "along the edge"
+  },
+  {
+    "tangut": "𗎘𗫡",
+    "chinese": "臨境",
+    "english": "presence"
+  },
+  {
+    "tangut": "𗎘𗰛",
+    "chinese": "逾境",
+    "english": "Crossing the border"
   },
   {
     "tangut": "𗎘𗱀",
@@ -14305,6 +14870,11 @@
     "english": "house ruler / planetary lord of a house (astrology)"
   },
   {
+    "tangut": "𗎭𗫻",
+    "chinese": "住，同義名、動詞之合詞，譯藏文住之敬語",
+    "english": "Tib. bzhugs pa"
+  },
+  {
     "tangut": "𗎭𗯝",
     "chinese": "迁家",
     "english": "move house"
@@ -14333,6 +14903,11 @@
     "tangut": "𗎭𘀦",
     "chinese": "宅舍",
     "english": "homes"
+  },
+  {
+    "tangut": "𗎭𘃡",
+    "chinese": "為宅",
+    "english": "for the house"
   },
   {
     "tangut": "𗎭𘐖",
@@ -14543,6 +15118,11 @@
     "tangut": "𗏁𗏹",
     "chinese": "五常",
     "english": "Five Constants (benevolence, righteousness, propriety, wisdom, trustworthiness)"
+  },
+  {
+    "tangut": "𗏁𗑉",
+    "chinese": "五眼",
+    "english": "five eyes"
   },
   {
     "tangut": "𗏁𗔇",
@@ -15040,6 +15620,11 @@
     "english": "Brahma (Skt. Brahmā; Tib. tshangs pa)"
   },
   {
+    "tangut": "𗏆𗹦𘕿𗫡",
+    "chinese": "至於梵天",
+    "english": "Tib. tshangs pa la thug pa"
+  },
+  {
     "tangut": "𗏆𗿖",
     "chinese": "樊英（人名）",
     "english": "Fan Ying (personal name)"
@@ -15240,6 +15825,11 @@
     "english": "thoracic ribs"
   },
   {
+    "tangut": "𗏘𘇂",
+    "chinese": "胸中",
+    "english": "In the chest"
+  },
+  {
     "tangut": "𗏘𘐴",
     "chinese": "捶胸",
     "english": "pounding chest"
@@ -15430,9 +16020,19 @@
     "english": "\"later han book\""
   },
   {
+    "tangut": "𗏣𗎫",
+    "chinese": "相／定義",
+    "english": "Tib. phyogs kyimtshan nyid"
+  },
+  {
     "tangut": "𗏣𗜈",
     "chinese": "方执、宗派偏执",
     "english": "sectarian bias; partisan clinging (Skt. pakṣagraha)"
+  },
+  {
+    "tangut": "𗏣𗴭",
+    "chinese": "宗／品",
+    "english": "Tib. phyogs ltarsnang ba"
   },
   {
     "tangut": "𗏣𗵢",
@@ -15638,6 +16238,11 @@
     "tangut": "𗏵𗆚𗫍𘜘",
     "chinese": "妙吉祥、文殊",
     "english": "Mañjuśrī (phonetic transcription; Skt. Mañjuśrī)"
+  },
+  {
+    "tangut": "𗏵𗆚𗫍𘜘𗡡𘀄𘓄",
+    "chinese": "妙吉祥",
+    "english": ""
   },
   {
     "tangut": "𗏵𗔔",
@@ -16040,6 +16645,11 @@
     "english": "get together"
   },
   {
+    "tangut": "𗐛𘇂",
+    "chinese": "座中",
+    "english": "In the seat"
+  },
+  {
     "tangut": "𗐜𗐍",
     "chinese": "覆盖",
     "english": "cover"
@@ -16225,6 +16835,11 @@
     "english": "court"
   },
   {
+    "tangut": "𗐯𘇂",
+    "chinese": "朝中",
+    "english": "Chaozhong"
+  },
+  {
     "tangut": "𗐯𘋳",
     "chinese": "朝服",
     "english": "court dress"
@@ -16283,6 +16898,11 @@
     "tangut": "𗐴𗮮",
     "chinese": "耳鼻",
     "english": "ear and nose"
+  },
+  {
+    "tangut": "𗐴𗰷",
+    "chinese": "洗耳",
+    "english": "Ear washing"
   },
   {
     "tangut": "𗐴𗸬",
@@ -17410,9 +18030,34 @@
     "english": "together with; jointly (Skt. sārdham)"
   },
   {
+    "tangut": "𗑠𗦬",
+    "chinese": "與……共",
+    "english": "With"
+  },
+  {
+    "tangut": "𗑠𗦬𗫻",
+    "chinese": "與共住、與…住一起；與共住、與⋯住一起",
+    "english": "Tib. dang thabs gcig tu bzhugs pa"
+  },
+  {
+    "tangut": "𗑠𗯮",
+    "chinese": "與……同",
+    "english": "With"
+  },
+  {
+    "tangut": "𗑠𘙰",
+    "chinese": "與……同",
+    "english": "With"
+  },
+  {
     "tangut": "𗑠𘜄",
     "chinese": "相同、等同",
     "english": "equal to; identical with (Tib. dang mtshungs pa)"
+  },
+  {
+    "tangut": "𗑠𘝇",
+    "chinese": "與……合",
+    "english": "Combine with"
   },
   {
     "tangut": "𗑡𗈰",
@@ -17605,6 +18250,11 @@
     "english": "slag removal"
   },
   {
+    "tangut": "𗑭𗋽",
+    "chinese": "軍糧／軍儲（西夏軍法史料）",
+    "english": "military provisions; army rations"
+  },
+  {
     "tangut": "𗑮𗔂",
     "chinese": "碟",
     "english": "disc"
@@ -17680,6 +18330,11 @@
     "english": "all"
   },
   {
+    "tangut": "𗑷𗄊𘋁𗈞",
+    "chinese": "完全除淨",
+    "english": "Tib. yongs su byang ba"
+  },
+  {
     "tangut": "𗑷𘘑",
     "chinese": "当嵬（封号）",
     "english": "Dangwei (title of nobility)"
@@ -17703,6 +18358,11 @@
     "tangut": "𗑻𗅭",
     "chinese": "脱节",
     "english": "disconnect"
+  },
+  {
+    "tangut": "𗑻𗆥𘜘𗴺𗋗",
+    "chinese": "（音）遨哩母，吉祥喜金剛之明妃",
+    "english": "Tib. gaurī"
   },
   {
     "tangut": "𗑼𗥐",
@@ -17818,6 +18478,11 @@
     "tangut": "𗒎𗨮",
     "chinese": "歌唱",
     "english": "sing"
+  },
+  {
+    "tangut": "𗒎𘃡",
+    "chinese": "作歌",
+    "english": "Compose songs"
   },
   {
     "tangut": "𗒐𗄭𗅲",
@@ -18008,6 +18673,16 @@
     "tangut": "𗒕𗇒",
     "chinese": "上吊（勒颈）",
     "english": "hanging (strangling)"
+  },
+  {
+    "tangut": "𗒕𗇒𘃡",
+    "chinese": "絞（死刑之一種）刑罰",
+    "english": "Hanging (a type of death penalty) penalty"
+  },
+  {
+    "tangut": "𗒕𗇒𘃡𗳒𘗐𗜍",
+    "chinese": "絞殺（死刑之一種）刑罰",
+    "english": "Strangulation (a type of death penalty) penalty"
   },
   {
     "tangut": "𗒕𗏘",
@@ -18485,6 +19160,11 @@
     "english": "seven catties"
   },
   {
+    "tangut": "𗒹𗴮𗣼𗟭",
+    "chinese": "七部量論（法稱量論七部）",
+    "english": "Seven Treatises on Epistemology by Dharmakīrti"
+  },
+  {
     "tangut": "𗒹𗵫",
     "chinese": "七星",
     "english": "seven stars"
@@ -18538,6 +19218,11 @@
     "tangut": "𗒹𘋠𗣼𘉐𘀼",
     "chinese": "《七種功德譚》",
     "english": "Discourse on the Seven Virtuous Qualities"
+  },
+  {
+    "tangut": "𗒹𘋠𗣼𘉐𘀼𘃞",
+    "chinese": "列宣說七功德譚",
+    "english": ""
   },
   {
     "tangut": "𗒹𘏨",
@@ -18615,6 +19300,11 @@
     "english": "wake up"
   },
   {
+    "tangut": "𗒾𘇂",
+    "chinese": "睡中",
+    "english": "In sleep"
+  },
+  {
     "tangut": "𗒿𘀄𘝞",
     "chinese": "《论语》",
     "english": "the analects of confucius"
@@ -18690,6 +19380,11 @@
     "english": "superimposition, augmentation"
   },
   {
+    "tangut": "𗓅𘎲𗤋𘔼",
+    "chinese": "增益无故",
+    "english": ""
+  },
+  {
     "tangut": "𗓆𗯗",
     "chinese": "变化",
     "english": "change"
@@ -18758,6 +19453,11 @@
     "tangut": "𗓈𗵝",
     "chinese": "暖衣",
     "english": "warm clothes"
+  },
+  {
+    "tangut": "𗓈𘃡",
+    "chinese": "做衣",
+    "english": "Make clothes"
   },
   {
     "tangut": "𗓈𘃰",
@@ -18843,6 +19543,11 @@
     "tangut": "𗓎𗡶",
     "chinese": "和法",
     "english": "and law"
+  },
+  {
+    "tangut": "𗓏𗦇𗟭",
+    "chinese": "所應觀",
+    "english": "Tib. lta ba'i 'os su 'gyur ba"
   },
   {
     "tangut": "𗓏𗦾",
@@ -19060,9 +19765,24 @@
     "english": "Lord of Secrets (Skt. Guhyendra)"
   },
   {
+    "tangut": "𗓦𗤱𘜶",
+    "chinese": "密咒大",
+    "english": ""
+  },
+  {
+    "tangut": "𗓦𗤱𘜶𗅲",
+    "chinese": "密咒大理",
+    "english": ""
+  },
+  {
     "tangut": "𗓦𗥺𗗙𘟙",
     "chinese": "密咒之王",
     "english": "King of Secret Mantras (Skt. mantrarāja)"
+  },
+  {
+    "tangut": "𗓦𗥺𘜶",
+    "chinese": "密咒大",
+    "english": ""
   },
   {
     "tangut": "𗓦𗦳",
@@ -19248,6 +19968,11 @@
     "tangut": "𗓰𘜶",
     "chinese": "深大",
     "english": "deep and vast; profound and great"
+  },
+  {
+    "tangut": "𗓱𘓐𗔯𗔼𘂮𗱀𘂎𗹰",
+    "chinese": "或人戰鬥為敵所圍",
+    "english": "Tib. gang zhig g.yul sprad dgra yis bskor ba"
   },
   {
     "tangut": "𗓳𗤨",
@@ -19810,6 +20535,11 @@
     "english": "diligent"
   },
   {
+    "tangut": "𗔝𘁂",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𗔞𗫑",
     "chinese": "牲畜",
     "english": "livestock"
@@ -20333,6 +21063,11 @@
     "tangut": "𗔼𘒎",
     "chinese": "战阵",
     "english": "battle formation"
+  },
+  {
+    "tangut": "𗔼𘒏𘝞",
+    "chinese": "法師玄奘，西夏文卷首固定譯者題署",
+    "english": ""
   },
   {
     "tangut": "𗔼𘒚",
@@ -21685,6 +22420,11 @@
     "english": "Maitreya (the future Buddha; Skt. Maitreya; Tib. byams pa)"
   },
   {
+    "tangut": "𗕿𗤳𗯨𗖻𘙇𘃡",
+    "chinese": "慈氏世尊造",
+    "english": ""
+  },
+  {
     "tangut": "𗕿𗤶",
     "chinese": "慈心",
     "english": "compassion"
@@ -21785,6 +22525,11 @@
     "english": "Commissioner; Chief Envoy; Grand Envoy (official title)"
   },
   {
+    "tangut": "𗖊𘃡",
+    "chinese": "為使",
+    "english": "In order to make"
+  },
+  {
     "tangut": "𗖊𘈧",
     "chinese": "转达",
     "english": "convey"
@@ -21868,6 +22613,11 @@
     "tangut": "𗖏𗤀",
     "chinese": "古时",
     "english": "ancient times"
+  },
+  {
+    "tangut": "𗖏𗪘𗏡𗎘𗤋",
+    "chinese": "始 ①② 终无边",
+    "english": ""
   },
   {
     "tangut": "𗖏𗫈",
@@ -22033,6 +22783,11 @@
     "tangut": "𗖚𗸢",
     "chinese": "萨埵",
     "english": "sentient being; essence (Skt. sattva)"
+  },
+  {
+    "tangut": "𗖚𗹳",
+    "chinese": "",
+    "english": ""
   },
   {
     "tangut": "𗖚𘎆",
@@ -22205,6 +22960,16 @@
     "english": "scold"
   },
   {
+    "tangut": "𗖣𗦇𗧠𗴴",
+    "chinese": "應斥責之欲樂",
+    "english": "Tib. 'dod pa'i yon tan smad pa"
+  },
+  {
+    "tangut": "𗖣𗦇𗧠𗴴𘐩",
+    "chinese": "捨棄應責之欲樂",
+    "english": "Tib. 'dod pa'i yon tan smad pa 'dor ba"
+  },
+  {
     "tangut": "𗖣𗱱",
     "chinese": "恫怨",
     "english": "intimidation"
@@ -22260,9 +23025,19 @@
     "english": "law"
   },
   {
+    "tangut": "𗖰𘏧",
+    "chinese": "敕令／律令（《天盛律令》）",
+    "english": "imperial decree; statutory code"
+  },
+  {
     "tangut": "𗖱𗗃",
     "chinese": "温乌梵语",
     "english": "wenwu sanskrit"
+  },
+  {
+    "tangut": "𗖱𗴟",
+    "chinese": "烏波缺缺（upadeśa）",
+    "english": "Skt. upadeśa"
   },
   {
     "tangut": "𗖳𗆃",
@@ -22360,6 +23135,11 @@
     "english": "to obey (obey)"
   },
   {
+    "tangut": "𗖵𗶻𗉛𗷫",
+    "chinese": "依随烦恼",
+    "english": ""
+  },
+  {
     "tangut": "𗖵𘆑",
     "chinese": "依止",
     "english": "dependent"
@@ -22378,6 +23158,21 @@
     "tangut": "𗖵𘐷",
     "chinese": "比量",
     "english": "inference; inferential valid cognition (Pramana logic; Skt. anumāna; Tib. rjes dpag)"
+  },
+  {
+    "tangut": "𗖵𘜔",
+    "chinese": "觀待",
+    "english": "Tib. ltos (v.)"
+  },
+  {
+    "tangut": "𗖶𘘣𗖶𗓁",
+    "chinese": "誰說誰聞",
+    "english": "Tib. su smra sus thos"
+  },
+  {
+    "tangut": "𗖶𘘥𗖶𗓁",
+    "chinese": "誰說誰聞",
+    "english": "Tib. su smra sus thos"
   },
   {
     "tangut": "𗖶𘞽",
@@ -22503,6 +23298,11 @@
     "tangut": "𗗈𘆖",
     "chinese": "诵读",
     "english": "recite, chant (scriptures)"
+  },
+  {
+    "tangut": "𗗈𘆖𗒐𗧯𗧠",
+    "chinese": "欲讀誦受持",
+    "english": "Tib. 'don pa dang 'chang bar 'dod pa"
   },
   {
     "tangut": "𗗉𗍥𘟙",
@@ -22828,6 +23628,11 @@
     "tangut": "𗗞𘈀",
     "chinese": "细面",
     "english": "fine noodles"
+  },
+  {
+    "tangut": "𗗟𘍟",
+    "chinese": "",
+    "english": ""
   },
   {
     "tangut": "𗗢𘐫",
@@ -23710,6 +24515,11 @@
     "english": "meditation; meditative absorption; dhyāna (Skt. dhyāna)"
   },
   {
+    "tangut": "𗘺𗪆𘕿𗫻𗫂",
+    "chinese": "住於靜慮者",
+    "english": "Tib. bsam gtan dag la gnas pa"
+  },
+  {
     "tangut": "𗘺𗰂",
     "chinese": "明皇（即唐明皇，唐玄宗李隆基）（人名）",
     "english": "Minghuang (Emperor Xuanzong of Tang, Li Longji) (personal name)"
@@ -23740,6 +24550,11 @@
     "english": "Emperor Ming of Wei (personal name)"
   },
   {
+    "tangut": "𗘺𘏞𘛛𗅋𗹪𗨁𗑩",
+    "chinese": "求寂靜不壞勝菩提",
+    "english": "Tib. byang chub zhi ba mi nyams mchog 'dod pa"
+  },
+  {
     "tangut": "𗘺𘑗",
     "chinese": "蒙山（地名）",
     "english": "Mengshan (place name)"
@@ -23763,6 +24578,11 @@
     "tangut": "𗘼𗊋",
     "chinese": "禹稷（夏禹和后稷的并称）",
     "english": "yuji (combined name of xia yu and houji)"
+  },
+  {
+    "tangut": "𗘼𗘅𗗾",
+    "chinese": "",
+    "english": ""
   },
   {
     "tangut": "𗘼𗙃",
@@ -24648,6 +25468,11 @@
     "tangut": "𗙻𗙵",
     "chinese": "指示",
     "english": "instructions"
+  },
+  {
+    "tangut": "𗙼𗄖",
+    "chinese": "近前",
+    "english": "Near front"
   },
   {
     "tangut": "𗙼𗅉",
@@ -25870,6 +26695,11 @@
     "english": "fire"
   },
   {
+    "tangut": "𗜐𗍊",
+    "chinese": "如火",
+    "english": "As fire"
+  },
+  {
     "tangut": "𗜐𗍢",
     "chinese": "火锹",
     "english": "fire shovel"
@@ -26735,6 +27565,11 @@
     "english": "vegetation"
   },
   {
+    "tangut": "𗝠𗉝𘕿𗧊𗜐",
+    "chinese": "草木中生出火",
+    "english": "Tib. rtswa dang shing"
+  },
+  {
     "tangut": "𗝠𗋔",
     "chinese": "甘草（药名）（植物）",
     "english": "licorice root (Glycyrrhiza uralensis; medicinal herb, plant)"
@@ -26995,6 +27830,11 @@
     "english": "craving; sensual attachment (Skt. kāmacchanda; Tib. 'dod zhen)"
   },
   {
+    "tangut": "𗝡𗤋",
+    "chinese": "無耽著",
+    "english": "non-attachment"
+  },
+  {
     "tangut": "𗝡𗩽",
     "chinese": "污染",
     "english": "pollution"
@@ -27073,6 +27913,11 @@
     "tangut": "𗝬𗏅𗶧",
     "chinese": "拥栏床",
     "english": "rail bed"
+  },
+  {
+    "tangut": "𗝬𗫾𘈘𗵤",
+    "chinese": "攔兔時情（禪宗語錄喻）",
+    "english": "Chan metaphor in Jie Wai Lu Chao ( No. 2876)"
   },
   {
     "tangut": "𗝰𗝠",
@@ -27765,6 +28610,11 @@
     "english": "dianzhu"
   },
   {
+    "tangut": "𗟀𗵘",
+    "chinese": "見道",
+    "english": "path of seeing"
+  },
+  {
     "tangut": "𗟀𘐏",
     "chinese": "典当",
     "english": "pawn"
@@ -28055,6 +28905,11 @@
     "english": "cycling"
   },
   {
+    "tangut": "𗟔𘖘",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𗟔𘗠",
     "chinese": "车门",
     "english": "door"
@@ -28228,6 +29083,11 @@
     "tangut": "𗟥𗖈",
     "chinese": "禁除",
     "english": "prohibited"
+  },
+  {
+    "tangut": "𗟥𗤋𘎲𗤋𘃞",
+    "chinese": "無減無增也",
+    "english": "Tib. bri ba med pa gang ba med pa'o"
   },
   {
     "tangut": "𗟥𗳜",
@@ -28750,6 +29610,11 @@
     "english": "inferior gem; imitation jewel; glass bead (Skt. kācamaṇi; Tib. nor bu mching bu)"
   },
   {
+    "tangut": "𗠁𗅔𗊏𗉋𘃡",
+    "chinese": "雜色珠之堆",
+    "english": "Tib. nor bu mching bu'i phung po"
+  },
+  {
     "tangut": "𗠁𗐐",
     "chinese": "木香（药名）（植物）",
     "english": "costus root / aucklandia root (Aucklandia lappa; medicinal herb, plant)"
@@ -28783,6 +29648,21 @@
     "tangut": "𗠁𗧘𗆤𗓀",
     "chinese": "胜义谛",
     "english": "ultimate truth (Skt. paramārthasatya; Tib. don dam bden pa)"
+  },
+  {
+    "tangut": "𗠁𗧘𗆤𗾟𘎪",
+    "chinese": "廣釋勝義諦",
+    "english": ""
+  },
+  {
+    "tangut": "𗠁𗧘𗌮𗯹",
+    "chinese": "釋勝義之認定",
+    "english": ""
+  },
+  {
+    "tangut": "𗠁𗧘𗍫𗆤𗗙𗧘𗋒𘄴𗰖𘐇",
+    "chinese": "《世俗勝義二諦義攝略記》",
+    "english": ""
   },
   {
     "tangut": "𗠁𗫻𗟻𗡶𗹙𘅫",
@@ -28870,6 +29750,16 @@
     "english": "supreme wisdom (Skt. prajñāgra; Tib. shes rab mchog)"
   },
   {
+    "tangut": "𗠁𘟛𗨁𘜘",
+    "chinese": "得最勝慧",
+    "english": "Tib. shes rab mchog thob pa"
+  },
+  {
+    "tangut": "𗠁𘟛𗩖𗾱𘜶",
+    "chinese": "胜慧武器大",
+    "english": ""
+  },
+  {
     "tangut": "𗠁𘟛𗳌𗋟𗫡",
     "chinese": "般若波罗蜜多、胜慧到彼岸",
     "english": "Perfection of Wisdom (Tibetan-style calque; Skt. Prajñāpāramitā)"
@@ -28878,6 +29768,11 @@
     "tangut": "𗠁𘟛𗳌𘋟𗫡",
     "chinese": "胜慧到彼岸、般若波罗蜜多",
     "english": "Perfection of Wisdom (Skt. Prajñāpāramitā)"
+  },
+  {
+    "tangut": "𗠁𘟛𗳌𘋟𗫡𗗙𗨁𘝦",
+    "chinese": "最上般若波羅蜜多行",
+    "english": "Tib. shes rab kyi pha rol tu phyin pa"
   },
   {
     "tangut": "𗠁𘟛𗳌𘋟𗫡𗤶",
@@ -29045,9 +29940,19 @@
     "english": "diet"
   },
   {
+    "tangut": "𗠇𗮛",
+    "chinese": "分食",
+    "english": "Divide"
+  },
+  {
     "tangut": "𗠇𗱩",
     "chinese": "食噎病症",
     "english": "eating choking syndrome"
+  },
+  {
+    "tangut": "𗠇𗴿",
+    "chinese": "求食",
+    "english": "Ask for food"
   },
   {
     "tangut": "𗠇𗵞",
@@ -29060,9 +29965,29 @@
     "english": "food tray"
   },
   {
+    "tangut": "𗠇𗷁",
+    "chinese": "食過",
+    "english": "eaten"
+  },
+  {
     "tangut": "𗠇𗽊",
     "chinese": "食窦穴位",
     "english": "esophageal sinus position"
+  },
+  {
+    "tangut": "𗠇𘀞",
+    "chinese": "飽食",
+    "english": "satiate"
+  },
+  {
+    "tangut": "𗠇𘃠",
+    "chinese": "積食",
+    "english": "food accumulation"
+  },
+  {
+    "tangut": "𗠇𘃡",
+    "chinese": "作食",
+    "english": "For food"
   },
   {
     "tangut": "𗠇𘄽",
@@ -29415,6 +30340,11 @@
     "english": "Atiyoga; Great Perfection (Skt. Atiyoga; Tib. a ti yo ga)"
   },
   {
+    "tangut": "𗠝𘆨𗜜𗓧𘘣",
+    "chinese": "阿底瑜伽",
+    "english": ""
+  },
+  {
     "tangut": "𗠝𘉿",
     "chinese": "阿足（人名）",
     "english": "Azu (personal name)"
@@ -29555,6 +30485,11 @@
     "english": "distinguish, differentiate; conceptual discrimination (Skt. vikalpa)"
   },
   {
+    "tangut": "𗠷𗷎𗈪𘋠",
+    "chinese": "差別",
+    "english": "Tib. bye brag"
+  },
+  {
     "tangut": "𗠷𗷎𗐱",
     "chinese": "胜论师",
     "english": "Vaiśeṣika philosophers (lit. those who differentiate)"
@@ -29563,6 +30498,11 @@
     "tangut": "𗠷𗷎𗩱",
     "chinese": "能分别",
     "english": "conceptualizing agent; that which discriminates (Skt. vikalpaka)"
+  },
+  {
+    "tangut": "𗠷𗷎𗭪",
+    "chinese": "分别能",
+    "english": ""
   },
   {
     "tangut": "𗠸𗡵",
@@ -29718,6 +30658,11 @@
     "tangut": "𗡎𗡅",
     "chinese": "乾闼婆、寻香",
     "english": "gandharva; scent-eater (Tibetan-style calque; Skt. gandharva)"
+  },
+  {
+    "tangut": "𗡎𗡅𗑠𗈪𗡶",
+    "chinese": "連同食香",
+    "english": "Tib. dri zar bcas pa"
   },
   {
     "tangut": "𗡎𗡏",
@@ -30105,9 +31050,19 @@
     "english": "gentle and wholesome qualities (Skt. peśala kalyāṇadharma)"
   },
   {
+    "tangut": "𗡡𘀄𘀄𘓄𗥔",
+    "chinese": "柔吉吉祥有",
+    "english": ""
+  },
+  {
     "tangut": "𗡡𘀄𘓄",
     "chinese": "妙吉祥、文殊",
     "english": "Mañjuśrī; Gentle Glory (Skt. Mañjuśrī)"
+  },
+  {
+    "tangut": "𗡡𘀄𘓄𘄡𗹡𗹬𘛽",
+    "chinese": "柔吉祥智勇识身",
+    "english": ""
   },
   {
     "tangut": "𗡡𘟔",
@@ -30385,6 +31340,11 @@
     "english": "law"
   },
   {
+    "tangut": "𗡶𘐡",
+    "chinese": "喜金刚九佛中围灌顶次第；集轮供养次第",
+    "english": ""
+  },
+  {
     "tangut": "𗡶𘝇",
     "chinese": "顺应",
     "english": "adapt"
@@ -30543,6 +31503,11 @@
     "tangut": "𗡺𗏇",
     "chinese": "注字",
     "english": "character"
+  },
+  {
+    "tangut": "𗡺𗡼𗅲",
+    "chinese": "",
+    "english": ""
   },
   {
     "tangut": "𗡺𘎪",
@@ -30800,6 +31765,16 @@
     "english": "graveside"
   },
   {
+    "tangut": "𗢐𘋨",
+    "chinese": "",
+    "english": ""
+  },
+  {
+    "tangut": "𗢔𗫡",
+    "chinese": "至死",
+    "english": "To death"
+  },
+  {
     "tangut": "𗢔𗰮",
     "chinese": "夭亡",
     "english": "death"
@@ -30813,6 +31788,11 @@
     "tangut": "𗢕𗒯",
     "chinese": "失落",
     "english": "lost"
+  },
+  {
+    "tangut": "𗢛𗖣",
+    "chinese": "似能破",
+    "english": "Tib. ltag chod"
   },
   {
     "tangut": "𗢛𗙡",
@@ -31430,6 +32410,11 @@
     "english": "word"
   },
   {
+    "tangut": "𗢮𘒣",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𗢯𗀔𗙏",
     "chinese": "舌上音音韵",
     "english": "supralingual phonology"
@@ -31603,6 +32588,11 @@
     "tangut": "𗢳𘎪𗠝𗓁𗁬𗖰𗚩",
     "chinese": "《佛說阿彌陀經》",
     "english": "Shorter Sukhāvatīvyūha Sūtra (Amitābha Sūtra)"
+  },
+  {
+    "tangut": "𗢳𘎪𗼃𘴈𗒛𘕕𗖵𗨳𗖰𗚩",
+    "chinese": "佛說聖大乘三歸",
+    "english": ""
   },
   {
     "tangut": "𗢳𘎪𘗽𘙲𗖰𗚩",
@@ -32680,6 +33670,11 @@
     "english": "Dispelling Mental Darkness in Valid Cognition (Pramana treatise; Tib. tshad ma yid kyi mun sel)"
   },
   {
+    "tangut": "𗣼𗟭𗉣𗗙𗷰𗥣𘐳𗥃𗡪",
+    "chinese": "《量論除意暗》卷第四",
+    "english": ""
+  },
+  {
     "tangut": "𗣼𗟭𗲠𘞃𘄴𗑾",
     "chinese": "《量论虚空幢教授》（论典）",
     "english": "Instructions on Valid Cognition by Namkha Gyaltsen (Pramana treatise)"
@@ -32780,9 +33775,19 @@
     "english": "perfect awakening, true enlightenment (Skt. sambodhi / sambuddha)"
   },
   {
+    "tangut": "𗣼𗫨𗾈𗪺𗳒",
+    "chinese": "以正覺神力",
+    "english": "Tib. sangs rgyas kyi mthus"
+  },
+  {
     "tangut": "𗣼𗫨𘄡𗺌",
     "chinese": "正觉智足、佛智足",
     "english": "Buddhajnanapada (Indian Guhyasamaja tantric master; Skt. Buddhajñānapāda; Tib. sangs rgyas ye shes zhabs)"
+  },
+  {
+    "tangut": "𗣼𗫨𘜔",
+    "chinese": "正觉数；正觉诸",
+    "english": ""
   },
   {
     "tangut": "𗣼𗭍",
@@ -32855,6 +33860,16 @@
     "english": "true Dharma (Skt. saddharma)"
   },
   {
+    "tangut": "𗣼𗹙𗧀",
+    "chinese": "正法唯",
+    "english": ""
+  },
+  {
+    "tangut": "𗣼𗹙𘞪",
+    "chinese": "正法独",
+    "english": ""
+  },
+  {
     "tangut": "𗣼𗹢",
     "chinese": "修德",
     "english": "xiude"
@@ -32908,6 +33923,21 @@
     "tangut": "𗣼𘉐𗅂",
     "chinese": "僧人功德司（次等司）",
     "english": "Bureau of Buddhist Monastic Affairs; Buddhist Merit Bureau (secondary-rank bureau)"
+  },
+  {
+    "tangut": "𗣼𘉐𗅋𘂝",
+    "chinese": "功德不減",
+    "english": "Tib. yon tan 'grib mi 'gyur"
+  },
+  {
+    "tangut": "𗣼𘉐𗿷",
+    "chinese": "功德有",
+    "english": ""
+  },
+  {
+    "tangut": "𗣼𘉐𘃪𘃞",
+    "chinese": "功德圓滿",
+    "english": "Tib. yon tan rdzogs par 'gyur ba"
   },
   {
     "tangut": "𗣼𘏬",
@@ -33090,6 +34120,11 @@
     "english": "six ten-day periods; the six xun of the sexagenary cycle (astrology)"
   },
   {
+    "tangut": "𗤁𗉋𘇂",
+    "chinese": "六聚中觀（龍樹中觀六論）",
+    "english": "Six Treatises on Madhyamaka Reasoning"
+  },
+  {
     "tangut": "𗤁𗉋𘇂𗵘",
     "chinese": "中观六部理聚、中观六论",
     "english": "the Sixfold Collection of Reasoning of the Middle Way (Skt. Yuktiṣaṣṭikādi-madhyamakaśāstraṣaṭka)"
@@ -33230,6 +34265,11 @@
     "english": "cycle of rebirth through the six realms (Skt. ṣaḍgati-saṃsāra)"
   },
   {
+    "tangut": "𗤁𗹙𗄊𗗙𗪘𗶷",
+    "chinese": "诸六法之前行",
+    "english": ""
+  },
+  {
     "tangut": "𗤁𗹙𘝵𘓷𘄴𗑾",
     "chinese": "《六法自体要门》（密宗论典）",
     "english": "Essential Instructions on the Six Dharmas of Naropa (tantric treatise; Tib. nā ro chos drug)"
@@ -33253,6 +34293,11 @@
     "tangut": "𗤁𗾈𗿣",
     "chinese": "六神通、六随念",
     "english": "six supernormal knowledges; six recollections (Skt. ṣaḍabhijñā / ṣaḍanusmṛti)"
+  },
+  {
+    "tangut": "𗤁𗾈𗿣𗿷",
+    "chinese": "六神通有",
+    "english": ""
   },
   {
     "tangut": "𗤁𗿳",
@@ -33565,6 +34610,11 @@
     "english": "supreme sublime enlightenment (Skt. anuttarabodhi; Tib. byang chub dam pa mchog)"
   },
   {
+    "tangut": "𗤓𗨁𘏞𘛛𗼜",
+    "chinese": "有益勝妙菩提",
+    "english": "Tib. byang chub dam pa mchog la phan pa"
+  },
+  {
     "tangut": "𗤓𗫨",
     "chinese": "妙觉",
     "english": "wonderful feeling"
@@ -33603,6 +34653,11 @@
     "tangut": "𗤓𗹙",
     "chinese": "妙法、正法",
     "english": "sublime Dharma; true Dharma (Skt. saddharma; Tib. dam chos)"
+  },
+  {
+    "tangut": "𗤓𗹙𗈞𗹪𗨉",
+    "chinese": "正法壞滅時",
+    "english": "Tib. dam chos 'jig pa'i tshe"
   },
   {
     "tangut": "𗤓𗹙𗐯",
@@ -33835,6 +34890,11 @@
     "english": "Yi Xingfu (personal name)"
   },
   {
+    "tangut": "𗤡𗼵",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𗤡𘝾",
     "chinese": "《仪礼》",
     "english": "the ritual"
@@ -34018,6 +35078,11 @@
     "tangut": "𗤨𗷵",
     "chinese": "疲倦",
     "english": "tired"
+  },
+  {
+    "tangut": "𗤨𘃡",
+    "chinese": "示弱",
+    "english": "Show weakness"
   },
   {
     "tangut": "𗤨𘍔",
@@ -34263,6 +35328,11 @@
     "tangut": "𗤫𗹨",
     "chinese": "屋舍",
     "english": "houses"
+  },
+  {
+    "tangut": "𗤫𘃡",
+    "chinese": "為廬",
+    "english": "weilu"
   },
   {
     "tangut": "𗤫𘃽",
@@ -34670,6 +35740,11 @@
     "english": "heart"
   },
   {
+    "tangut": "𗤶𗒯",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𗤶𗓆",
     "chinese": "易心",
     "english": "yixin"
@@ -34683,6 +35758,11 @@
     "tangut": "𗤶𗖵𗄈",
     "chinese": "心所、心所有法",
     "english": "mental factors (Skt. caitasika / caitta)"
+  },
+  {
+    "tangut": "𗤶𗗙𗹵𗤋",
+    "chinese": "心無障礙",
+    "english": "Tib. sems la sgrib pa med pa"
   },
   {
     "tangut": "𗤶𗚛",
@@ -34743,6 +35823,11 @@
     "tangut": "𗤶𗨳",
     "chinese": "归心",
     "english": "devote one's mind, submit wholeheartedly; single-minded devotion"
+  },
+  {
+    "tangut": "𗤶𗨳𗳒𗧓𗗙𗦻𘆖",
+    "chinese": "一心誦我之名",
+    "english": "Tib. sems rtse gcig tu bdag gi ming nas 'don pa"
   },
   {
     "tangut": "𗤶𗫨",
@@ -35105,6 +36190,11 @@
     "english": "lotus"
   },
   {
+    "tangut": "𗤻𗑗𗋽𗍊",
+    "chinese": "如水蓮華",
+    "english": "Tib. chu yi padma bzhin du"
+  },
+  {
     "tangut": "𗤻𗑗𗒈",
     "chinese": "莲花池",
     "english": "lotus pond"
@@ -35125,6 +36215,11 @@
     "english": "white lotus (Skt. puṇḍarīka)"
   },
   {
+    "tangut": "𗤻𗑗𘂤𘅜𘎳",
+    "chinese": "蓮華中化生",
+    "english": "Tib. pad ma la rdzus te skye bar 'gyur ba"
+  },
+  {
     "tangut": "𗤻𗓏",
     "chinese": "花鬘",
     "english": "ramblings"
@@ -35133,6 +36228,11 @@
     "tangut": "𗤻𗘩",
     "chinese": "黄花",
     "english": "yellow flower"
+  },
+  {
+    "tangut": "𗤻𗝂",
+    "chinese": "華堂／禪堂",
+    "english": "Chan hall"
   },
   {
     "tangut": "𗤻𗡁",
@@ -35438,6 +36538,11 @@
     "tangut": "𗥃𗤒",
     "chinese": "四年",
     "english": "four years"
+  },
+  {
+    "tangut": "𗥃𗪲𗹙",
+    "chinese": "四攝事",
+    "english": "four means of attraction"
   },
   {
     "tangut": "𗥃𗫴",
@@ -35955,6 +37060,11 @@
     "english": "grief"
   },
   {
+    "tangut": "𗥒𘃡",
+    "chinese": "作痛",
+    "english": "Be in pain"
+  },
+  {
     "tangut": "𗥒𘟋",
     "chinese": "疼痛",
     "english": "pain"
@@ -36088,6 +37198,11 @@
     "tangut": "𗥓𘂺",
     "chinese": "瘀疾",
     "english": "constipation"
+  },
+  {
+    "tangut": "𗥓𘃡",
+    "chinese": "作痛",
+    "english": "Be in pain"
   },
   {
     "tangut": "𗥓𘉫",
@@ -36535,6 +37650,16 @@
     "english": "Cauri (tantric goddess of the Hevajra mandala; Skt. Caurī; Tib. chom rkun ma)"
   },
   {
+    "tangut": "𗥤𗇋",
+    "chinese": "（量論藏對譯：gobarbya ba）",
+    "english": "Tib. gobarbya ba"
+  },
+  {
+    "tangut": "𗥤𗟻𗇋",
+    "chinese": "（量論藏對譯：gobarbyedpa）",
+    "english": "Tib. gobarbyedpa"
+  },
+  {
     "tangut": "𗥤𗥔",
     "chinese": "具知者、智者",
     "english": "knowledgeable one; wise person (Skt. vidvat)"
@@ -36738,6 +37863,11 @@
     "tangut": "𗥦𘂴",
     "chinese": "首尾",
     "english": "end to end"
+  },
+  {
+    "tangut": "𗥦𘇂",
+    "chinese": "頭上",
+    "english": "head"
   },
   {
     "tangut": "𗥦𘇧",
@@ -37038,6 +38168,11 @@
     "tangut": "𗥹𗿖",
     "chinese": "瑯琊（地名）",
     "english": "Langya (place name)"
+  },
+  {
+    "tangut": "𗥹𘃡",
+    "chinese": "成群",
+    "english": "Group"
   },
   {
     "tangut": "𗥹𘝚",
@@ -37465,6 +38600,16 @@
     "english": "Office of Uyghur and Foreign Affairs; Huiyiwu (government office)"
   },
   {
+    "tangut": "𗦃𘃡",
+    "chinese": "會做",
+    "english": "Can do"
+  },
+  {
+    "tangut": "𗦅𘃡",
+    "chinese": "難做",
+    "english": "Hard to do"
+  },
+  {
     "tangut": "𗦆𗂧",
     "chinese": "晋国",
     "english": "state of jin"
@@ -37723,6 +38868,16 @@
     "tangut": "𗦎𗋽",
     "chinese": "流水",
     "english": "flowing water"
+  },
+  {
+    "tangut": "𗦎𗋽𗗂𘜶𗗚",
+    "chinese": "江河或大海",
+    "english": "Tib. chu klung ngam rgyal mtsho"
+  },
+  {
+    "tangut": "𗦎𗋽𗗂𘜶𗗚𘂤𘃽",
+    "chinese": "人江河或大海中",
+    "english": "Tib. chu klung ngam rgya mtshor zhugs pa"
   },
   {
     "tangut": "𗦎𗏡",
@@ -38055,6 +39210,11 @@
     "english": "seasonal epidemic, pestilence, contagious disease"
   },
   {
+    "tangut": "𗦩𗥓𗷰",
+    "chinese": "消除瘟疫",
+    "english": "Tib. rims nad bsal ba"
+  },
+  {
     "tangut": "𗦩𗺃",
     "chinese": "传染",
     "english": "contagion"
@@ -38118,6 +39278,16 @@
     "tangut": "𗦬𗉜",
     "chinese": "共争",
     "english": "dispute"
+  },
+  {
+    "tangut": "𗦬𗎫",
+    "chinese": "相／定義",
+    "english": "Tib. spyi 'imtshan nyid"
+  },
+  {
+    "tangut": "𗦬𗎫𘃜",
+    "chinese": "相／定義",
+    "english": "Tib. spyi 'imtshan nyid"
   },
   {
     "tangut": "𗦬𗓎",
@@ -38395,6 +39565,11 @@
     "english": "guests"
   },
   {
+    "tangut": "𗦹𘃡",
+    "chinese": "作客",
+    "english": "Guest"
+  },
+  {
     "tangut": "𗦹𘓐",
     "chinese": "宾客",
     "english": "guest"
@@ -38453,6 +39628,11 @@
     "tangut": "𗦻𗏇",
     "chinese": "名字",
     "english": "name"
+  },
+  {
+    "tangut": "𗦻𗏇𘙇𘎪",
+    "chinese": "釋名／解題（科判語）",
+    "english": "explanation of the title"
   },
   {
     "tangut": "𗦻𗏴",
@@ -38523,6 +39703,16 @@
     "tangut": "𗦻𗪛𘘚",
     "chinese": "称师",
     "english": "Master Drakpa (abbreviated master name; Tib. grags pa)"
+  },
+  {
+    "tangut": "𗦻𗫂𘜶𗈁𗤶𘘣",
+    "chinese": "名曰大悲心",
+    "english": "Tib. ming ni thugs rje chen po zhes zer"
+  },
+  {
+    "tangut": "𗦻𗫂𘜶𗈁𗤶𘘥",
+    "chinese": "名曰大悲心",
+    "english": "Tib. ming ni thugs rje chen po zhes zer"
   },
   {
     "tangut": "𗦻𗱁",
@@ -38618,6 +39808,16 @@
     "tangut": "𗦾𗩯",
     "chinese": "验明",
     "english": "verification"
+  },
+  {
+    "tangut": "𗦾𗶷",
+    "chinese": "往視",
+    "english": "look forward"
+  },
+  {
+    "tangut": "𗦾𗶹",
+    "chinese": "往視",
+    "english": "look forward"
   },
   {
     "tangut": "𗦾𗷲",
@@ -38795,6 +39995,11 @@
     "english": "Lüyi Laojiashan (personal name)"
   },
   {
+    "tangut": "𗧈𘃡",
+    "chinese": "把尿",
+    "english": "Put urine"
+  },
+  {
     "tangut": "𗧉𗾟",
     "chinese": "为斡（封号）",
     "english": "Weiwo (title of nobility)"
@@ -38905,6 +40110,11 @@
     "english": "conceit; ego-pride (Skt. asmimāna; Tib. nga rgyal)"
   },
   {
+    "tangut": "𗧓𗔀",
+    "chinese": "吾父",
+    "english": "My father"
+  },
+  {
     "tangut": "𗧓𗗙𗜈",
     "chinese": "执我所",
     "english": "grasping at mine; possessiveness (Skt. mamakāra; Tib. bdag gir 'dzin pa)"
@@ -38920,9 +40130,29 @@
     "english": "Nairātmyā (consort of Hevajra)"
   },
   {
+    "tangut": "𗧓𗫈𗋽𗉅𗑠𗄛𘅍",
+    "chinese": "我若遇熱水",
+    "english": "Tib. bdag ni chu tshan 'phrad gyur na"
+  },
+  {
+    "tangut": "𗧓𗫈𘘌𗸀𗅁𗶷𘅍",
+    "chinese": "我今若往地獄時",
+    "english": "Tib. sems can dmyal bar bdag song na"
+  },
+  {
     "tangut": "𗧓𗾫",
     "chinese": "我想",
     "english": "notion of self; perception of ego (Skt. ātmasaṃjñā; Tib. nga'i 'du shes)"
+  },
+  {
+    "tangut": "𗧓𘒏",
+    "chinese": "我軍",
+    "english": "Our army"
+  },
+  {
+    "tangut": "𗧓𘞙",
+    "chinese": "我／自",
+    "english": "Tib. bdagidon"
   },
   {
     "tangut": "𗧔𗭮",
@@ -39090,6 +40320,11 @@
     "english": "accomplishment of aims; fulfillment of purpose (Skt. arthasiddhi)"
   },
   {
+    "tangut": "𗧘𗷰",
+    "chinese": "以義破除（科判語）",
+    "english": "rejection with meaning"
+  },
+  {
     "tangut": "𗧘𗿷",
     "chinese": "有",
     "english": "to have; exist"
@@ -39098,6 +40333,11 @@
     "tangut": "𗧘𗿷𘓐",
     "chinese": "士",
     "english": "scholars"
+  },
+  {
+    "tangut": "𗧘𘃡",
+    "chinese": "為",
+    "english": "for"
   },
   {
     "tangut": "𗧘𘇄",
@@ -39215,9 +40455,24 @@
     "english": "world"
   },
   {
+    "tangut": "𗧠𗐯𗐯𗫻",
+    "chinese": "住於欲界",
+    "english": "Tib. 'dod pa'i khams su gnas pa"
+  },
+  {
+    "tangut": "𗧠𗐯𗐯𗫻𗂆𗦇𗤋",
+    "chinese": "住於欲界而無貪著",
+    "english": "Tib. 'dod pa'i khams su gnas pa te chags pa med pa"
+  },
+  {
     "tangut": "𗧠𗜐",
     "chinese": "欲火",
     "english": "fire of desire; flame of lust (Skt. kāmāgni; Tib. 'dod pa'i me)"
+  },
+  {
+    "tangut": "𗧠𗜐𗡡𗕎",
+    "chinese": "止息欲火",
+    "english": "Tib. 'dod pa'i me zhi ba"
   },
   {
     "tangut": "𗧠𗜩",
@@ -39468,6 +40723,11 @@
     "tangut": "𗧹𗼕",
     "chinese": "祸福",
     "english": "good fortune"
+  },
+  {
+    "tangut": "𗧹𘃡",
+    "chinese": "為害",
+    "english": "harm"
   },
   {
     "tangut": "𗧹𘈔",
@@ -39780,6 +41040,16 @@
     "english": "exalted strong house / angular house of prominence (astrology)"
   },
   {
+    "tangut": "𗨁𘏞𘛛𗷖𗌭",
+    "chinese": "若回向勝菩提",
+    "english": "Tib. byang chub mchog tu yongs bsngos na"
+  },
+  {
+    "tangut": "𗨁𘏞𘛛𘆏𗷖𗌭",
+    "chinese": "若回向勝菩提",
+    "english": "Tib. byang chub mchog tu yongs bsngos na"
+  },
+  {
     "tangut": "𗨁𘐡",
     "chinese": "上次",
     "english": "last time"
@@ -39798,6 +41068,11 @@
     "tangut": "𗨁𘓐",
     "chinese": "上人",
     "english": "master"
+  },
+  {
+    "tangut": "𗨁𘓱𗎭𗅁𗷝𗶹",
+    "chinese": "未至於上天宮；未到最上天宮；未往於上天宮",
+    "english": "Tib. lha yi grong khyer mchog tu ma phyin pa"
   },
   {
     "tangut": "𗨁𘓺𗥍",
@@ -39838,6 +41113,11 @@
     "tangut": "𗨁𘘚",
     "chinese": "上师（尊号）",
     "english": "guru, spiritual master, lama (honorific title; Skt. guru; Tib. bla ma)"
+  },
+  {
+    "tangut": "𗨁𘘚𗍫𗰗𘕕",
+    "chinese": "天龙八部",
+    "english": ""
   },
   {
     "tangut": "𗨁𘙦",
@@ -40043,6 +41323,11 @@
     "tangut": "𗨙𗭻",
     "chinese": "接待",
     "english": "reception"
+  },
+  {
+    "tangut": "𗨙𗾫𘝦𘟛𗹬",
+    "chinese": "受及想及行及識",
+    "english": "Tib. tshor ba dang 'du shes dang 'du byed dang mam par shes pa"
   },
   {
     "tangut": "𗨙𘎨",
@@ -40260,6 +41545,16 @@
     "english": "stupid"
   },
   {
+    "tangut": "𗨨𗉅𘀍",
+    "chinese": "毗卢遮那",
+    "english": ""
+  },
+  {
+    "tangut": "𗨨𗉅𘀍𘘚",
+    "chinese": "毗卢遮那师",
+    "english": ""
+  },
+  {
     "tangut": "𗨨𗧨",
     "chinese": "绕行",
     "english": "detour"
@@ -40378,6 +41673,11 @@
     "tangut": "𗨮𗿒𗖠𘂍",
     "chinese": "曲高和寡",
     "english": "harmony among the few"
+  },
+  {
+    "tangut": "𗨮𘃡",
+    "chinese": "作歌",
+    "english": "Compose songs"
   },
   {
     "tangut": "𗨮𘝇",
@@ -40665,6 +41965,11 @@
     "english": "general"
   },
   {
+    "tangut": "𗩈𘃡",
+    "chinese": "為將",
+    "english": "For will"
+  },
+  {
     "tangut": "𗩈𘒏",
     "chinese": "将士",
     "english": "soldiers"
@@ -40808,6 +42113,11 @@
     "tangut": "𗩖𗾱",
     "chinese": "战具",
     "english": "combat equipment"
+  },
+  {
+    "tangut": "𗩖𗾱𗍥𘟙𗮆𗜈𗇋",
+    "chinese": "武器金刚箭持者",
+    "english": ""
   },
   {
     "tangut": "𗩙𗀇𗖋",
@@ -41070,6 +42380,11 @@
     "english": "black"
   },
   {
+    "tangut": "𗩨𗲠𘟂",
+    "chinese": "色空也",
+    "english": "Tib. gzugs stong pa'o"
+  },
+  {
     "tangut": "𗩨𗳆",
     "chinese": "失色",
     "english": "fade"
@@ -41103,6 +42418,11 @@
     "tangut": "𗩨𘅎",
     "chinese": "令色",
     "english": "ingratiating countenance; flattering expression"
+  },
+  {
+    "tangut": "𗩨𘆗𗅉𗲠𘈒𗅔𘟂",
+    "chinese": "除色外空非他、色不異空",
+    "english": "Tib. gzugs las stong pa nyid gzhan ma yin"
   },
   {
     "tangut": "𗩨𘆺",
@@ -41218,6 +42538,11 @@
     "tangut": "𗩭𗼑𘀄",
     "chinese": "庞青正月吉（人名）",
     "english": "Pangqing Zhengyueji (personal name)"
+  },
+  {
+    "tangut": "𗩮𗗙𘟠𗳘",
+    "chinese": "樂愛施捨",
+    "english": "Tib. gtong la mos pa"
   },
   {
     "tangut": "𗩮𗶤",
@@ -41340,6 +42665,11 @@
     "english": "female lay Buddhist disciple; upasika (Skt. upāsikā; Tib. dge bsnyen ma)"
   },
   {
+    "tangut": "𗩴𗧐𗇘𗟛",
+    "chinese": "阿羅漢 Arhat，梵語音譯",
+    "english": "Skt. Arhat"
+  },
+  {
     "tangut": "𗩴𗩴",
     "chinese": "善善",
     "english": "good good"
@@ -41408,6 +42738,11 @@
     "tangut": "𗩴𗿳",
     "chinese": "善时",
     "english": "shishi"
+  },
+  {
+    "tangut": "𗩴𘃡",
+    "chinese": "為善",
+    "english": "for good"
   },
   {
     "tangut": "𗩴𘄡",
@@ -41515,6 +42850,11 @@
     "english": "profound conduct; deep practice (Skt. gambhīracaryā; Tib. zab mo spyod pa)"
   },
   {
+    "tangut": "𗩾𗠁𗃬𗤶",
+    "chinese": "極怖畏之心",
+    "english": "Tib. shin tu skrag pa'i yid"
+  },
+  {
     "tangut": "𗩾𗡱𘓊𗽀",
     "chinese": "极微、极细微尘",
     "english": "infinitesimal partless particle; atom (Skt. paramāṇu)"
@@ -41543,6 +42883,11 @@
     "tangut": "𗩾𗨁𗗙𗓦𗥺",
     "chinese": "无上咒",
     "english": "unsurpassed mantra (Skt. anuttaramantra; Tib. bla na med pa'i sngags)"
+  },
+  {
+    "tangut": "𗩾𗨁𗠁𘟛𘞵",
+    "chinese": "无上胜慧生",
+    "english": ""
   },
   {
     "tangut": "𗩾𗨁𘞌𗒘𗩾𘃪𘏞𘛛",
@@ -41618,6 +42963,11 @@
     "tangut": "𗩾𘚻",
     "chinese": "庆喜、阿难、阿难陀",
     "english": "Ānanda (Tibetan-style calque: universal joy; Skt. Ānanda)"
+  },
+  {
+    "tangut": "𗩾𘚻𘒣",
+    "chinese": "阿難啟請",
+    "english": "Tib. kun dga' bos gsol ba"
   },
   {
     "tangut": "𗩿𗁍",
@@ -41985,6 +43335,11 @@
     "english": "prophet"
   },
   {
+    "tangut": "𗪘𗍊",
+    "chinese": "如前",
+    "english": "As previously"
+  },
+  {
     "tangut": "𗪘𗏡",
     "chinese": "先后",
     "english": "first"
@@ -42320,6 +43675,11 @@
     "english": "beginning"
   },
   {
+    "tangut": "𗪟𗄈𘂴𗫡",
+    "chinese": "從頭至尾",
+    "english": "From start to finish"
+  },
+  {
     "tangut": "𗪟𗤒",
     "chinese": "元年",
     "english": "year one"
@@ -42328,6 +43688,11 @@
     "tangut": "𗪟𗤶𗄈",
     "chinese": "初发心",
     "english": "initial generation of bodhicitta (Skt. prathamacittotpāda; Tib. sems bskyed dang po)"
+  },
+  {
+    "tangut": "𗪟𗤶𗄈𘕿𗄈",
+    "chinese": "從初發心起",
+    "english": "Tib. sems bskyed dang po nas bzung ba"
   },
   {
     "tangut": "𗪟𗦳",
@@ -43490,6 +44855,11 @@
     "english": "the imagined nature, conceptually imputed (Skt. parikalpita)"
   },
   {
+    "tangut": "𗫡𗭪",
+    "chinese": "遍／周遍",
+    "english": "Tib. khyab par byedpa"
+  },
+  {
     "tangut": "𗫡𗮔",
     "chinese": "普照",
     "english": "universal illumination"
@@ -43508,6 +44878,16 @@
     "tangut": "𗫡𗯩",
     "chinese": "至处",
     "english": "everywhere"
+  },
+  {
+    "tangut": "𗫡𗶷",
+    "chinese": "到往",
+    "english": "To the"
+  },
+  {
+    "tangut": "𗫡𗶹",
+    "chinese": "到往",
+    "english": "To the"
   },
   {
     "tangut": "𗫡𗾈",
@@ -43580,6 +44960,11 @@
     "english": "study"
   },
   {
+    "tangut": "𗫦𗟢",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𗫦𗟶",
     "chinese": "学禄",
     "english": "xuelu"
@@ -43598,6 +44983,11 @@
     "tangut": "𗫦𗩱",
     "chinese": "善学",
     "english": "good learning"
+  },
+  {
+    "tangut": "𗫦𗴽𗫦𗤋",
+    "chinese": "有學與無學",
+    "english": "learners and non-learners (trainees and adepts)"
   },
   {
     "tangut": "𗫦𗵘",
@@ -43683,6 +45073,11 @@
     "tangut": "𗫨𗳦",
     "chinese": "等觉",
     "english": "isomnia"
+  },
+  {
+    "tangut": "𗫨𘓁𗾈𗿣",
+    "chinese": "明覺及神通",
+    "english": "Tib. rig dang mngon par shes pa"
   },
   {
     "tangut": "𗫩𗥓",
@@ -44500,6 +45895,11 @@
     "english": "fork"
   },
   {
+    "tangut": "𗬣𗅴",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𗬥𗩚",
     "chinese": "上弦",
     "english": "winding"
@@ -44965,6 +46365,11 @@
     "english": "et cetera; and so forth (Skt. ādi / pramukha)"
   },
   {
+    "tangut": "𗭊𘕈𗥤",
+    "chinese": "願通達",
+    "english": "Tib. rtogs par shog"
+  },
+  {
     "tangut": "𗭋𗍸",
     "chinese": "白蹄",
     "english": "white hooves"
@@ -45363,6 +46768,11 @@
     "tangut": "𗭲𘄓",
     "chinese": "兽名",
     "english": "beast name"
+  },
+  {
+    "tangut": "𗭳𗁚",
+    "chinese": "",
+    "english": ""
   },
   {
     "tangut": "𗭴𗁀",
@@ -45900,9 +47310,24 @@
     "english": "Buddha (Tibetan-style calque; Skt. Buddha)"
   },
   {
+    "tangut": "𗭼𘏋𗃲𘝦𘃡𗇋𗖻",
+    "chinese": "明满事业作者尊",
+    "english": ""
+  },
+  {
+    "tangut": "𗭼𘏋𗙼𗙷",
+    "chinese": "正覺眼前",
+    "english": "Tib. sangs rgyas kyi spyan snga"
+  },
+  {
     "tangut": "𗭼𘏋𗰜",
     "chinese": "佛续、佛种",
     "english": "Buddha-lineage; Buddha-family (Skt. buddhagotra; Tib. sangs rgyas rgyud)"
+  },
+  {
+    "tangut": "𗭼𘏋𗴖𗹪𘞪𗫨𘋩𗼒",
+    "chinese": "向佛及羅漢獨覺呈獻",
+    "english": "Tib. sangs rgyas dang dgra bcom pa rang rgyal phul byas pa"
   },
   {
     "tangut": "𗭼𘏋𘕥",
@@ -45928,6 +47353,11 @@
     "tangut": "𗮀𗤋",
     "chinese": "无明",
     "english": "ignorance; spiritual nescience (Skt. avidyā)"
+  },
+  {
+    "tangut": "𗮀𗤋𗋃𗤋",
+    "chinese": "無無明盡",
+    "english": "Tib. ma rig pa zad pa med pa"
   },
   {
     "tangut": "𗮀𗤋𗮔𗟻",
@@ -46003,6 +47433,11 @@
     "tangut": "𗮅𗅋𗦤",
     "chinese": "不久、未久",
     "english": "before long; without delay (Tib. ring por mi thogs pa)"
+  },
+  {
+    "tangut": "𗮅𗅋𗦤𗙼",
+    "chinese": "耽擱不久、過了不久",
+    "english": "Tib. ring por mi thogs pa"
   },
   {
     "tangut": "𗮅𗅔",
@@ -46900,6 +48335,11 @@
     "english": "conventional truth; relative truth (Skt. saṃvṛtisatya; Tib. kun rdzob bden pa)"
   },
   {
+    "tangut": "𗯨𗪙𗆤𗾟𘎪",
+    "chinese": "廣釋世俗諦",
+    "english": ""
+  },
+  {
     "tangut": "𗯨𗪙𗠁𗧘𗍫𗆤𗗙𗧘𗋒𘄴𗰖𘐇",
     "chinese": "《世俗胜义二谛义释摄略记》",
     "english": "Commentary on the Summary that Explains the Meaning of the Two Truths of the Conventional and Ultimate"
@@ -46933,6 +48373,11 @@
     "tangut": "𗯨𘅣",
     "chinese": "世事",
     "english": "world affairs"
+  },
+  {
+    "tangut": "𗯨𘇂",
+    "chinese": "世間",
+    "english": "world"
   },
   {
     "tangut": "𗯨𘇚",
@@ -47000,6 +48445,11 @@
     "english": "Vice Prefect; Controller-General; Tongpan (official title)"
   },
   {
+    "tangut": "𗯮𗏣",
+    "chinese": "宗／品",
+    "english": "Tib. mthun pa'iphyogs"
+  },
+  {
     "tangut": "𗯮𗒛",
     "chinese": "同乘",
     "english": "same/shared vehicle (Skt. samayāna)"
@@ -47008,6 +48458,11 @@
     "tangut": "𗯮𗫻",
     "chinese": "同处",
     "english": "same place"
+  },
+  {
+    "tangut": "𗯮𗭍",
+    "chinese": "",
+    "english": ""
   },
   {
     "tangut": "𗯮𗰛",
@@ -47080,6 +48535,11 @@
     "english": "lower division"
   },
   {
+    "tangut": "𗯴𗶷",
+    "chinese": "往下",
+    "english": "Down"
+  },
+  {
     "tangut": "𗯴𘄿",
     "chinese": "下品",
     "english": "vulgar"
@@ -47103,6 +48563,16 @@
     "tangut": "𗯵𘟣𗰛𗴺",
     "chinese": "世尊母、出有坏母",
     "english": "Bhagavati; Blessed Lady (Skt. Bhagavatī; Tib. bcom ldan 'das ma)"
+  },
+  {
+    "tangut": "𗯵𘟣𗰛𘀼𘎪𗙈𗀓",
+    "chinese": "請求世尊允許宣說",
+    "english": "Tib. bcom ldan 'das la bshad pa'i gnang ba zhus"
+  },
+  {
+    "tangut": "𗯵𘟣𗰛𘒣",
+    "chinese": "世尊開示",
+    "english": "Tib. bcom ldan 'das kyis bka' stsod pa"
   },
   {
     "tangut": "𗯶𗃛",
@@ -47470,6 +48940,11 @@
     "english": "urgent"
   },
   {
+    "tangut": "𗰒𗶷",
+    "chinese": "疾往",
+    "english": "Hurry up"
+  },
+  {
     "tangut": "𗰓𗁁",
     "chinese": "岂",
     "english": "is it"
@@ -47735,6 +49210,11 @@
     "english": "fifteenth"
   },
   {
+    "tangut": "𗰗𗏁𘴇𗴺𗁦𗡙",
+    "chinese": "十五佛母讚",
+    "english": ""
+  },
+  {
     "tangut": "𗰗𗏇",
     "chinese": "十字：十个字",
     "english": "cross: ten words"
@@ -47833,6 +49313,11 @@
     "tangut": "𗰗𗩴𘈽𗵘",
     "chinese": "十善业道",
     "english": "ten wholesome paths of action (Skt. daśakuśalakarmapatha; Tib. dge ba'i las lam bcu)"
+  },
+  {
+    "tangut": "𗰗𗩴𘈽𗵘𗭍",
+    "chinese": "行十善業道",
+    "english": "Tib. dge ba'i las lam bcu spyod pa"
   },
   {
     "tangut": "𗰗𗪺",
@@ -48210,6 +49695,11 @@
     "english": "forget your roots"
   },
   {
+    "tangut": "𗰜𗳜𘆊𗆮",
+    "chinese": "無念大手印",
+    "english": ""
+  },
+  {
     "tangut": "𗰜𗴺",
     "chinese": "论",
     "english": "on"
@@ -48228,6 +49718,11 @@
     "tangut": "𗰜𘆊",
     "chinese": "本源",
     "english": "origin"
+  },
+  {
+    "tangut": "𗰜𘊴𘒨",
+    "chinese": "安立自宗／立宗",
+    "english": "to posit one's own position"
   },
   {
     "tangut": "𗰜𘏒",
@@ -48485,6 +49980,11 @@
     "english": "happen"
   },
   {
+    "tangut": "𗰱𗇋",
+    "chinese": "立論者／論敵",
+    "english": "Tib. rgol ba(= \"disputant\")"
+  },
+  {
     "tangut": "𗰱𗢵",
     "chinese": "生起",
     "english": "generated"
@@ -48493,6 +49993,11 @@
     "tangut": "𗰱𗨛",
     "chinese": "出生",
     "english": "born"
+  },
+  {
+    "tangut": "𗰱𘎪",
+    "chinese": "施設／安立",
+    "english": "Tib. bkod (v.)"
   },
   {
     "tangut": "𗰱𘎳",
@@ -48663,6 +50168,11 @@
     "tangut": "𗰻𘝞",
     "chinese": "檄文",
     "english": "proclamation"
+  },
+  {
+    "tangut": "𗰼𘃡",
+    "chinese": "作為",
+    "english": "as"
   },
   {
     "tangut": "𗰽𗋽𗗸",
@@ -48900,6 +50410,11 @@
     "english": "companies"
   },
   {
+    "tangut": "𗱕𗌮𗆐𘂆𗶻𘚻𗄈𘃞",
+    "chinese": "諸如來亦隨喜也",
+    "english": "Tib. de bzhin bshegs pa mams kyang rjes su yi rang ngo"
+  },
+  {
     "tangut": "𗱕𗍁",
     "chinese": "诸城",
     "english": "zhucheng"
@@ -48945,6 +50460,11 @@
     "english": "diseases"
   },
   {
+    "tangut": "𗱕𗨁𘘚𗗙𗍺𘐔",
+    "chinese": "用於敬禮對象",
+    "english": ""
+  },
+  {
     "tangut": "𗱕𗩈",
     "chinese": "诸将",
     "english": "generals"
@@ -48953,6 +50473,11 @@
     "tangut": "𗱕𗩨",
     "chinese": "诸色",
     "english": "all colors"
+  },
+  {
+    "tangut": "𗱕𗭼𘏋",
+    "chinese": "诸明满；诸 ① 明满",
+    "english": ""
   },
   {
     "tangut": "𗱕𗰜",
@@ -49190,6 +50715,16 @@
     "english": "divine stone"
   },
   {
+    "tangut": "𗱧𗃱",
+    "chinese": "",
+    "english": ""
+  },
+  {
+    "tangut": "𗱧𘋗",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𗱨𗕯",
     "chinese": "坐卧",
     "english": "sitting and lying down"
@@ -49233,6 +50768,11 @@
     "tangut": "𗱫𗱾",
     "chinese": "慕恋",
     "english": "love"
+  },
+  {
+    "tangut": "𗱬𗍊",
+    "chinese": "法司／掌法者（《天盛律令》《亥年新法》）",
+    "english": "judicial official; law administrator"
   },
   {
     "tangut": "𗱬𘋶",
@@ -49298,6 +50838,11 @@
     "tangut": "𗱱𗑩",
     "chinese": "指望、求报",
     "english": "hope; expectation of reward (Tib. re ba)"
+  },
+  {
+    "tangut": "𗱱𗑩𗤋𗤶",
+    "chinese": "無求報之心",
+    "english": "Tib. re ba med sems"
   },
   {
     "tangut": "𗱱𗖜",
@@ -50020,6 +51565,11 @@
     "english": "space; sky; emptiness (Skt. ākāśa; Tib. nam mkha')"
   },
   {
+    "tangut": "𗲠𘋩𗩨𗤋",
+    "chinese": "空中無色、於空性中無色",
+    "english": "Tib. stong pa nyid la gzugs med"
+  },
+  {
     "tangut": "𗲠𘕂",
     "chinese": "空行、空行母、拏吉你",
     "english": "ḍākinī; sky-goer (Tibetan-style calque; Skt. ḍākinī)"
@@ -50038,6 +51588,16 @@
     "tangut": "𗲠𘕈",
     "chinese": "悟空",
     "english": "realization of emptiness (Tib. stong par rtogs)"
+  },
+  {
+    "tangut": "𗲠𘝵𗩨𘃞",
+    "chinese": "空即是色也",
+    "english": "Tib. stong pa nyid gzugs so"
+  },
+  {
+    "tangut": "𗲠𘝵𗩨𘃞𘛥",
+    "chinese": "空即是色也",
+    "english": "Tib. stong pa nyid gzugs so"
   },
   {
     "tangut": "𗲠𘞃",
@@ -50525,6 +52085,21 @@
     "english": "Chapter on the Accumulation of Samādhi"
   },
   {
+    "tangut": "𗳦𗧯𗋕",
+    "chinese": "等持彼（藏式指示代詞後置句式）",
+    "english": "that samādhi (postposed demonstrative calquing Tibetan word order)"
+  },
+  {
+    "tangut": "𗳦𗧯𗋕𘕿𗈪𗢵𘅍",
+    "chinese": "從彼等持起",
+    "english": "Tib. ting nge 'dzin de las bzhengs te"
+  },
+  {
+    "tangut": "𗳦𗧯𗠁",
+    "chinese": "等持胜",
+    "english": ""
+  },
+  {
     "tangut": "𗳦𗧯𘃽",
     "chinese": "等引、定、平等住",
     "english": "meditative equipoise; samahita (Skt. samāhita; Tib. mnyam par bzhag pa)"
@@ -50693,6 +52268,16 @@
     "tangut": "𗳯𗳯",
     "chinese": "角力",
     "english": "wrestling"
+  },
+  {
+    "tangut": "𗳱𗐱",
+    "chinese": "他们(回指)",
+    "english": "they(anaphoric)"
+  },
+  {
+    "tangut": "𗳱𘕿𗫻𘜔",
+    "chinese": "諸住於彼者",
+    "english": "Tib. de la gnas mams"
   },
   {
     "tangut": "𗳲𗳇",
@@ -51000,6 +52585,16 @@
     "english": "dangerous beam"
   },
   {
+    "tangut": "𗴀𗅾𗡝𗈿",
+    "chinese": "索南堅贊（福德勝幢）",
+    "english": "Bsod nams rgyal mtshan (1502 Pillar One #2)"
+  },
+  {
+    "tangut": "𗴀𗅾𗸹𗤡",
+    "chinese": "索南僧格（福德獅子）",
+    "english": "Bsod nams seng ge (1502 Pillar One #3)"
+  },
+  {
     "tangut": "𗴀𗹭",
     "chinese": "高上",
     "english": "highly superior"
@@ -51230,6 +52825,11 @@
     "english": "fear"
   },
   {
+    "tangut": "𗴒𗃬𗄑𗄑𗄊𘋁𗈞𗟻",
+    "chinese": "令一切怖畏消滅",
+    "english": "Tib. 'jigs pa thams cad zhi bar byed pa"
+  },
+  {
     "tangut": "𗴒𗅅",
     "chinese": "畏惧",
     "english": "fear"
@@ -51370,9 +52970,19 @@
     "english": "fear"
   },
   {
+    "tangut": "𗴟𗏵𗫍𗣀",
+    "chinese": "蓮華吉祥（巴瑪師利）",
+    "english": "Padmaśrī (1502 Pillar One #9)"
+  },
+  {
     "tangut": "𗴟𗐎",
     "chinese": "爹爹",
     "english": "dad"
+  },
+  {
+    "tangut": "𗴟𗳣𘈪",
+    "chinese": "度母／多羅菩薩",
+    "english": "Tārā (Atiśa's tutelary deity)"
   },
   {
     "tangut": "𗴟𘃜𗆟𘈪",
@@ -51428,6 +53038,11 @@
     "tangut": "𗴢𗤄",
     "chinese": "敬问",
     "english": "dear"
+  },
+  {
+    "tangut": "𗴢𗤫",
+    "chinese": "",
+    "english": ""
   },
   {
     "tangut": "𗴢𗤷",
@@ -51613,6 +53228,26 @@
     "tangut": "𗴭𗕧",
     "chinese": "类似",
     "english": "similar"
+  },
+  {
+    "tangut": "𗴭𗵆𗭪",
+    "chinese": "能立／成立",
+    "english": "Tib. sgrub paltarsnang ba"
+  },
+  {
+    "tangut": "𗴭𘃡",
+    "chinese": "相似",
+    "english": "Similar"
+  },
+  {
+    "tangut": "𗴭𘊛",
+    "chinese": "（量論藏對譯：dpeltarsnang ba）",
+    "english": "Tib. dpeltarsnang ba"
+  },
+  {
+    "tangut": "𗴭𘔼",
+    "chinese": "正因／因",
+    "english": "Tib. gtan tshigs ltarsnang ba"
   },
   {
     "tangut": "𗴮𗯮",
@@ -52040,6 +53675,11 @@
     "english": "Dharma practice; spiritual cultivation"
   },
   {
+    "tangut": "𗴿𗦇𗄑𗄑𗄊𘏋𗣷𗟻",
+    "chinese": "令滿足一切所求",
+    "english": "Tib. 'dod pa thars cad rab tu tshim par byed pa"
+  },
+  {
     "tangut": "𗴿𗳞",
     "chinese": "乞求",
     "english": "begging"
@@ -52245,6 +53885,16 @@
     "english": "ryoma"
   },
   {
+    "tangut": "𗵃𘉋",
+    "chinese": "胜慧",
+    "english": ""
+  },
+  {
+    "tangut": "𗵃𘏞",
+    "chinese": "龙树智",
+    "english": ""
+  },
+  {
     "tangut": "𗵃𘔚",
     "chinese": "赤龙",
     "english": "red dragon"
@@ -52280,6 +53930,16 @@
     "english": "holder of philosophical systems, doxographical proponent (Skt. siddhāntavādin)"
   },
   {
+    "tangut": "𗵆𗟻",
+    "chinese": "能立／成立",
+    "english": "Tib. sgrub (v.)"
+  },
+  {
+    "tangut": "𗵆𗟻𘎪",
+    "chinese": "釋論證理路",
+    "english": ""
+  },
+  {
     "tangut": "𗵆𗣔",
     "chinese": "成都（地名）",
     "english": "Chengdu (place name)"
@@ -52303,6 +53963,16 @@
     "tangut": "𗵆𗨄",
     "chinese": "成就",
     "english": "accomplishment, attainment; spiritual realization (Skt. siddhi)"
+  },
+  {
+    "tangut": "𗵆𗨄𗎘𗫡",
+    "chinese": "成就边至；至成就边；成就邊遍",
+    "english": ""
+  },
+  {
+    "tangut": "𗵆𗨄𗟻",
+    "chinese": "成就令",
+    "english": ""
   },
   {
     "tangut": "𗵆𗩱",
@@ -53330,6 +55000,11 @@
     "english": "parietal brain"
   },
   {
+    "tangut": "𗵣𘇂",
+    "chinese": "頂上",
+    "english": "top"
+  },
+  {
     "tangut": "𗵣𘐔",
     "chinese": "顶礼",
     "english": "prostration; reverent homage (Skt. namaskāra; Tib. phyag 'tshal)"
@@ -53518,6 +55193,16 @@
     "tangut": "𗵽𘆡",
     "chinese": "庄严",
     "english": "adorn, array, majestic adornment (Skt. vyūha / alaṃkāra); solemn"
+  },
+  {
+    "tangut": "𗵽𘆡𗭪",
+    "chinese": "能庄严",
+    "english": ""
+  },
+  {
+    "tangut": "𗵽𘆡𗿷",
+    "chinese": "有庄严",
+    "english": ""
   },
   {
     "tangut": "𗵽𘆡𘘚",
@@ -54340,6 +56025,11 @@
     "english": "sell"
   },
   {
+    "tangut": "𗶷𗄼",
+    "chinese": "往來",
+    "english": "back and forth"
+  },
+  {
     "tangut": "𗶷𗅉",
     "chinese": "去后",
     "english": "after leaving"
@@ -54358,6 +56048,16 @@
     "tangut": "𗶷𗫻",
     "chinese": "去留",
     "english": "stay or leave"
+  },
+  {
+    "tangut": "𗶷𗯩",
+    "chinese": "往處",
+    "english": "go somewhere"
+  },
+  {
+    "tangut": "𗶷𗶹",
+    "chinese": "往",
+    "english": "To"
   },
   {
     "tangut": "𗶷𗷄",
@@ -54558,6 +56258,11 @@
     "tangut": "𗷑𗥫",
     "chinese": "轻巧",
     "english": "lightweight"
+  },
+  {
+    "tangut": "𗷑𗶷",
+    "chinese": "輕往",
+    "english": "Go lightly"
   },
   {
     "tangut": "𗷖𗄪",
@@ -54870,6 +56575,11 @@
     "english": "Yan Yannian (personal name)"
   },
   {
+    "tangut": "𗷴𗇋",
+    "chinese": "敵論者",
+    "english": "Tib. phyir rgol ba"
+  },
+  {
     "tangut": "𗷴𘜏",
     "chinese": "比较",
     "english": "compare"
@@ -55125,9 +56835,19 @@
     "english": "Yide (title of nobility)"
   },
   {
+    "tangut": "𗸐𗳒𗟜𗧊",
+    "chinese": "（量論藏對譯：brtsal mathagtubyung ba）",
+    "english": "Tib. brtsal mathagtubyung ba"
+  },
+  {
     "tangut": "𗸐𗹔",
     "chinese": "枉公",
     "english": "to pervert public justice; betray public duty"
+  },
+  {
+    "tangut": "𗸐𘃡𗳒𘜤𗄈",
+    "chinese": "（量論藏對譯：brtsal mathagtubyung ba）",
+    "english": "Tib. brtsal mathagtubyung ba"
   },
   {
     "tangut": "𗸐𘅣",
@@ -55168,6 +56888,11 @@
     "tangut": "𗸔𗻼",
     "chinese": "斜笙",
     "english": "oblique sheng"
+  },
+  {
+    "tangut": "𗸔𘜘𗞞𘁂𗫻",
+    "chinese": "心要、精華、心臟",
+    "english": "Tib. hṛdaya"
   },
   {
     "tangut": "𗸔𘜘𘈪𘁂",
@@ -55398,6 +57123,11 @@
     "tangut": "𗸭𗖩",
     "chinese": "争吵",
     "english": "quarrel"
+  },
+  {
+    "tangut": "𗸮𗇋",
+    "chinese": "五智之主者",
+    "english": ""
   },
   {
     "tangut": "𗸮𗖩",
@@ -55700,6 +57430,16 @@
     "english": "Start of Spring (solar term)"
   },
   {
+    "tangut": "𗸸𗥤𗦇𗅋𗨻",
+    "chinese": "可得之所知境",
+    "english": "Tib. dmigs pa'i rig byar[ma]gyur pa"
+  },
+  {
+    "tangut": "𗸸𗦇",
+    "chinese": "所取",
+    "english": "Tib. gzung ba"
+  },
+  {
     "tangut": "𗸸𘟖",
     "chinese": "观察",
     "english": "observe"
@@ -55900,6 +57640,11 @@
     "english": "Liang Nazhengmao (personal name)"
   },
   {
+    "tangut": "𗹏𗘦𗡝𗈿",
+    "chinese": "多傑堅贊（金剛勝幢）",
+    "english": "Rdo rje rgyal mtshan (1502 Pillar One #12)"
+  },
+  {
     "tangut": "𗹏𗚩",
     "chinese": "邪道",
     "english": "evil ways"
@@ -55933,6 +57678,11 @@
     "tangut": "𗹏𗰊𘙐",
     "chinese": "那拶娃（人名）",
     "english": "Nazawa (personal name)"
+  },
+  {
+    "tangut": "𗹏𗳣𗙕𘏘𘊾𗘉",
+    "chinese": "（音）端必嘿嚕嘎",
+    "english": "Tib. dombiheruka"
   },
   {
     "tangut": "𗹏𗵘",
@@ -56245,9 +57995,29 @@
     "english": "all phenomena; all dharmas (Skt. sarvadharma; Tib. chos thams cad)"
   },
   {
+    "tangut": "𗹙𗄑𗄑𗲠𘍦𗫂𗤋",
+    "chinese": "一切法空無相",
+    "english": "Tib. chos thams cad stong pa nyid de mtshan nyid med pa"
+  },
+  {
+    "tangut": "𗹙𗄑𗄑𗲠𘟂𗎫𘃜𗤋",
+    "chinese": "一切法空無性相",
+    "english": "Tib. chos thams cad stong pa nyid de mtshan nyid med pa"
+  },
+  {
     "tangut": "𗹙𗄾",
     "chinese": "九九算术",
     "english": "ninety-nine arithmetic"
+  },
+  {
+    "tangut": "𗹙𗅋𗯮",
+    "chinese": "異法",
+    "english": "Tib. chos mi mthun pa"
+  },
+  {
+    "tangut": "𗹙𗅋𗯮𗿷",
+    "chinese": "具異法性者",
+    "english": "Tib. chos mi mthun pa nyid can"
   },
   {
     "tangut": "𗹙𗅲",
@@ -56345,6 +58115,11 @@
     "english": "Dharmakirti (Indian Buddhist logician; Skt. Dharmakīrti; Tib. chos kyi grags pa)"
   },
   {
+    "tangut": "𗹙𗧯",
+    "chinese": "有法",
+    "english": "Tib. chos can"
+  },
+  {
     "tangut": "𗹙𗨉𘔼",
     "chinese": "因聽法；聞法故",
     "english": "because of listening to the Dharma"
@@ -56355,6 +58130,16 @@
     "english": "normal drum"
   },
   {
+    "tangut": "𗹙𗯮",
+    "chinese": "同法",
+    "english": "Tib. chos mthun pa"
+  },
+  {
+    "tangut": "𗹙𗯮𗿷",
+    "chinese": "具同法性者",
+    "english": "Tib. chos mthun pa nyid can"
+  },
+  {
     "tangut": "𗹙𗰜",
     "chinese": "法续、法种",
     "english": "Dharma lineage; tantric continuum (Tib. chos kyi rgyud)"
@@ -56363,6 +58148,11 @@
     "tangut": "𗹙𗴐",
     "chinese": "醋法",
     "english": "vinegar method"
+  },
+  {
+    "tangut": "𗹙𗹙",
+    "chinese": "法王",
+    "english": "Tib. chos rje"
   },
   {
     "tangut": "𗹙𗼮",
@@ -56473,6 +58263,11 @@
     "tangut": "𗹠𗄎",
     "chinese": "巧勇",
     "english": "qiao yong"
+  },
+  {
+    "tangut": "𗹠𗅔𘏞𘛛𗹡𗹬",
+    "chinese": "無智之菩薩",
+    "english": "Tib. byang chub sems dpa' mi mkhas pa"
   },
   {
     "tangut": "𗹠𗏅",
@@ -56600,6 +58395,11 @@
     "english": "qiaoyong military title"
   },
   {
+    "tangut": "𗹡𗷸",
+    "chinese": "等持",
+    "english": ""
+  },
+  {
     "tangut": "𗹡𗸆",
     "chinese": "壮勇",
     "english": "brave"
@@ -56658,6 +58458,11 @@
     "tangut": "𗹢𗭍",
     "chinese": "修行",
     "english": "spiritual practice; conduct (Skt. caryā; Tib. spyod pa)"
+  },
+  {
+    "tangut": "𗹢𗵘",
+    "chinese": "修道",
+    "english": "path of cultivation"
   },
   {
     "tangut": "𗹢𘃠",
@@ -56970,6 +58775,11 @@
     "english": "change"
   },
   {
+    "tangut": "𗹦𘃡",
+    "chinese": "做天",
+    "english": "Be a god"
+  },
+  {
     "tangut": "𗹦𘃡𗼻𗇫",
     "chinese": "天设地造",
     "english": "made in heaven and earth"
@@ -57145,6 +58955,11 @@
     "english": "tent felt"
   },
   {
+    "tangut": "𗹨𘃡",
+    "chinese": "作帳",
+    "english": "bookkeeping"
+  },
+  {
     "tangut": "𗹨𘅣",
     "chinese": "密事",
     "english": "secret matter"
@@ -57188,6 +59003,11 @@
     "tangut": "𗹪𗧹",
     "chinese": "厄灾",
     "english": "disaster"
+  },
+  {
+    "tangut": "𗹪𗭪",
+    "chinese": "（量論藏對譯：sun'byinpa）",
+    "english": "Tib. sun'byinpa"
   },
   {
     "tangut": "𗹪𗯷",
@@ -57245,6 +59065,11 @@
     "english": "ruthless"
   },
   {
+    "tangut": "𗹬𗹬",
+    "chinese": "有情~RED",
+    "english": ""
+  },
+  {
     "tangut": "𗹬𘍦",
     "chinese": "情状",
     "english": "situation"
@@ -57288,6 +59113,26 @@
     "tangut": "𗹬𘟣𗄑𗄑",
     "chinese": "一切有情",
     "english": "all sentient beings (Skt. sarvasattva; Tib. sems can thams cad)"
+  },
+  {
+    "tangut": "𗹬𘟣𗉮𘃛𗌗",
+    "chinese": "速度一有情",
+    "english": "Tib. sems can thams cad myur du sgrol ba"
+  },
+  {
+    "tangut": "𗹬𘟣𗐯𘟣𘟣",
+    "chinese": "所有有情界",
+    "english": "Tib. sems can khams ji snyed"
+  },
+  {
+    "tangut": "𗹬𘟣𗵆𘇲𗟻",
+    "chinese": "令有情成熟",
+    "english": "Tib. sems can smin bya ba"
+  },
+  {
+    "tangut": "𗹬𘟣𗾫𘐩𗳭",
+    "chinese": "捨去眾生想",
+    "english": "Tib. sems can 'du shes yongs su spangs pa"
   },
   {
     "tangut": "𗹬𘟣𘟂𗾫",
@@ -57488,6 +59333,11 @@
     "tangut": "𗺉𗅲",
     "chinese": "法典",
     "english": "code"
+  },
+  {
+    "tangut": "𗺉𗋒",
+    "chinese": "（量論藏對譯：dpyadpa）",
+    "english": "Tib. dpyadpa"
   },
   {
     "tangut": "𗺉𗌮",
@@ -58305,6 +60155,11 @@
     "english": "dried ginger"
   },
   {
+    "tangut": "𗻼𗄈",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𗻼𗕼",
     "chinese": "生用",
     "english": "life use"
@@ -58408,6 +60263,11 @@
     "tangut": "𗼃𗑁𗶩𗕾",
     "chinese": "圣容提举（官名）",
     "english": "Superintendent of the Imperial Portrait; Shengrong Tiju (official title)"
+  },
+  {
+    "tangut": "𗼃𗡡𗙏𗗙𗍺𘐔",
+    "chinese": "敬礼圣妙音",
+    "english": ""
   },
   {
     "tangut": "𗼃𗡧",
@@ -58590,6 +60450,11 @@
     "english": "Noble Avalokitesvara Bodhisattva (Skt. Āryāvalokiteśvara; Tib. 'phags pa spyan ras gzigs dbang phyug)"
   },
   {
+    "tangut": "𗼃𘝯𘝵𗦳𗗙𗃵𗅁",
+    "chinese": "於聖觀自在之殿中",
+    "english": "Tib. spyan ras gzugs dbang phyug gi gnas na"
+  },
+  {
     "tangut": "𗼃𘝯𘝵𗦳𘜶𗈁𗤶𗄊𗧯𗣩𘉐𗖰𗖵𗰖",
     "chinese": "《聖觀自在大悲心總持功能依經錄》",
     "english": "Ārya-Avalokiteśvara Great Compassion Dhāraṇī Sūtra (Tangut title)"
@@ -58628,6 +60493,11 @@
     "tangut": "𗼄𗼄",
     "chinese": "方便",
     "english": "convenient"
+  },
+  {
+    "tangut": "𗼄𘂆𘜘𗩱𘃞",
+    "chinese": "亦將得逞也",
+    "english": "Tib. glags kyang myed par 'gyur ro"
   },
   {
     "tangut": "𗼄𘏽",
@@ -58743,6 +60613,11 @@
     "tangut": "𗼇𘂜𗫦𘍞",
     "chinese": "番汉学院（官署）",
     "english": "Tangut and Chinese Academy (government office)"
+  },
+  {
+    "tangut": "𗼇𘂜𗿳𗖵𘃎𘇂𗊏",
+    "chinese": "",
+    "english": ""
   },
   {
     "tangut": "𗼇𘂜𘜶𘘝𘍞",
@@ -59070,6 +60945,11 @@
     "english": "lunar stimulus"
   },
   {
+    "tangut": "𗼑𘉍𗦻𗪛",
+    "chinese": "月稱（論師）",
+    "english": "Candrakīrti (Moonlight-Renowned)"
+  },
+  {
     "tangut": "𗼑𘓳",
     "chinese": "全月",
     "english": "full month"
@@ -59213,6 +61093,11 @@
     "tangut": "𗼕𘂬",
     "chinese": "有福",
     "english": "blessed"
+  },
+  {
+    "tangut": "𗼕𘃡",
+    "chinese": "為福",
+    "english": "for blessing"
   },
   {
     "tangut": "𗼕𘄡",
@@ -60000,6 +61885,11 @@
     "english": "yingmen"
   },
   {
+    "tangut": "𗼹𗓰𗁬",
+    "chinese": "阿難陀（疑誤）",
+    "english": ""
+  },
+  {
     "tangut": "𗼹𗽊",
     "chinese": "洞穴",
     "english": "cave"
@@ -60725,6 +62615,11 @@
     "english": "cattle"
   },
   {
+    "tangut": "𗽈𗭪",
+    "chinese": "農用",
+    "english": "agricultural use"
+  },
+  {
     "tangut": "𗽈𗱀",
     "chinese": "农主（官名）",
     "english": "Agricultural Superintendent; Head of Farming Affairs; Nongzhu (official title)"
@@ -60743,6 +62638,11 @@
     "tangut": "𗽈𗿳",
     "chinese": "农时",
     "english": "agricultural season"
+  },
+  {
+    "tangut": "𗽈𘃡",
+    "chinese": "耕作",
+    "english": "Cultivation"
   },
   {
     "tangut": "𗽈𘅫",
@@ -61655,6 +63555,11 @@
     "english": "Commander of the Divine Strategy Army; Shence (official title)"
   },
   {
+    "tangut": "𗾈𗹨",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𗾈𗺌",
     "chinese": "神足；神变月",
     "english": "bases of miraculous power (Skt. ṛddhipāda); first lunar month of miracles"
@@ -61853,6 +63758,11 @@
     "tangut": "𗾔𗼑𗵫𗥆",
     "chinese": "日月星辰",
     "english": "sun, moon, stars"
+  },
+  {
+    "tangut": "𗾔𘇂",
+    "chinese": "日中",
+    "english": "Japan and China"
   },
   {
     "tangut": "𗾔𘉍",
@@ -62260,6 +64170,11 @@
     "english": "foresight"
   },
   {
+    "tangut": "𗾫𗖵",
+    "chinese": "隨所思",
+    "english": "Tib. bsam pa ji bzhin"
+  },
+  {
     "tangut": "𗾫𗡶",
     "chinese": "想法",
     "english": "ideas"
@@ -62283,6 +64198,11 @@
     "tangut": "𗾫𗱧",
     "chinese": "思虑",
     "english": "think"
+  },
+  {
+    "tangut": "𗾫𘞌𗆮𘅍",
+    "chinese": "滅諸想已",
+    "english": "Tib. 'du shes mam par log nas"
   },
   {
     "tangut": "𗾬𗘍",
@@ -62623,6 +64543,11 @@
     "tangut": "𗿅𗾑",
     "chinese": "亲家母",
     "english": "in-laws"
+  },
+  {
+    "tangut": "𗿅𘃡",
+    "chinese": "為婚",
+    "english": "for marriage"
   },
   {
     "tangut": "𗿆𗣩",
@@ -63350,6 +65275,11 @@
     "english": "Vulture Peak; Grdhrakuta (Skt. Gṛdhrakūṭa; Tib. bya rgod phung po'i ri)"
   },
   {
+    "tangut": "𗿼𗌹𗉋𘑗𘂤𗫻",
+    "chinese": "住於靈鷲山中",
+    "english": "Tib. bya rgod phung po'i ri la bzhugs pa"
+  },
+  {
     "tangut": "𗿼𗡴𗊂",
     "chinese": "飞江舟",
     "english": "feijiangzhou"
@@ -63565,6 +65495,11 @@
     "english": "weary mind; sense of renunciation (Tib. skyo ba'i blo)"
   },
   {
+    "tangut": "𘀀𘈐𗤶𗫂𗽀𗰣𗅋𗄈",
+    "chinese": "不起塵許厭倦心",
+    "english": "Tib. skyo bo'i blo ni rdul tsam skye bar mi 'gyur ba"
+  },
+  {
     "tangut": "𘀂𗈜",
     "chinese": "厌弃",
     "english": "dislike"
@@ -63618,6 +65553,16 @@
     "tangut": "𘀄𗤩𘂆",
     "chinese": "御园子",
     "english": "miyuanko"
+  },
+  {
+    "tangut": "𘀄𗥔𗤻𗑗𗤔𗗙𗦳",
+    "chinese": "吉祥莲华舞自在",
+    "english": ""
+  },
+  {
+    "tangut": "𘀄𗥔𘕂𗵫𘇂𗹰𗥔",
+    "chinese": "吉祥游宿具中围",
+    "english": ""
   },
   {
     "tangut": "𘀄𗧹",
@@ -63745,6 +65690,11 @@
     "english": "gadfly; horsefly (Tib. sha sbrang)"
   },
   {
+    "tangut": "𘀌𗩹",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𘀍𗏵",
     "chinese": "名为",
     "english": "named; entitled (phonetic loan; Skt. nāma)"
@@ -63828,6 +65778,11 @@
     "tangut": "𘀏𗭴",
     "chinese": "濮阳（地名）",
     "english": "Puyang (place name)"
+  },
+  {
+    "tangut": "𘀏𘀏",
+    "chinese": "",
+    "english": ""
   },
   {
     "tangut": "𘀏𘂋",
@@ -63928,6 +65883,11 @@
     "tangut": "𘀗𗔳",
     "chinese": "天祖",
     "english": "tianzu"
+  },
+  {
+    "tangut": "𘀗𗖵𗵘𗏴",
+    "chinese": "唐三藏",
+    "english": ""
   },
   {
     "tangut": "𘀗𗟟",
@@ -64345,9 +66305,19 @@
     "english": "to expound; to proclaim; to teach"
   },
   {
+    "tangut": "𘀼𘎪𗹠",
+    "chinese": "演说善于",
+    "english": ""
+  },
+  {
     "tangut": "𘀼𘕍",
     "chinese": "说真话",
     "english": "tell the truth"
+  },
+  {
+    "tangut": "𘀽𗧓",
+    "chinese": "我說",
+    "english": "Tib. ngas bshad"
   },
   {
     "tangut": "𘀿𘀬",
@@ -64780,6 +66750,11 @@
     "english": "karmic maturation; ripened fruition (Skt. vipākaphala; Tib. rnam par smin pa)"
   },
   {
+    "tangut": "𘁟𘇲𗱱𗅋𗑩",
+    "chinese": "不求異熟報",
+    "english": "Tib. ram par smin la re la med pa"
+  },
+  {
     "tangut": "𘁟𘇲𘛽",
     "chinese": "异熟身",
     "english": "karmically ripened body"
@@ -65018,6 +66993,11 @@
     "tangut": "𘂆𗣫",
     "chinese": "小",
     "english": "small"
+  },
+  {
+    "tangut": "𘂆𗩱",
+    "chinese": "亦能",
+    "english": "Can also"
   },
   {
     "tangut": "𘂆𗵘",
@@ -65288,6 +67268,16 @@
     "tangut": "𘂜𘝞",
     "chinese": "汉文",
     "english": "chinese"
+  },
+  {
+    "tangut": "𘂝𗤋𘃸𗤋𘃞",
+    "chinese": "無減無增也",
+    "english": "Tib. bri ba med pa gang ba med pa'o"
+  },
+  {
+    "tangut": "𘂝𗤋𘃸𗤋𘃞𘑛",
+    "chinese": "無減無增也",
+    "english": "Tib. bri ba med pa gang ba med pa'o"
   },
   {
     "tangut": "𘂠𗓆",
@@ -65680,6 +67670,11 @@
     "english": "silver ball"
   },
   {
+    "tangut": "𘂲𘙰",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𘂳𗰔",
     "chinese": "然友（人名）",
     "english": "Ran You (personal name)"
@@ -66060,6 +68055,11 @@
     "english": "finger copy"
   },
   {
+    "tangut": "𘃎𗍊𗣼𗣯𘙇𗣗",
+    "chinese": "平治如掌",
+    "english": "Tib. lag mthil ltar mnyam par byas pa"
+  },
+  {
     "tangut": "𘃎𘇂",
     "chinese": "《番汉合时掌中珠》",
     "english": "Pearl in the Palm (Fanhan Heshi Zhangzhongzhu)"
@@ -66190,6 +68190,11 @@
     "english": "upholder; bearer (of scriptures or vows; Skt. dhāraka)"
   },
   {
+    "tangut": "𘃝𗜈𗦇",
+    "chinese": "受持所",
+    "english": ""
+  },
+  {
     "tangut": "𘃝𗭍",
     "chinese": "行遣",
     "english": "dispatch"
@@ -66295,9 +68300,24 @@
     "english": "guiwei ganzhi"
   },
   {
+    "tangut": "𘃡𗇋𗤋𗸸",
+    "chinese": "不緣作者",
+    "english": "Tib. byed papo mi dmigs pa"
+  },
+  {
     "tangut": "𘃡𗇋𘞙",
     "chinese": "作者",
     "english": "agent; doer; creator (Skt. kartṛ; Tib. byed pa po)"
+  },
+  {
+    "tangut": "𘃡𗣬",
+    "chinese": "造作",
+    "english": "Pretentious"
+  },
+  {
+    "tangut": "𘃡𗤋",
+    "chinese": "無為",
+    "english": "Wuwei"
   },
   {
     "tangut": "𘃡𗭍",
@@ -66473,6 +68493,11 @@
     "tangut": "𘃪𗵫",
     "chinese": "毕宿",
     "english": "bisu"
+  },
+  {
+    "tangut": "𘃪𘄴𗰖𘐆",
+    "chinese": "大印究竟要集记，另称 《大印究竟要集显卷》",
+    "english": ""
   },
   {
     "tangut": "𘃫𗅇",
@@ -67095,6 +69120,11 @@
     "english": "Bhagavat; Blessed One (phonetic transcription; Skt. Bhagavat)"
   },
   {
+    "tangut": "𘄍𗓧𘄍𗯵𘟣𗰛",
+    "chinese": "出有坏",
+    "english": "Skt. bhagavat"
+  },
+  {
     "tangut": "𘄍𘇜",
     "chinese": "播杯（薄备）（番姓）",
     "english": "Bobei (Tangut surname)"
@@ -67133,6 +69163,11 @@
     "tangut": "𘄎𗑗𗖟𘒣",
     "chinese": "清净偈",
     "english": "pure verse; lucid stanza (Tib. dang ba'i tshigs su bcad pa)"
+  },
+  {
+    "tangut": "𘄎𗓧𘄎",
+    "chinese": "薄伽梵、世尊",
+    "english": "Tib. bcom ldan 'das"
   },
   {
     "tangut": "𘄎𗢷",
@@ -67290,6 +69325,11 @@
     "english": "inintelligent"
   },
   {
+    "tangut": "𘄡𗤋𘜘𗤋",
+    "chinese": "無智無得",
+    "english": "Tib. ye shes med thob pa med pa"
+  },
+  {
     "tangut": "𘄡𗤨",
     "chinese": "智弱",
     "english": "mentally handicapped"
@@ -67368,6 +69408,11 @@
     "tangut": "𘄡𘄣",
     "chinese": "知识",
     "english": "knowledge"
+  },
+  {
+    "tangut": "𘄡𘈷",
+    "chinese": "本尊",
+    "english": ""
   },
   {
     "tangut": "𘄡𘋨",
@@ -67610,6 +69655,16 @@
     "english": "\"taishang lao said that he was born with yin sutra\" tao sutra"
   },
   {
+    "tangut": "𘄱𗽦",
+    "chinese": "",
+    "english": ""
+  },
+  {
+    "tangut": "𘄱𗽦𘋅",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𘄱𘀏",
     "chinese": "田布（人名）音天宝（唐玄宗）年号",
     "english": "Tian Bu (personal name); also transcribes Tianbao (era name of Emperor Xuanzong of Tang)"
@@ -67813,6 +69868,11 @@
     "tangut": "𘄴𘟙𗵸",
     "chinese": "齐王宪（人名）",
     "english": "King Xian of Qi (personal name)"
+  },
+  {
+    "tangut": "𘄵𘘂𗏹𘜘",
+    "chinese": "恆得暇滿",
+    "english": "Tib. dal ba rtag tu rnyed pa"
   },
   {
     "tangut": "𘄷𘁿",
@@ -68028,6 +70088,11 @@
     "tangut": "𘅄𘄂𘈪",
     "chinese": "梵语",
     "english": "Sanskrit (Skt. saṃskṛta)"
+  },
+  {
+    "tangut": "𘅄𘜘",
+    "chinese": "靈驚山",
+    "english": "Tib. bya rgod phung po'i ri"
   },
   {
     "tangut": "𘅅𗭇",
@@ -68698,6 +70763,11 @@
     "tangut": "𘅫𗿒",
     "chinese": "大役",
     "english": "important role"
+  },
+  {
+    "tangut": "𘅫𘃡",
+    "chinese": "做事",
+    "english": "Do things"
   },
   {
     "tangut": "𘅫𘃪",
@@ -70075,6 +72145,11 @@
     "english": "mistake"
   },
   {
+    "tangut": "𘇄𗯝",
+    "chinese": "破除／遣除",
+    "english": "Tib. bsal balasbzlogpa"
+  },
+  {
     "tangut": "𘇄𗷐",
     "chinese": "弃除",
     "english": "abandon"
@@ -70580,6 +72655,11 @@
     "english": "special"
   },
   {
+    "tangut": "𘈃𘍳𘃨",
+    "chinese": "殊勝造（論典）",
+    "english": ""
+  },
+  {
     "tangut": "𘈃𘍳𘘣",
     "chinese": "殊胜",
     "english": "supreme; excellent; extraordinary (Skt. viśiṣṭa)"
@@ -70750,6 +72830,11 @@
     "english": "centauri palace"
   },
   {
+    "tangut": "𘈑𘇂",
+    "chinese": "人中",
+    "english": "Among people"
+  },
+  {
     "tangut": "𘈑𘓊",
     "chinese": "小人",
     "english": "villain"
@@ -70825,6 +72910,16 @@
     "english": "elsewhere"
   },
   {
+    "tangut": "𘈒𗖌",
+    "chinese": "某一人、某人",
+    "english": "Tib. gzhan zhig"
+  },
+  {
+    "tangut": "𘈒𗗙𗑩𗡶𗷰",
+    "chinese": "破他宗（科判語）",
+    "english": "refuting others' propositions"
+  },
+  {
     "tangut": "𘈒𗤳",
     "chinese": "异姓",
     "english": "different surname"
@@ -70833,6 +72928,11 @@
     "tangut": "𘈒𗤶",
     "chinese": "异心",
     "english": "dissent"
+  },
+  {
+    "tangut": "𘈒𗨉𗖌𗀔",
+    "chinese": "於某一時",
+    "english": "Tib. dus gzhan zhig na"
   },
   {
     "tangut": "𘈒𗴮",
@@ -70913,6 +73013,11 @@
     "tangut": "𘈘𗊢",
     "chinese": "重数",
     "english": "multiplicity"
+  },
+  {
+    "tangut": "𘈘𗧘",
+    "chinese": "隔越／遠離（非現見）",
+    "english": "Tib. bskal pa'i don"
   },
   {
     "tangut": "𘈘𗷖",
@@ -71048,6 +73153,11 @@
     "tangut": "𘈞𘄽",
     "chinese": "美梦",
     "english": "sweet dream"
+  },
+  {
+    "tangut": "𘈞𘇂",
+    "chinese": "夢中",
+    "english": "In a dream"
   },
   {
     "tangut": "𘈞𘍔",
@@ -71210,6 +73320,11 @@
     "english": "one word"
   },
   {
+    "tangut": "𘈩𗠁𘟛𗳌𘋟𗫡𗰖𗖍",
+    "chinese": "聖勝慧到彼岸集頌",
+    "english": ""
+  },
+  {
     "tangut": "𘈩𗡞",
     "chinese": "一千",
     "english": "one thousand"
@@ -71248,6 +73363,11 @@
     "tangut": "𘈩𗦻",
     "chinese": "一名",
     "english": "one"
+  },
+  {
+    "tangut": "𘈩𗦻𗨁𗭼",
+    "chinese": "毗卢遮那",
+    "english": ""
   },
   {
     "tangut": "𘈩𗧯",
@@ -71310,6 +73430,11 @@
     "english": "a field (a field cultivated by one man in ancient times, that is, a hundred fields)"
   },
   {
+    "tangut": "𘈩𗼃𗠁𘟛𗳌𘋟𗫡𘉋𗡞𗖍",
+    "chinese": "警《聖勝慧到彼岸八千頌",
+    "english": ""
+  },
+  {
     "tangut": "𘈩𗽋",
     "chinese": "一亩",
     "english": "one acre"
@@ -71363,6 +73488,11 @@
     "tangut": "𘈩𘋠",
     "chinese": "一种",
     "english": "a"
+  },
+  {
+    "tangut": "𘈩𘋠𗍥𘟙",
+    "chinese": "一种金刚",
+    "english": ""
   },
   {
     "tangut": "𘈩𘍞",
@@ -71503,6 +73633,11 @@
     "tangut": "𘈫𗜓",
     "chinese": "伍奢（人名）",
     "english": "Wu She (personal name)"
+  },
+  {
+    "tangut": "𘈫𗜪𗼐",
+    "chinese": "",
+    "english": ""
   },
   {
     "tangut": "𘈫𗭴",
@@ -71690,6 +73825,11 @@
     "english": "eldest son"
   },
   {
+    "tangut": "𘈷𗍊",
+    "chinese": "猶子",
+    "english": "Juzi"
+  },
+  {
     "tangut": "𘈷𗎭",
     "chinese": "子宫相术",
     "english": "hysteroscopy"
@@ -71810,6 +73950,11 @@
     "english": "karma"
   },
   {
+    "tangut": "𘈽𘃡",
+    "chinese": "作業",
+    "english": "homework"
+  },
+  {
     "tangut": "𘈾𗂥",
     "chinese": "长久",
     "english": "long"
@@ -71918,6 +74063,11 @@
     "tangut": "𘉀𗿷𘓐",
     "chinese": "有官人",
     "english": "there are officials"
+  },
+  {
+    "tangut": "𘉀𘃡",
+    "chinese": "為官",
+    "english": "official"
   },
   {
     "tangut": "𘉀𘄿",
@@ -72195,6 +74345,11 @@
     "english": "false edict"
   },
   {
+    "tangut": "𘉇𘃡",
+    "chinese": "作偽",
+    "english": "falsification"
+  },
+  {
     "tangut": "𘉇𘎪",
     "chinese": "诈言",
     "english": "lie"
@@ -72243,6 +74398,11 @@
     "tangut": "𘉋𗅋𘅻",
     "chinese": "八无暇",
     "english": "eight non-leisures; eight states lacking opportunity for Dharma practice (Skt. aṣṭākṣaṇa; Tib. mi khom pa brgyad)"
+  },
+  {
+    "tangut": "𘉋𗅋𘅻𘐩",
+    "chinese": "捨八無暇",
+    "english": "Tib. mi khom pa brgyad spong ba"
   },
   {
     "tangut": "𘉋𗆪",
@@ -72343,6 +74503,11 @@
     "tangut": "𘉋𗤒",
     "chinese": "八年",
     "english": "eight years"
+  },
+  {
+    "tangut": "𘉋𗦻",
+    "chinese": "諡號／稱號（《十二國》）",
+    "english": "posthumous title; epithet"
   },
   {
     "tangut": "𘉋𗬥",
@@ -72548,6 +74713,11 @@
     "tangut": "𘉍𘖑𗆄𗌮𗆐",
     "chinese": "无量光如来",
     "english": "Tathagata Amitabha (Skt. Amitābha Tathāgata; Tib. de bzhin gshegs pa 'od dpag med)"
+  },
+  {
+    "tangut": "𘉍𘖑𗆄𗌮𗆐𗗙𗦻",
+    "chinese": "無量光如來之名",
+    "english": "Tib. de bzhin gshegs pa 'od dpag med kyimtshan"
   },
   {
     "tangut": "𘉍𘚅",
@@ -72830,6 +75000,11 @@
     "english": "pile up"
   },
   {
+    "tangut": "𘉘𗂎",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𘉘𗌰",
     "chinese": "叙布（番姓）",
     "english": "Xubu (Tangut surname)"
@@ -73065,6 +75240,11 @@
     "english": "inauspicious star / taboo star (astrology)"
   },
   {
+    "tangut": "𘉼𘃡",
+    "chinese": "為害",
+    "english": "harm"
+  },
+  {
     "tangut": "𘉽𗮴",
     "chinese": "癞疮",
     "english": "sores"
@@ -73210,9 +75390,19 @@
     "english": "lower realms; unfortunate rebirths (Skt. durgati; Tib. ngan song)"
   },
   {
+    "tangut": "𘊄𗷖𘂤𗅋𗈀",
+    "chinese": "恶趣中不堕",
+    "english": ""
+  },
+  {
     "tangut": "𘊄𘀼",
     "chinese": "隐善扬恶",
     "english": "conceal good and spread evil"
+  },
+  {
+    "tangut": "𘊄𘃡",
+    "chinese": "作惡",
+    "english": "do evil"
   },
   {
     "tangut": "𘊄𘃨",
@@ -73680,6 +75870,11 @@
     "english": "to impute, conceptualize hypothetically (Skt. pari-√kḷp)"
   },
   {
+    "tangut": "𘊛𗷰",
+    "chinese": "以喻破除（科判語）",
+    "english": "rejection with example"
+  },
+  {
     "tangut": "𘊛𘏚𗤋",
     "chinese": "无与等、无匹",
     "english": "incomparable; matchless (Skt. anupama)"
@@ -74085,6 +76280,16 @@
     "english": "full"
   },
   {
+    "tangut": "𘊲𘖑𘒻",
+    "chinese": "不及一分",
+    "english": "Tib. char mi phod"
+  },
+  {
+    "tangut": "𘊳𗍊",
+    "chinese": "如林",
+    "english": "Like a forest"
+  },
+  {
     "tangut": "𘊳𗔼",
     "chinese": "丛战",
     "english": "cluster war"
@@ -74103,6 +76308,11 @@
     "tangut": "𘊳𘂳",
     "chinese": "队中",
     "english": "in the team"
+  },
+  {
+    "tangut": "𘊳𘇂",
+    "chinese": "林中",
+    "english": "In the forest"
   },
   {
     "tangut": "𘊳𘊳",
@@ -74333,6 +76543,11 @@
     "tangut": "𘊾𗏵𗥰𗫍𗥰",
     "chinese": "莲花戒",
     "english": "Kamalasila (Indian Buddhist philosopher; Skt. Kamalaśīla; Tib. ka ma la shī la)"
+  },
+  {
+    "tangut": "𘊾𗏵𗫍𗥰",
+    "chinese": "超戒寺",
+    "english": "Vikramaśīla Monastery"
   },
   {
     "tangut": "𘊾𗒮",
@@ -74695,6 +76910,11 @@
     "english": "Vairocana Buddha (Skt. Vairocana; Tib. rnam par snang mdzad)"
   },
   {
+    "tangut": "𘋠𗭼𘏋",
+    "chinese": "种明满",
+    "english": ""
+  },
+  {
     "tangut": "𘋠𗹬",
     "chinese": "识、种识",
     "english": "consciousness (Skt. vijñāna; Tib. rnam par shes pa)"
@@ -74713,6 +76933,11 @@
     "tangut": "𘋠𘋠",
     "chinese": "种种",
     "english": "various"
+  },
+  {
+    "tangut": "𘋠𘋠𗒛𗅲𗗙𗼄𘕤",
+    "chinese": "种种乘理之方便",
+    "english": ""
   },
   {
     "tangut": "𘋠𘌎",
@@ -74960,6 +77185,11 @@
     "english": "rule the people"
   },
   {
+    "tangut": "𘋨𘃡",
+    "chinese": "為帝",
+    "english": "for the emperor"
+  },
+  {
     "tangut": "𘋨𘄡",
     "chinese": "君智",
     "english": "junzhi"
@@ -75035,6 +77265,11 @@
     "english": "\"age of regents \""
   },
   {
+    "tangut": "𘋫𗹟",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𘋫𘋭",
     "chinese": "跌倒",
     "english": "fell"
@@ -75058,6 +77293,16 @@
     "tangut": "𘋮𗣱",
     "chinese": "守立",
     "english": "defend"
+  },
+  {
+    "tangut": "𘋮𘉒",
+    "chinese": "法轮",
+    "english": ""
+  },
+  {
+    "tangut": "𘋯𘃡",
+    "chinese": "作繭",
+    "english": "cocoon"
   },
   {
     "tangut": "𘋯𘍴",
@@ -76095,6 +78340,21 @@
     "english": "round"
   },
   {
+    "tangut": "𘌽𗂧",
+    "chinese": "此國",
+    "english": "This country"
+  },
+  {
+    "tangut": "𘌽𗅉",
+    "chinese": "此後",
+    "english": "This"
+  },
+  {
+    "tangut": "𘌽𗅲",
+    "chinese": "此法",
+    "english": "This method"
+  },
+  {
     "tangut": "𘌽𗅲𗰓𘟣",
     "chinese": "岂有此理",
     "english": "outrageous"
@@ -76115,14 +78375,119 @@
     "english": "thus have I heard (canonical sutra opening; Skt. evaṃ mayā śrutam; Tib. 'di skad bdag gis thos pa)"
   },
   {
+    "tangut": "𘌽𗍊𗹙𗄑𗄑𗲠",
+    "chinese": "如是一切法空",
+    "english": "Tib. de lta bas na chos thams cad stong pa nyid de"
+  },
+  {
+    "tangut": "𘌽𗏡",
+    "chinese": "此後",
+    "english": "This"
+  },
+  {
+    "tangut": "𘌽𗏣",
+    "chinese": "此方",
+    "english": "This side"
+  },
+  {
+    "tangut": "𘌽𗤶",
+    "chinese": "此心",
+    "english": "This heart"
+  },
+  {
+    "tangut": "𘌽𗥓",
+    "chinese": "此病",
+    "english": "The disease"
+  },
+  {
+    "tangut": "𘌽𗧘",
+    "chinese": "此",
+    "english": "This"
+  },
+  {
+    "tangut": "𘌽𗧘𗤄𗓀",
+    "chinese": "請問此義",
+    "english": "Tib. don de zhu ba"
+  },
+  {
+    "tangut": "𘌽𗧘𗤄𘓉",
+    "chinese": "請問此義",
+    "english": "Tib. don de zhu ba"
+  },
+  {
     "tangut": "𘌽𗰣𗟭",
     "chinese": "仅此、就这样",
     "english": "merely this; just so (Tib. 'di tsam)"
   },
   {
+    "tangut": "𘌽𗵘",
+    "chinese": "此道",
+    "english": "This way"
+  },
+  {
+    "tangut": "𘌽𗺉",
+    "chinese": "此本",
+    "english": "This book"
+  },
+  {
+    "tangut": "𘌽𗾞",
+    "chinese": "此日",
+    "english": "This day"
+  },
+  {
+    "tangut": "𘌽𗿳",
+    "chinese": "此時",
+    "english": "At this moment"
+  },
+  {
+    "tangut": "𘌽𘅣",
+    "chinese": "此事",
+    "english": "The matter"
+  },
+  {
+    "tangut": "𘌽𘎐",
+    "chinese": "此番",
+    "english": "This time"
+  },
+  {
     "tangut": "𘌽𘏰",
     "chinese": "现在",
     "english": "now"
+  },
+  {
+    "tangut": "𘌽𘒣",
+    "chinese": "此言",
+    "english": "This statement"
+  },
+  {
+    "tangut": "𘌽𘓐",
+    "chinese": "此人",
+    "english": "This person"
+  },
+  {
+    "tangut": "𘌽𘔮",
+    "chinese": "此物",
+    "english": "This thing"
+  },
+  {
+    "tangut": "𘌽𘗽",
+    "chinese": "此世",
+    "english": "This world"
+  },
+  {
+    "tangut": "𘌽𘘥𘃡𘃡",
+    "chinese": "如是說",
+    "english": "Tib. 'di skad"
+  },
+  {
+    "tangut": "𘌽𘝞",
+    "chinese": "此文",
+    "english": "This article"
+  },
+  {
+    "tangut": "𘌽𘝦𘃡𗋸𗜍𗧓",
+    "chinese": "彼恐殺我",
+    "english": "Tib. 'di yis bdag ni bsad par 'gyur du 'ong"
   },
   {
     "tangut": "𘌾𗫀",
@@ -76340,9 +78705,24 @@
     "english": "prison; jail (Skt. bandhanāgāra; Tib. btson ra)"
   },
   {
+    "tangut": "𘍓𗸀𗅁𘍴𗼫",
+    "chinese": "陷人牢獄時",
+    "english": "Tib. btson rar chud pa'i tshe"
+  },
+  {
     "tangut": "𘍓𘐬",
     "chinese": "狱杖",
     "english": "prison stick"
+  },
+  {
+    "tangut": "𘍔𗄑𗄑𘈃𘍳𘏄𗟻",
+    "chinese": "令除一切苦",
+    "english": "Tib. sdug bsngal thams cad rab tu zhi bar byed pa"
+  },
+  {
+    "tangut": "𘍔𗉛𗄑𗄑𘞌𗓝𗩱",
+    "chinese": "能除一切苦",
+    "english": "Tib. sdug bsngal thams cad rab tu zhi bar byed pa"
   },
   {
     "tangut": "𘍔𗗚",
@@ -76373,6 +78753,11 @@
     "tangut": "𘍔𗫉",
     "chinese": "苦乐",
     "english": "bittersweet"
+  },
+  {
+    "tangut": "𘍔𗰖𗈞𗵘𗤋",
+    "chinese": "無苦集滅道",
+    "english": "Tib. sdug bsngal ba dang kun 'byung ba dang 'gog pa dang lam med"
   },
   {
     "tangut": "𘍔𗱱",
@@ -76473,6 +78858,11 @@
     "tangut": "𘍞𘏋",
     "chinese": "圆满",
     "english": "complete"
+  },
+  {
+    "tangut": "𘍞𘏋𗤻𗑗𗋚𗍊𘅞",
+    "chinese": "殊胜圆满莲花面/犹如圆满莲花面",
+    "english": ""
   },
   {
     "tangut": "𘍞𘕴",
@@ -77025,6 +79415,11 @@
     "english": "archer"
   },
   {
+    "tangut": "𘎗𘃡",
+    "chinese": "為弓",
+    "english": "For the bow"
+  },
+  {
     "tangut": "𘎗𘄽",
     "chinese": "良弓",
     "english": "good bow"
@@ -77183,6 +79578,11 @@
     "tangut": "𘎪𘀽",
     "chinese": "说讲",
     "english": "tell me"
+  },
+  {
+    "tangut": "𘎪𘃪",
+    "chinese": "說已",
+    "english": "Tib. bstan zin"
   },
   {
     "tangut": "𘎪𘄽",
@@ -77400,6 +79800,11 @@
     "english": "lesheng"
   },
   {
+    "tangut": "𘎳𘟣",
+    "chinese": "（量論藏對譯：skyebacan/ skyebadangldanpa）",
+    "english": "Tib. skyebacan/ skyebadangldanpa"
+  },
+  {
     "tangut": "𘎵𗅲",
     "chinese": "租法",
     "english": "rent law"
@@ -77513,6 +79918,11 @@
     "tangut": "𘎼𘎪",
     "chinese": "忏悔、发露忏悔",
     "english": "confession (of offenses; Skt. pratideśanā)"
+  },
+  {
+    "tangut": "𘎼𘏵𗼕𗣼",
+    "chinese": "福德",
+    "english": ""
   },
   {
     "tangut": "𘎼𘑐",
@@ -77900,6 +80310,16 @@
     "english": "blood (phonetic loan; Skt. rudhira)"
   },
   {
+    "tangut": "𘏚𗁁",
+    "chinese": "可以",
+    "english": "Yes"
+  },
+  {
+    "tangut": "𘏚𗤋",
+    "chinese": "不可",
+    "english": "No"
+  },
+  {
     "tangut": "𘏚𘐏",
     "chinese": "处置",
     "english": "dispose of"
@@ -77945,6 +80365,16 @@
     "english": "perfection; transcendence; paramita (Skt. pāramitā)"
   },
   {
+    "tangut": "𘏞𗓽𘟠",
+    "chinese": "菩薩度",
+    "english": ""
+  },
+  {
+    "tangut": "𘏞𗓽𘟠𗸰",
+    "chinese": "波羅蜜多（疑誤）",
+    "english": ""
+  },
+  {
     "tangut": "𘏞𗢈",
     "chinese": "菩萨",
     "english": "bodhisattva (Sinitic phonetic loan; Skt. bodhisattva)"
@@ -77978,6 +80408,11 @@
     "tangut": "𘏞𘛛𗗙𗛆",
     "chinese": "菩提支",
     "english": "factor of awakening; limb of enlightenment (Skt. bodhyaṅga)"
+  },
+  {
+    "tangut": "𘏞𘛛𗣼𘉐𗋸𗹪",
+    "chinese": "恐毀菩提功德",
+    "english": "Tib. byang chub yon tan nyams 'gyur 'ong"
   },
   {
     "tangut": "𘏞𘛛𗤶",
@@ -78018,6 +80453,16 @@
     "tangut": "𘏞𘛛𗹡𗹬𗗙𘝦𘂤𘃽𗡶",
     "chinese": "《入菩提行論》",
     "english": "Bodhicaryāvatāra (Entering the Way of the Bodhisattva)"
+  },
+  {
+    "tangut": "𘏞𘛛𗹡𗹬𘕿𗓚𘃡",
+    "chinese": "塗抹菩薩身",
+    "english": "Tib. byang chub sems dpa' la nyug byed pa"
+  },
+  {
+    "tangut": "𘏞𘛛𗹡𗹬𘜶𗹡𗹬",
+    "chinese": "菩提勇识大勇识",
+    "english": ""
   },
   {
     "tangut": "𘏞𘛛𘈬𗦺",
@@ -78708,6 +81153,11 @@
     "tangut": "𘐀𗂧",
     "chinese": "蕃国",
     "english": "Tangut/Tibetan state; foreign state"
+  },
+  {
+    "tangut": "𘐀𗂧𘋮𗰹𗡱𗷲",
+    "chinese": "精進獅子",
+    "english": ""
   },
   {
     "tangut": "𘐀𗃰",
@@ -79405,6 +81855,11 @@
     "english": "landscape: mountains and waters"
   },
   {
+    "tangut": "𘑗𗍊",
+    "chinese": "如山",
+    "english": "As mountains"
+  },
+  {
     "tangut": "𘑗𗗚",
     "chinese": "山海",
     "english": "shanhai"
@@ -80020,6 +82475,11 @@
     "english": "the other party"
   },
   {
+    "tangut": "𘑶𗐱",
+    "chinese": "非己(复数)",
+    "english": "not.self.PL"
+  },
+  {
     "tangut": "𘑶𗗙𘐿𘒮",
     "chinese": "令摧伏",
     "english": "to overpower; heroic valor (Skt. parākrama)"
@@ -80028,6 +82488,11 @@
     "tangut": "𘑶𘒏",
     "chinese": "敌军",
     "english": "enemy"
+  },
+  {
+    "tangut": "𘑶𘞙",
+    "chinese": "（量論藏對譯：gzhan gyidon）",
+    "english": "Tib. gzhan gyidon"
   },
   {
     "tangut": "𘑸𗎭",
@@ -80910,6 +83375,11 @@
     "english": "strong speech"
   },
   {
+    "tangut": "𘒣𗄱𗨨𗉅𘀍",
+    "chinese": "毗卢遮那",
+    "english": ""
+  },
+  {
     "tangut": "𘒣𗊢",
     "chinese": "言重",
     "english": "yan chong"
@@ -80918,6 +83388,11 @@
     "tangut": "𘒣𗌮",
     "chinese": "实话",
     "english": "truth"
+  },
+  {
+    "tangut": "𘒣𗌮𗅋𘎪",
+    "chinese": "不說實話",
+    "english": "Don't tell the truth"
   },
   {
     "tangut": "𘒣𗑝",
@@ -81485,6 +83960,11 @@
     "english": "when; at what time (Tib. gang tshe)"
   },
   {
+    "tangut": "𘓂𘏞𘛛𗹡𗹬",
+    "chinese": "某菩薩",
+    "english": "Tib. byam chub sems dpa' gang zhig"
+  },
+  {
     "tangut": "𘓂𘙌",
     "chinese": "什么；谁；哪个",
     "english": "what; who; which"
@@ -81635,6 +84115,11 @@
     "english": "Minor Heat (solar term)"
   },
   {
+    "tangut": "𘓊𗘡",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𘓊𗡪",
     "chinese": "小限（星命）",
     "english": "minor period / annual transit limit (astrology)"
@@ -81728,6 +84213,11 @@
     "tangut": "𘓊𘊄",
     "chinese": "小恶",
     "english": "little evil"
+  },
+  {
+    "tangut": "𘓊𘎪",
+    "chinese": "略釋（科判語）",
+    "english": "brief explanation (topical outline)"
   },
   {
     "tangut": "𘓊𘓊",
@@ -81893,6 +84383,11 @@
     "tangut": "𘓐𗑦",
     "chinese": "快人",
     "english": "fast man"
+  },
+  {
+    "tangut": "𘓐𗖌",
+    "chinese": "某人",
+    "english": "Tib. mizhig"
   },
   {
     "tangut": "𘓐𗖠",
@@ -83195,6 +85690,11 @@
     "english": "Notes on the Meaning of the Two Truths Expounded by Ngok Lotsawa (Madhyamaka treatise)"
   },
   {
+    "tangut": "𘓱𘓁𘓐𘓁𘓱𗅔𘓁",
+    "chinese": "天及人及非天",
+    "english": "Tib. lha dang mi dang lha ma yin dang"
+  },
+  {
     "tangut": "𘓱𘘚",
     "chinese": "俄师",
     "english": "Master Ngok (Tibetan scholar Ngok Lotsawa; Tib. rngog)"
@@ -83383,6 +85883,11 @@
     "tangut": "𘓹𗱽𗅂",
     "chinese": "皇城司（次等司）",
     "english": "Imperial City Security Bureau; Huangchengsi (secondary-rank bureau)"
+  },
+  {
+    "tangut": "𘓹𘃡",
+    "chinese": "宮作",
+    "english": "Miyasaku"
   },
   {
     "tangut": "𘓹𘗠",
@@ -83623,6 +86128,11 @@
     "tangut": "𘓺𘆝",
     "chinese": "天马",
     "english": "pegasus"
+  },
+  {
+    "tangut": "𘓺𘇂",
+    "chinese": "天中",
+    "english": "In the middle of the day"
   },
   {
     "tangut": "𘓺𘈈",
@@ -85040,6 +87550,11 @@
     "english": "Qi territory (place name)"
   },
   {
+    "tangut": "𘔺𘈥",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𘔺𘓐",
     "chinese": "杞人",
     "english": "qi ren"
@@ -85070,6 +87585,11 @@
     "english": "dependent origination (Skt. pratītyasamutpāda)"
   },
   {
+    "tangut": "𘔼𗅋𘙰𗖵𘁟𘁟",
+    "chinese": "差別",
+    "english": "Tib. rkyen By* bye bragsisthadadPa can"
+  },
+  {
     "tangut": "𘔼𗆼",
     "chinese": "生疑",
     "english": "doubt"
@@ -85078,6 +87598,16 @@
     "tangut": "𘔼𗒛",
     "chinese": "因乘、波罗蜜多乘",
     "english": "Causal Vehicle (Pāramitāyāna; Skt. hetuyāna)"
+  },
+  {
+    "tangut": "𘔼𗤋",
+    "chinese": "無由",
+    "english": "no reason"
+  },
+  {
+    "tangut": "𘔼𘘦",
+    "chinese": "故",
+    "english": "Therefore"
   },
   {
     "tangut": "𘔽𘐷",
@@ -85160,9 +87690,24 @@
     "english": "sentient beings; migrating beings (Skt. jagat; Tib. 'gro ba)"
   },
   {
+    "tangut": "𘕂𘞓𗄊𗗙",
+    "chinese": "於所有眾生",
+    "english": "Tib. 'gro ba kun la"
+  },
+  {
     "tangut": "𘕂𘞓𗈁𗿷",
     "chinese": "悲悯众生",
     "english": "compassionate toward sentient beings"
+  },
+  {
+    "tangut": "𘕂𘞓𗐋𘞪",
+    "chinese": "众生独伞",
+    "english": ""
+  },
+  {
+    "tangut": "𘕂𘞓𗗙𘈩𗬟",
+    "chinese": "众生之一伞",
+    "english": ""
   },
   {
     "tangut": "𘕂𘞓𗥞𗇋",
@@ -85173,6 +87718,11 @@
     "tangut": "𘕂𘞓𗧯",
     "chinese": "持众生、观世音",
     "english": "Upholder of Beings; Avalokiteśvara (Skt. Jagaddhṛti)"
+  },
+  {
+    "tangut": "𘕂𘞓𗨁𘘚𗀚𘘚𗇋",
+    "chinese": "众生上师导师者",
+    "english": ""
   },
   {
     "tangut": "𘕄𘞦",
@@ -85408,6 +87958,11 @@
     "tangut": "𘕋𘂬𘓐",
     "chinese": "有罪人",
     "english": "of sinners"
+  },
+  {
+    "tangut": "𘕋𘃡",
+    "chinese": "犯罪",
+    "english": "Crime"
   },
   {
     "tangut": "𘕋𘄩",
@@ -85650,6 +88205,11 @@
     "english": "Three Vehicles (Skt. triyāna)"
   },
   {
+    "tangut": "𘕕𗓈",
+    "chinese": "三衣（法衣）",
+    "english": "three monastic robes"
+  },
+  {
     "tangut": "𘕕𗔇𗹙",
     "chinese": "三藏法",
     "english": "teachings of the Tripitaka (Sutra, Vinaya, and Abhidharma; Skt. Tripiṭaka)"
@@ -85673,6 +88233,11 @@
     "tangut": "𘕕𗖵𗨳",
     "chinese": "三归依",
     "english": "taking refuge in the Three Jewels (Skt. triśaraṇagamana; Tib. gsum la skyabs su 'gro ba)"
+  },
+  {
+    "tangut": "𘕕𗚖",
+    "chinese": "",
+    "english": ""
   },
   {
     "tangut": "𘕕𗚠",
@@ -85738,6 +88303,11 @@
     "tangut": "𘕕𗢶",
     "chinese": "三次",
     "english": "three times"
+  },
+  {
+    "tangut": "𘕕𗢶𗉿𗠨𗓚",
+    "chinese": "抹三次唾诞",
+    "english": "Tib. mchil ma lan gsam byugs pa"
   },
   {
     "tangut": "𘕕𗣃",
@@ -86000,6 +88570,11 @@
     "english": "three lower realms; three woeful destinies (Skt. apāyatraya)"
   },
   {
+    "tangut": "𘕕𘊄𗷖𗫴𗱱𗅋𗨙",
+    "chinese": "不受三惡趣果報",
+    "english": "Tib. ngan 'gro gsum po dag gi mam par smin pa myong bar mi 'gyur ba"
+  },
+  {
     "tangut": "𘕕𘊝",
     "chinese": "三百",
     "english": "three hundred"
@@ -86008,6 +88583,16 @@
     "tangut": "𘕕𘊲",
     "chinese": "三份",
     "english": "three copies"
+  },
+  {
+    "tangut": "𘕕𘊲𘂤𗈪𘊲",
+    "chinese": "三分之一",
+    "english": "One third"
+  },
+  {
+    "tangut": "𘕕𘊲𘂤𗍫𘊲",
+    "chinese": "三分之二",
+    "english": "Two-thirds"
   },
   {
     "tangut": "𘕕𘋠",
@@ -86093,6 +88678,11 @@
     "tangut": "𘕕𘗽",
     "chinese": "三世",
     "english": "Three Times (past, present, future; Skt. trikāla)"
+  },
+  {
+    "tangut": "𘕕𘗽𗎭𗫻𗣼𗫨𗄑𗄑",
+    "chinese": "安住三世之一切正覺",
+    "english": "Tib. dus gsum du mam par bzhugs pa'i sangs rgyas thams cad"
   },
   {
     "tangut": "𘕕𘘀",
@@ -86520,9 +89110,34 @@
     "english": "enemy"
   },
   {
+    "tangut": "𘕣𗃬",
+    "chinese": "何懼",
+    "english": "why fear"
+  },
+  {
     "tangut": "𘕣𗍊",
     "chinese": "何如、怎样",
     "english": "how; of what kind (Tib. ci lta bu)"
+  },
+  {
+    "tangut": "𘕣𗣓",
+    "chinese": "有何難",
+    "english": "Tib. lta cidka'"
+  },
+  {
+    "tangut": "𘕣𗣗",
+    "chinese": "何為",
+    "english": "What is"
+  },
+  {
+    "tangut": "𘕣𗦤",
+    "chinese": "何待",
+    "english": "Why wait?"
+  },
+  {
+    "tangut": "𘕣𗭻",
+    "chinese": "何待",
+    "english": "Why wait?"
   },
   {
     "tangut": "𘕣𗰣",
@@ -86530,9 +89145,54 @@
     "english": "how many; as many as (Tib. ji snyed cig)"
   },
   {
+    "tangut": "𘕣𗾞",
+    "chinese": "何日",
+    "english": "When?"
+  },
+  {
+    "tangut": "𘕣𗿳",
+    "chinese": "何時",
+    "english": "When?"
+  },
+  {
+    "tangut": "𘕣𘀽",
+    "chinese": "何言",
+    "english": "What are you talking about?"
+  },
+  {
+    "tangut": "𘕣𘁟",
+    "chinese": "何異",
+    "english": "He Yi"
+  },
+  {
+    "tangut": "𘕣𘃡",
+    "chinese": "何為",
+    "english": "What is"
+  },
+  {
+    "tangut": "𘕣𘄢",
+    "chinese": "奈何",
+    "english": "What can I do?"
+  },
+  {
+    "tangut": "𘕣𘒣",
+    "chinese": "何言",
+    "english": "What are you talking about?"
+  },
+  {
     "tangut": "𘕣𘔼",
     "chinese": "何故",
     "english": "why; for what reason (Tib. ci phyir)"
+  },
+  {
+    "tangut": "𘕣𘘣",
+    "chinese": "何言",
+    "english": "What are you talking about?"
+  },
+  {
+    "tangut": "𘕣𘟣",
+    "chinese": "何有",
+    "english": "What is it?"
   },
   {
     "tangut": "𘕤𗜜",
@@ -86643,6 +89303,11 @@
     "tangut": "𘕰𗰸",
     "chinese": "伐树",
     "english": "deforestation"
+  },
+  {
+    "tangut": "𘕰𗱕𗰜𗍫𗆤𗧘𗋒𘄴𗰖",
+    "chinese": "《诸宗二谛显理要集》",
+    "english": ""
   },
   {
     "tangut": "𘕰𗹭",
@@ -86955,9 +89620,34 @@
     "english": "Zhuqiao (title of nobility)"
   },
   {
+    "tangut": "𘕿𗁁",
+    "chinese": "位於",
+    "english": "Located in"
+  },
+  {
     "tangut": "𘕿𗄈",
     "chinese": "从…至…、起止",
     "english": "from ... to ...; beginning and ending (Tib. nas ... bar du)"
+  },
+  {
+    "tangut": "𘕿𗫡",
+    "chinese": "至於",
+    "english": "As of"
+  },
+  {
+    "tangut": "𘕿𘂬",
+    "chinese": "在於",
+    "english": "Lies in"
+  },
+  {
+    "tangut": "𘕿𘆑",
+    "chinese": "依於",
+    "english": "Depends on"
+  },
+  {
+    "tangut": "𘕿𘕑",
+    "chinese": "依於",
+    "english": "Depends on"
   },
   {
     "tangut": "𘖁𘖁",
@@ -87635,6 +90325,11 @@
     "english": "nest"
   },
   {
+    "tangut": "𘗞𘃡",
+    "chinese": "築巢",
+    "english": "nesting"
+  },
+  {
     "tangut": "𘗠𗅉",
     "chinese": "门外",
     "english": "outside the door"
@@ -88095,6 +90790,11 @@
     "english": "end of life"
   },
   {
+    "tangut": "𘗽𘇂",
+    "chinese": "壽終",
+    "english": "end of life"
+  },
+  {
     "tangut": "𘗽𘓳",
     "chinese": "具寿、长老",
     "english": "venerable; ayusmat (monastic honorific; Skt. āyuṣmat; Tib. tshe dang ldan pa)"
@@ -88340,6 +91040,16 @@
     "english": "realm of hungry ghosts; preta destiny (Skt. pretagati; Tib. yi dwags 'gro ba)"
   },
   {
+    "tangut": "𘘌𗢛𗷖𗪌",
+    "chinese": "斷餓鬼趣",
+    "english": "Tib. yi dwags 'gro ba gcod pa"
+  },
+  {
+    "tangut": "𘘌𗸀𘜔𗫂𘗐𗁐𘑸",
+    "chinese": "願地獄自枯竭",
+    "english": "Tib. sems can dmyal bar skams shog"
+  },
+  {
     "tangut": "𘘍𗢛",
     "chinese": "饿鬼",
     "english": "hungry ghost; preta (Skt. preta; Tib. yi dwags)"
@@ -88525,6 +91235,11 @@
     "english": "transmissional lineage of masters (Skt. guruparamparā)"
   },
   {
+    "tangut": "𘘚𘃡",
+    "chinese": "為師",
+    "english": "teacher"
+  },
+  {
     "tangut": "𘘚𘄽",
     "chinese": "良师",
     "english": "good teacher"
@@ -88568,6 +91283,16 @@
     "tangut": "𘘝𗧗",
     "chinese": "节制",
     "english": "restraint, moderation; treatise, śāstra (Skt. śāstra; Tib. bstan bcos)"
+  },
+  {
+    "tangut": "𘘝𗧗𗌮𗙼𗥤𗵽𘆡𘘣𗗙𘋓",
+    "chinese": "《名謂般若波羅蜜多要言教制現觀莊嚴之疏》",
+    "english": "Tib. Shes rab kyi p"
+  },
+  {
+    "tangut": "𘘝𗧗𘝵𘓷𘎪",
+    "chinese": "釋論體",
+    "english": ""
   },
   {
     "tangut": "𘘝𗩱",
@@ -88618,6 +91343,11 @@
     "tangut": "𘘣𗌭",
     "chinese": "谓则、若言……者",
     "english": "if one asks or says (scholastic rhetorical marker; Skt. iti cet; Tib. zhe na)"
+  },
+  {
+    "tangut": "𘘣𗦇𘕣𘂬",
+    "chinese": "應有何言、何須說、何況、不待言；何須說、且不要說、何況",
+    "english": "Tib. smos ci dgos"
   },
   {
     "tangut": "𘘣𘎪",
@@ -88768,6 +91498,11 @@
     "tangut": "𘘦𗖸",
     "chinese": "故曰",
     "english": "therefore, it is said"
+  },
+  {
+    "tangut": "𘘦𘔼",
+    "chinese": "因此",
+    "english": "Therefore"
   },
   {
     "tangut": "𘘨𗒒",
@@ -88963,6 +91698,11 @@
     "tangut": "𘙇𘂚𘘞𗳝",
     "chinese": "第二月",
     "english": "second month"
+  },
+  {
+    "tangut": "𘙇𘎪𘃡",
+    "chinese": "以比喻为之演说",
+    "english": ""
   },
   {
     "tangut": "𘙈𘉤",
@@ -90360,6 +93100,11 @@
     "english": "joy"
   },
   {
+    "tangut": "𘚻𗴴𘈈",
+    "chinese": "布施喜樂",
+    "english": "Tib. dga' ba dang bde ba sbyin pa"
+  },
+  {
     "tangut": "𘚻𘅎",
     "chinese": "欢喜（音译“宁令”）",
     "english": "joyful, delighted (transcribed in Chinese as ningling)"
@@ -90930,6 +93675,16 @@
     "english": "banquet"
   },
   {
+    "tangut": "𘛡𘃡",
+    "chinese": "設筵",
+    "english": "feast"
+  },
+  {
+    "tangut": "𘛡𘃡𗼈𗵰",
+    "chinese": "設筵祭神",
+    "english": "Feast to the gods"
+  },
+  {
     "tangut": "𘛢𗩈",
     "chinese": "将士",
     "english": "soldiers"
@@ -91323,6 +94078,11 @@
     "tangut": "𘛽𗊢",
     "chinese": "妊娠（身重）",
     "english": "pregnancy (body weight)"
+  },
+  {
+    "tangut": "𘛽𗋚𗈞",
+    "chinese": "身已滅；新猴羲身已滅",
+    "english": "Tib. lus zhig gyur ba"
   },
   {
     "tangut": "𘛽𗋿",
@@ -91865,6 +94625,11 @@
     "english": "rare"
   },
   {
+    "tangut": "𘜘𗤋𘔼",
+    "chinese": "無得故",
+    "english": "Tib. thob pa med pa'i phyir"
+  },
+  {
     "tangut": "𘜘𗳆",
     "chinese": "得失",
     "english": "gains and losses"
@@ -91953,6 +94718,11 @@
     "tangut": "𘜤𘔺",
     "chinese": "侠溪穴位",
     "english": "xiaoxi acupuncture point"
+  },
+  {
+    "tangut": "𘜤𘙇𘀽",
+    "chinese": "速說",
+    "english": "Tib. myur bar bshad pa"
   },
   {
     "tangut": "𘜦𗇜",
@@ -92275,6 +95045,11 @@
     "english": "Mahāyāna; Great Vehicle (Skt. Mahāyāna)"
   },
   {
+    "tangut": "𘜶𗒛𗗙𗎭",
+    "chinese": "大乘之住",
+    "english": ""
+  },
+  {
     "tangut": "𘜶𗒛𗗙𗖰𗚩",
     "chinese": "大乘经",
     "english": "Mahayana sutra (Skt. Mahāyānasūtra; Tib. theg pa chen po'i mdo)"
@@ -92288,6 +95063,11 @@
     "tangut": "𘜶𗓦𗤱",
     "chinese": "大密咒",
     "english": "great secret mantra; Mahamantra (Skt. mahāmantra)"
+  },
+  {
+    "tangut": "𘜶𗓦𗤱𗅲",
+    "chinese": "大密咒理",
+    "english": ""
   },
   {
     "tangut": "𘜶𗓦𗥺𗒐𗧯𗖰𗚩",
@@ -92323,6 +95103,11 @@
     "tangut": "𘜶𗗚",
     "chinese": "大海",
     "english": "the sea"
+  },
+  {
+    "tangut": "𘜶𗗚𗅁𗕼",
+    "chinese": "注人海中（4673-1）就？？",
+    "english": "Tib. rgyal mtsho du byo ba"
   },
   {
     "tangut": "𘜶𗘺𘃪",
@@ -92365,9 +95150,19 @@
     "english": "great supreme wisdom (Skt. mahāprajñā)"
   },
   {
+    "tangut": "𘜶𗠁𘟛𗩖𗾱",
+    "chinese": "大胜慧武器",
+    "english": ""
+  },
+  {
     "tangut": "𘜶𗡞𗂧",
     "chinese": "大千国土、大千世界",
     "english": "trichiliocosm; great thousandfold world-system (Skt. trisāhasramahāsāhasralokadhātu; Tib. stong chen mo)"
+  },
+  {
+    "tangut": "𘜶𗡞𗂧𘄿𗓑𘀄𘓄𗖍",
+    "chinese": "守護大千國土吉祥頌",
+    "english": ""
   },
   {
     "tangut": "𘜶𗡼𘜹",
@@ -92785,6 +95580,11 @@
     "english": "Great Jewel Island (Skt. Mahāratnadvīpa; Tib. rin po che'i gling chen po)"
   },
   {
+    "tangut": "𘜶𘏨𗲌𘍞𗅁𗖖",
+    "chinese": "so使至大寶洲中",
+    "english": ""
+  },
+  {
     "tangut": "𘜶𘐆𗣃",
     "chinese": "大三昧耶、大记句",
     "english": "great tantric pledge; great samaya (Skt. mahāsamaya)"
@@ -93103,6 +95903,16 @@
     "tangut": "𘝅𗉷𗯨𗪙𗆤",
     "chinese": "倒世俗谛、邪世俗谛",
     "english": "mistaken conventional truth (Skt. mithyāsaṃvṛtisatya)"
+  },
+  {
+    "tangut": "𘝅𗉷𘕿𗩾𘂤𗰛",
+    "chinese": "完全超越顛倒",
+    "english": "Tib. phyin ci log las shin tu 'das pa"
+  },
+  {
+    "tangut": "𘝅𗉷𘕿𗩾𘂤𗰛𗖵",
+    "chinese": "從顛倒完全超越故",
+    "english": "Tib. phyin ci log las shin tu 'das nas"
   },
   {
     "tangut": "𘝇𗖀",
@@ -93895,6 +96705,11 @@
     "english": "yoginī, female tantric adept"
   },
   {
+    "tangut": "𘝳𗥔𗸐",
+    "chinese": "勤於瑜伽",
+    "english": "Tib. mal 'byor brtson pa"
+  },
+  {
     "tangut": "𘝳𗥔𘀄",
     "chinese": "禅定吉",
     "english": "Chandingji (personal name)"
@@ -93990,6 +96805,11 @@
     "english": "inherent nature, intrinsic nature, own-being (Skt. svabhāva)"
   },
   {
+    "tangut": "𘝵𗎫𗏁",
+    "chinese": "本性",
+    "english": ""
+  },
+  {
     "tangut": "𘝵𗎫𗧯",
     "chinese": "自性持",
     "english": "upholding intrinsic nature"
@@ -94003,6 +96823,16 @@
     "tangut": "𘝵𗎭",
     "chinese": "自家",
     "english": "own"
+  },
+  {
+    "tangut": "𘝵𗐱",
+    "chinese": "己(复数)",
+    "english": "self.PL"
+  },
+  {
+    "tangut": "𘝵𗑩𗡶𘊴𘒨",
+    "chinese": "立自宗（科判語）",
+    "english": "positing one's own proposition"
   },
   {
     "tangut": "𘝵𗒼",
@@ -94195,6 +97025,11 @@
     "english": "each"
   },
   {
+    "tangut": "𘝵𗯩𗢧𗶲",
+    "chinese": "各自逃散",
+    "english": "Tib. so sor 'byer ba"
+  },
+  {
     "tangut": "𘝵𗯩𘈩𗥃",
     "chinese": "各别、各自",
     "english": "individually; separately; each (Skt. pratyekam; Tib. so sor)"
@@ -94228,6 +97063,11 @@
     "tangut": "𘝵𗳜",
     "chinese": "自悔",
     "english": "regret"
+  },
+  {
+    "tangut": "𘝵𗴴𗋚𗫩",
+    "chinese": "捨棄自安樂",
+    "english": "Tib. bdag gi bde ba btang ba"
   },
   {
     "tangut": "𘝵𗴺",
@@ -94278,6 +97118,11 @@
     "tangut": "𘝵𗿷",
     "chinese": "自有",
     "english": "own"
+  },
+  {
+    "tangut": "𘝵𘃡",
+    "chinese": "自為",
+    "english": "self"
   },
   {
     "tangut": "𘝵𘄗",
@@ -94340,6 +97185,11 @@
     "english": "self-army"
   },
   {
+    "tangut": "𘝵𘒣",
+    "chinese": "語／言辭",
+    "english": "Tib. rang gitshig"
+  },
+  {
     "tangut": "𘝵𘓟",
     "chinese": "自信",
     "english": "confident"
@@ -94353,6 +97203,16 @@
     "tangut": "𘝵𘓷",
     "chinese": "自身",
     "english": "oneself, one's own body; own essence (Skt. svātman)"
+  },
+  {
+    "tangut": "𘝵𘓷𗗙𗎫𘃜",
+    "chinese": "釋體性之定義",
+    "english": ""
+  },
+  {
+    "tangut": "𘝵𘓷𗗙𗎫𘃜𘎪",
+    "chinese": "釋體性之定義",
+    "english": ""
   },
   {
     "tangut": "𘝵𘔢",
@@ -94410,6 +97270,11 @@
     "english": "suicide"
   },
   {
+    "tangut": "𘝵𘞙",
+    "chinese": "我／自",
+    "english": "Tib. bdagidon"
+  },
+  {
     "tangut": "𘝵𘞪",
     "chinese": "独自",
     "english": "alone"
@@ -94440,9 +97305,19 @@
     "english": "why (reason); how"
   },
   {
+    "tangut": "𘝶𗦜𗸐",
+    "chinese": "如何精勤、云何精勤",
+    "english": "Tib. ji ltar brtson pa"
+  },
+  {
     "tangut": "𘝶𗩱",
     "chinese": "焉能",
     "english": "how can"
+  },
+  {
+    "tangut": "𘝶𗳒",
+    "chinese": "怎么会(理由)",
+    "english": "how"
   },
   {
     "tangut": "𘝻𗀱",
@@ -94905,9 +97780,19 @@
     "english": "Mañjuśrīnāmasaṃgīti; Chanting the Names of Mañjuśrī (Buddhist scripture)"
   },
   {
+    "tangut": "𘞌𗒘𗅋𘉏𘗫",
+    "chinese": "真實不虚妄",
+    "english": "Tib. mi rdzun pas na bden pa"
+  },
+  {
     "tangut": "𘞌𗒘𗤶",
     "chinese": "真实心、笃实意乐",
     "english": "sincere intention, genuine resolve (Skt. āśaya)"
+  },
+  {
+    "tangut": "𘞌𗒘𗧘",
+    "chinese": "（量論藏對譯：yang dagpa'idon）",
+    "english": "Tib. yang dagpa'idon"
   },
   {
     "tangut": "𘞌𗒘𗫡𗦢𗜈",
@@ -94950,6 +97835,11 @@
     "english": "abide by"
   },
   {
+    "tangut": "𘞌𗣼𗫨",
+    "chinese": "实正觉",
+    "english": ""
+  },
+  {
     "tangut": "𘞌𗤶",
     "chinese": "实心",
     "english": "solid; sincere, wholehearted"
@@ -94965,6 +97855,11 @@
     "english": "true liberation; authentic emancipation"
   },
   {
+    "tangut": "𘞌𗫌𘐩",
+    "chinese": "实出家",
+    "english": ""
+  },
+  {
     "tangut": "𘞌𗬢𗸁",
     "chinese": "實堅固；堅實",
     "english": "truly firm and steadfast"
@@ -94973,6 +97868,16 @@
     "tangut": "𘞌𗯩",
     "chinese": "处实",
     "english": "real"
+  },
+  {
+    "tangut": "𘞌𗵽𘆡",
+    "chinese": "实庄严",
+    "english": ""
+  },
+  {
+    "tangut": "𘞌𘀼𘎪",
+    "chinese": "實演說",
+    "english": ""
   },
   {
     "tangut": "𘞌𘅣",
@@ -95085,6 +97990,16 @@
     "english": "son of noble family (Skt. kulaputra; Tib. rigs kyi bu)"
   },
   {
+    "tangut": "𘞗𗾖𗋕𗋕𗍊",
+    "chinese": "種姓男如彼是也",
+    "english": "Tib. rigs kyi bu de de bzhin no"
+  },
+  {
+    "tangut": "𘞗𗾖𗗂𘞗𗡸𘈩",
+    "chinese": "善男子或善女人",
+    "english": "Tib. rigs kyi bu'm rigs kyi bu mo"
+  },
+  {
     "tangut": "𘞗𘄽",
     "chinese": "良种",
     "english": "improved breed"
@@ -95153,6 +98068,11 @@
     "tangut": "𘞙𗼜",
     "chinese": "利益",
     "english": "interests"
+  },
+  {
+    "tangut": "𘞙𗼜𘃡",
+    "chinese": "起作用（能作義）",
+    "english": "Tib. don byed"
   },
   {
     "tangut": "𘞙𗼜𘃡𗩱",
@@ -95255,6 +98175,11 @@
     "english": "Vadanyaya; Reasoning for Debate (logic treatise by Dharmakirti; Skt. Vādanyāya; Tib. rtsod pa'i rigs pa)"
   },
   {
+    "tangut": "𘞞𗰜",
+    "chinese": "諍論／辯論",
+    "english": "Tib. rtsod pa'igzhi"
+  },
+  {
     "tangut": "𘞞𘓆𗰜𗺉",
     "chinese": "难论本典",
     "english": "fundamental treatise; commentary on difficult points (Skt. śāstra)"
@@ -95328,6 +98253,11 @@
     "tangut": "𘞪𗫻",
     "chinese": "独处",
     "english": "alone"
+  },
+  {
+    "tangut": "𘞪𗸯",
+    "chinese": "",
+    "english": ""
   },
   {
     "tangut": "𘞪𘈩",
@@ -95458,6 +98388,11 @@
     "tangut": "𘟀𗤭",
     "chinese": "令尹（官名）",
     "english": "Chief Minister; Prime Minister of Chu; Lingyin (official title)"
+  },
+  {
+    "tangut": "𘟀𗭪",
+    "chinese": "看用",
+    "english": "It looks useful"
   },
   {
     "tangut": "𘟀𗰜",
@@ -95830,6 +98765,11 @@
     "english": "xibo (another name for king wen of zhou)"
   },
   {
+    "tangut": "𘟙𗦀𘃨",
+    "chinese": "金刚吽作",
+    "english": ""
+  },
+  {
     "tangut": "𘟙𗨻",
     "chinese": "为王",
     "english": "be king"
@@ -95848,6 +98788,11 @@
     "tangut": "𘟙𗹙",
     "chinese": "王法",
     "english": "royal law"
+  },
+  {
+    "tangut": "𘟙𘃡",
+    "chinese": "為王",
+    "english": "be king"
   },
   {
     "tangut": "𘟙𘈷",
@@ -95905,6 +98850,16 @@
     "english": "hui sheng"
   },
   {
+    "tangut": "𘟛𗦻",
+    "chinese": "慧名（法名）",
+    "english": "Hui Ming (1502 Pillar One #7)"
+  },
+  {
+    "tangut": "𘟛𗧯",
+    "chinese": "慧持（法名）",
+    "english": "Hui Chi (1502 Pillar One #8)"
+  },
+  {
     "tangut": "𘟛𘄡𗦳",
     "chinese": "智慧灌顶",
     "english": "prajñā-jñāna empowerment (third empowerment)"
@@ -95913,6 +98868,11 @@
     "tangut": "𘟛𘗁",
     "chinese": "智金刚",
     "english": "wisdom-vajra (Skt. jñānavajra)"
+  },
+  {
+    "tangut": "𘟛𘚢",
+    "chinese": "慧輪（法名）",
+    "english": "Hui Lun (1502 Pillar One #6)"
   },
   {
     "tangut": "𘟞𗂍𗮮𗰸",
@@ -95968,6 +98928,11 @@
     "tangut": "𘟞𘑗",
     "chinese": "剑山、刀山",
     "english": "mountain of swords (hell torment; Skt. asipattra; Tib. ral gri'i ri)"
+  },
+  {
+    "tangut": "𘟞𘑗𗀔𘛵",
+    "chinese": "登刀山",
+    "english": "Tib. ral gri'i ri 'dzeg pa"
   },
   {
     "tangut": "𘟞𘘄",
@@ -96060,6 +99025,11 @@
     "english": "mind of craving; desirous mind (Tib. 'dod pa'i blo)"
   },
   {
+    "tangut": "𘟠𗧠𗤶𗫂𗅋𗄈",
+    "chinese": "不起愛欲心",
+    "english": "Tib. 'dod pa'i blo ni bskyed par ma byas pa"
+  },
+  {
     "tangut": "𘟠𗭍",
     "chinese": "立爱",
     "english": "liai"
@@ -96068,6 +99038,16 @@
     "tangut": "𘟠𗱫",
     "chinese": "爱慕",
     "english": "adore"
+  },
+  {
+    "tangut": "𘟠𗳒𗅋𘟠",
+    "chinese": "喜愛與否、喜不喜愛",
+    "english": "Tib. sdug dang mi sdug"
+  },
+  {
+    "tangut": "𘟠𗳒𗅋𘟠𗄊𘕿𗅋𘛻",
+    "chinese": "喜與不喜悉皆不觀待",
+    "english": "Tib. sdug dang mi sdug kun la lta ba med pa"
   },
   {
     "tangut": "𘟠𗳘",
@@ -96200,6 +99180,11 @@
     "english": "raw separation"
   },
   {
+    "tangut": "𘟤𗈶",
+    "chinese": "",
+    "english": ""
+  },
+  {
     "tangut": "𘟤𗈹",
     "chinese": "生间",
     "english": "living"
@@ -96268,6 +99253,11 @@
     "tangut": "𘟥𗋿",
     "chinese": "育蚕",
     "english": "silkworm breeding"
+  },
+  {
+    "tangut": "𘟥𗐅",
+    "chinese": "",
+    "english": ""
   },
   {
     "tangut": "𘟥𗔨",

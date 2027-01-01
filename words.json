@@ -865,6 +865,11 @@
     "english": "hand (from shoulder to hand)"
   },
   {
+    "tangut": "𗁅𗷝𘍴",
+    "chinese": "未獲；行為未遂或未實行（《類林》《天盛律令》，王培培 2023）",
+    "english": "fail to obtain; action not carried out (Wang Peipei 2023)"
+  },
+  {
     "tangut": "𗁅𘃎",
     "chinese": "手掌",
     "english": "palm"
@@ -913,6 +918,11 @@
     "tangut": "𗁅𘓝",
     "chinese": "记录",
     "english": "record"
+  },
+  {
+    "tangut": "𗁅𘙌𘍴",
+    "chinese": "獲得、捕獲；行為既遂（《類林》《天盛律令》，王培培 2023）",
+    "english": "capture; obtain; accomplish an action (Wang Peipei 2023)"
   },
   {
     "tangut": "𗁅𘙲",
@@ -4325,6 +4335,11 @@
     "english": "division"
   },
   {
+    "tangut": "𗅂𘒏𗦳",
+    "chinese": "監軍司（瓜州、肅州軍政機構，榆林窟 25 窟西夏文題記，Kuzmin 2023）",
+    "english": "Department of Military Inspection (jianjun si in Guazhou/Suzhou, Yulin Cave 25, Kuzmin 2023)"
+  },
+  {
     "tangut": "𗅂𘓷",
     "chinese": "本司",
     "english": "this bureau; this office"
@@ -6230,6 +6245,11 @@
     "english": "gastrodia tuber (Gastrodia elata; medicinal herb, plant)"
   },
   {
+    "tangut": "𗇋𗄈𘓞",
+    "chinese": "助緣僧；發願者（敦煌莫高窟 61 窟供養人榜題，源於梵語 saha-kāri-pratyaya 義理詮釋）",
+    "english": "monk who raises a vow / assisting-condition monk (Mogao Cave 61 donor cartouche)"
+  },
+  {
     "tangut": "𗇎𗢯",
     "chinese": "封瓤",
     "english": "seal the flesh"
@@ -7511,8 +7531,8 @@
   },
   {
     "tangut": "𗈪𘍞",
-    "chinese": "马步军都总管（官名）",
-    "english": "Commander-in-Chief of Cavalry and Infantry (official title)"
+    "chinese": "一齊；都（如都磨勘司，孔祥輝 2023）；馬步軍都總管",
+    "english": "together; general / chief (du in office titles, Kong Xianghui 2023)"
   },
   {
     "tangut": "𗈪𘍞𗔩𘇚𗅂",
@@ -13996,8 +14016,8 @@
   },
   {
     "tangut": "𗍫𘙶",
-    "chinese": "两条",
-    "english": "two"
+    "chinese": "兩條；西夏晚期律條大目起首標記（俄藏 Инв. № 7887-1，李語 2023）",
+    "english": "two items; top-level paragraph header in late-Xixia legal supplement Inv. 7887-1 (Li Yu 2023)"
   },
   {
     "tangut": "𗍫𘜍",
@@ -15200,6 +15220,11 @@
     "english": "Pañcarakṣā; Five Protective Dhāraṇī Sūtras"
   },
   {
+    "tangut": "𗏁𗴮𗤶𗖰𗚩",
+    "chinese": "《五部心經》；五守護經（Pañcarakṣā，《擇要常傳同名雜字》第一序作「五部經」，藏譯五守護陀羅尼總稱）",
+    "english": "Five Heart Scriptures / Pancaraksa (five protective dharani sutras translated from Tibetan)"
+  },
+  {
     "tangut": "𗏁𗴮𗹙𗐯",
     "chinese": "五类法界",
     "english": "fivefold Dharma realm"
@@ -15390,6 +15415,11 @@
     "english": "five pills"
   },
   {
+    "tangut": "𗏁𘴇𗷆",
+    "chinese": "五天使（生、老、病、死、獄卒五種閻羅使者，對應藏語 lha’i pho nya lnga）",
+    "english": "Five Heaven Envoys (Yama's five messengers: birth, aging, illness, death, prison; Tib. lha'i pho nya lnga)"
+  },
+  {
     "tangut": "𗏂𗍄",
     "chinese": "巽风",
     "english": "xun feng"
@@ -15555,9 +15585,24 @@
     "english": "king brahma"
   },
   {
+    "tangut": "𗏇𗗚",
+    "chinese": "《字海》（《文海》之異名，《擇要常傳同名雜字》序）",
+    "english": "Sea of Characters (alternative title for Wenhai, Sea of Writings; Nie & Sun 2023)"
+  },
+  {
+    "tangut": "𗏇𗡼",
+    "chinese": "字旁；右輔助部件（凡 19 件，《擇要常傳同名雜字》）",
+    "english": "right-side auxiliary component of a Tangut character (19 components in Mixed Homonyms primer)"
+  },
+  {
     "tangut": "𗏇𗣫",
     "chinese": "小字",
     "english": "small print"
+  },
+  {
+    "tangut": "𗏇𗥦",
+    "chinese": "字頭（西夏字頂部構字部件，凡 31 件，《擇要常傳同名雜字》）",
+    "english": "top component of a Tangut character (31 components in Mixed Homonyms primer)"
   },
   {
     "tangut": "𗏇𗴺",
@@ -15568,6 +15613,11 @@
     "tangut": "𗏇𗿒",
     "chinese": "大字",
     "english": "large characters"
+  },
+  {
+    "tangut": "𗏇𘁝",
+    "chinese": "字中（西夏字中部構字部件，凡 11 件，《擇要常傳同名雜字》）",
+    "english": "central component of a Tangut character (11 components in Mixed Homonyms primer)"
   },
   {
     "tangut": "𗏇𘅤",
@@ -15585,6 +15635,11 @@
     "english": "\"miscellaneous words\""
   },
   {
+    "tangut": "𗏇𘊱",
+    "chinese": "字偏（西夏字側旁構字部件，凡 127 件，《擇要常傳同名雜字》）",
+    "english": "side component of a Tangut character (127 components in Mixed Homonyms primer)"
+  },
+  {
     "tangut": "𗏇𘍦",
     "chinese": "字形",
     "english": "glyph"
@@ -15598,6 +15653,11 @@
     "tangut": "𗏇𘐘𗅂",
     "chinese": "刻字司（末等司）",
     "english": "Woodblock Engraving Bureau; Bureau of Inscription and Block-Carving (lowest-rank bureau)"
+  },
+  {
+    "tangut": "𗏇𘓳𘊱𗨻",
+    "chinese": "整字作偏（可作構字部件之完整西夏字，凡 38 件，《擇要常傳同名雜字》）",
+    "english": "whole characters used as auxiliary components (38 components in Mixed Homonyms primer)"
   },
   {
     "tangut": "𗏇𘞗",
@@ -17613,6 +17673,11 @@
     "tangut": "𗑗𗫨𗹡𗹬",
     "chinese": "菩萨、净觉勇识",
     "english": "bodhisattva (Tibetan-style calque; Skt. bodhisattva; Tib. byang chub sems dpa')"
+  },
+  {
+    "tangut": "𗑗𗫨𘝦𘃽",
+    "chinese": "《入菩薩行》；入菩提行（藏語 byang chub spyod pa la ’jug pa，《擇要常傳同名雜字》書衣殘簽）",
+    "english": "Entering the Practice of Bodhisattva (Bodhicaryavatara; Tib. byang chub spyod la 'jug pa)"
   },
   {
     "tangut": "𗑗𗭼",
@@ -26956,8 +27021,8 @@
   },
   {
     "tangut": "𗜫𗉔",
-    "chinese": "西周",
-    "english": "western zhou dynasty"
+    "chinese": "西州（孔祥輝 2023）；西周",
+    "english": "Xizhou (Turfan/Gaochang, Tiansheng Law, Kong Xianghui 2023); Western Zhou"
   },
   {
     "tangut": "𗜫𗉔𗂧",
@@ -29610,9 +29675,19 @@
     "english": "Heart Sutra; Prajnaparamitahrdaya (Skt. Prajñāpāramitāhṛdaya; Tib. shes rab snying po)"
   },
   {
+    "tangut": "𗠁𘟛𗳌𘋟𗫡𘄴𗑾𘘝𗧗𗌮𗙼𗥤𗡮𘆡𘓆𗏴𗖍",
+    "chinese": "《勝慧彼岸到要門教授現前解莊嚴論顯頌》（彌勒《現觀莊嚴論》本頌，俄藏 Инв. № 5130 光定六年 1216 寫本）",
+    "english": "Abhisamayalamkara-nama-prajnaparamitopadesa-sastra (Maitreya root verses, IOM RAS Inv. 5130)"
+  },
+  {
     "tangut": "𗠁𘟛𗳌𘋟𗫡𘄴𗑾𘘝𗫦𗌮𗙼𗥤𗵽𘆡𘓆𗏴𗖍",
     "chinese": "《勝慧到彼岸要門教學現前解莊嚴論顯頌》（《現觀莊嚴論》）",
     "english": "Abhisamayālaṅkāra (Ornament of Clear Realization)"
+  },
+  {
+    "tangut": "𗠁𘟛𗳌𘋟𗫡𘅇𗑾𘘝𗧗𗌮𗙼𗥤𗡮𘆡𗗙𘋓",
+    "chinese": "《勝慧彼岸到要門教授現前解莊嚴之注》（獅子賢《現觀莊嚴論明義釋》Vivṛti，俄藏 Инв. № 4722 / 5179 / 5164 / 8329）",
+    "english": "Abhisamayalamkara-vivrti by Haribhadra (IOM RAS Inv. 4722, 5179, 5164, 8329)"
   },
   {
     "tangut": "𗠁𘟛𗶈",
@@ -30188,6 +30263,11 @@
     "tangut": "𗠝𘏱𗓽",
     "chinese": "阿修罗",
     "english": "asura (Sinitic phonetic loan; Skt. asura)"
+  },
+  {
+    "tangut": "𗠝𘝿",
+    "chinese": "阿哩；梵文元音字母總稱（音譯 āli，見俄藏 Tang. 1075/Fr. 5(10) 聲明學殘卷）",
+    "english": "ali; Sanskrit vowel series (phonetic loan in Tangut sabdavidya fragment Tang. 1075/Fr. 5(10))"
   },
   {
     "tangut": "𗠝𘝿𘊾𘝿",
@@ -30785,6 +30865,11 @@
     "english": "millennium"
   },
   {
+    "tangut": "𗡞𗦧𗹨",
+    "chinese": "千寺；千佛精舍（莫高窟・榆林窟西夏巡禮題記對敦煌石窟群的尊稱）",
+    "english": "thousand temples (epithet for the Dunhuang Mogao/Yulin grotto complexes)"
+  },
+  {
     "tangut": "𗡞𗩟",
     "chinese": "千岁",
     "english": "chitose"
@@ -31183,6 +31268,11 @@
     "tangut": "𗡸𗐦",
     "chinese": "嫁妆",
     "english": "dowry"
+  },
+  {
+    "tangut": "𗡸𗐦𘓯𗅋𘇐",
+    "chinese": "不須給嫁妝（《天盛律令》卷一第 1 條，韓小忙 2021・孟霞 2023）",
+    "english": "no dowry is required (Tiansheng Law Ch. 1 Art. 1, Han Xiaomang 2021 / Meng & Tsareva 2023)"
   },
   {
     "tangut": "𗡸𗐽",
@@ -32348,6 +32438,11 @@
     "tangut": "𗢳𗵆",
     "chinese": "成佛",
     "english": "attainment of Buddhahood; to become a Buddha"
+  },
+  {
+    "tangut": "𗢳𗵆𘐆𗒐𗖰𗚩",
+    "chinese": "《成佛受記契經》（西夏文《十王經》封面簡題，對應俄藏 Инв. № 819・4976 與元刊河西藏本）",
+    "english": "Scripture on Becoming Buddha and Receiving Prediction (Tangut Shiwang Jing short title)"
   },
   {
     "tangut": "𗢳𗵘",
@@ -35586,8 +35681,8 @@
   },
   {
     "tangut": "𗤶𗨳",
-    "chinese": "归心",
-    "english": "devote one's mind, submit wholeheartedly; single-minded devotion"
+    "chinese": "歸心；幸臣；主動投誠（區別於投降，王培培 2023）",
+    "english": "favored minister; intentionally desert to the enemy (distinct from surrender, Wang Peipei 2023)"
   },
   {
     "tangut": "𗤶𗫨",
@@ -37260,6 +37355,11 @@
     "english": "relief"
   },
   {
+    "tangut": "𗥞𘖗𘓱𗴺",
+    "chinese": "救拔天母；救度佛母（度母 Tārā 密教尊號，見《擇要常傳同名雜字》第七葉）",
+    "english": "Delivering Goddess / Tara (Tantric deity epithet in Tangut Buddhist primer)"
+  },
+  {
     "tangut": "𗥡𗁼",
     "chinese": "卢𠵴（番姓）",
     "english": "Luming (Tangut surname)"
@@ -38930,6 +39030,11 @@
     "english": "divination"
   },
   {
+    "tangut": "𗦧𗄽𗹨",
+    "chinese": "山寺（莫高・榆林窟西夏巡禮題記用語，對應回鶻文 taɣ vrixar / sümä 與漢文「山寺」）",
+    "english": "mountain temple; cave monastery (Mogao/Yulin Tangut pilgrimage formula)"
+  },
+  {
     "tangut": "𗦧𗹨",
     "chinese": "（寺庙）",
     "english": "monastery, temple"
@@ -39501,8 +39606,8 @@
   },
   {
     "tangut": "𗦻𘙰",
-    "chinese": "同名",
-    "english": "same name"
+    "chinese": "同名；同訓、佛典通假互通字（《擇要常傳同名雜字》，聶鴻音・孫穎新 2023）",
+    "english": "homonym; interchangeable phonetic-loan characters in Buddhist scriptures (Nie & Sun 2023)"
   },
   {
     "tangut": "𗦻𘚾𘞙𗉜",
@@ -40093,6 +40198,11 @@
     "tangut": "𗧘𘙰",
     "chinese": "同",
     "english": "with"
+  },
+  {
+    "tangut": "𗧘𘙰𘁨",
+    "chinese": "《同義序》（西夏分類字書《同義》，俄藏 Инв. № 2539，足本約五千字、略本二千八百字）",
+    "english": "Preface to Synonyms (Tangut semantic vocabulary Inv. 2539; Nie & Sun 2023)"
   },
   {
     "tangut": "𗧘𘜏",
@@ -41975,6 +42085,11 @@
     "english": "Vināyaka; obstacle-making spirit (Skt. Vināyaka)"
   },
   {
+    "tangut": "𗩤𘃕𘊾𘃜𗟱𘃜𘎧",
+    "chinese": "毗底耶迦羅缽剌婆（明作光，印度論師 Vidyākaraprabha，見 Инв. № 5130《現觀莊嚴論》題記）",
+    "english": "Vidyakaraprabha (Indian commentator and Tibetan co-translator of Abhisamayalamkara, Inv. 5130)"
+  },
+  {
     "tangut": "𗩦𗌿",
     "chinese": "镢锨",
     "english": "mattock and shovel"
@@ -42263,6 +42378,11 @@
     "tangut": "𗩴𗄈𗡸",
     "chinese": "比丘尼",
     "english": "nun; bhikṣuṇī (Tibetan-style calque; Skt. bhikṣuṇī)"
+  },
+  {
+    "tangut": "𗩴𗄈𘀄𗉋",
+    "chinese": "白則（吉祥積，吐蕃大譯師 dPal brtsegs，見 Инв. № 5130《現觀莊嚴論》題記）",
+    "english": "Dpal brtsegs (Tibetan lotsawa translator of Abhisamayalamkara, Inv. 5130)"
   },
   {
     "tangut": "𗩴𗄻𗹬",
@@ -43850,6 +43970,11 @@
     "english": "position of power"
   },
   {
+    "tangut": "𗫂𘈘",
+    "chinese": "基本筆畫（點、橫、豎、撇、折，《擇要常傳同名雜字》第二序，聶鴻音・孫穎新 2023）",
+    "english": "elementary strokes (dot, horizontal, vertical, left-falling, bending; Nie & Sun 2023)"
+  },
+  {
     "tangut": "𗫃𗼨",
     "chinese": "坡嵬（番姓）",
     "english": "Powei (Tangut surname)"
@@ -43976,8 +44101,8 @@
   },
   {
     "tangut": "𗫌𗱀",
-    "chinese": "家主",
-    "english": "master"
+    "chinese": "家主；住戶、居民（《類林》《天盛律令》，王培培 2023）",
+    "english": "householder; residents; inhabitants (Lei lin & Tiansheng Law, Wang Peipei 2023)"
   },
   {
     "tangut": "𗫌𗱫",
@@ -47111,8 +47236,8 @@
   },
   {
     "tangut": "𗮅𗧸",
-    "chinese": "众多",
-    "english": "numerous"
+    "chinese": "眾多；富有、豐厚（王培培 2023）",
+    "english": "numerous; rich, wealthy, generous (Wang Peipei 2023)"
   },
   {
     "tangut": "𗮅𗿳",
@@ -47886,8 +48011,8 @@
   },
   {
     "tangut": "𗯨𗐯",
-    "chinese": "世界",
-    "english": "world"
+    "chinese": "世界；京師、首都（聶鴻音 2023）",
+    "english": "the world; the imperial capital (Nie Hongyin 2023)"
   },
   {
     "tangut": "𗯨𗐯𗍅𘍞",
@@ -49510,6 +49635,11 @@
     "english": "seventeen"
   },
   {
+    "tangut": "𗰭𗡚",
+    "chinese": "十齋；每月十齋日（居士每月十日受持齋戒，見西夏文《十王經》卷首全題）",
+    "english": "ten days of fasting (monthly lay Buddhist precept observance, Shiwang Jing)"
+  },
+  {
     "tangut": "𗰭𗢭",
     "chinese": "十九",
     "english": "nineteen"
@@ -50105,6 +50235,11 @@
     "english": "ministries"
   },
   {
+    "tangut": "𗱕𗵒𗼃𗢳𗤛",
+    "chinese": "諸金聖佛寺／京師聖佛寺（1502 保定經幢書丹僧格根室利駐錫之寺，聶鴻音擬為北京大能仁寺）",
+    "english": "Rjur-kie Shengfo Temple / Capital Saint-Buddha Temple (likely Nengren Temple in Beijing, 1502 pillars)"
+  },
+  {
     "tangut": "𗱕𗹙",
     "chinese": "诸法",
     "english": "all phenomena, all dharmas (Skt. sarvadharma)"
@@ -50656,8 +50791,8 @@
   },
   {
     "tangut": "𗱽𗟨",
-    "chinese": "注册",
-    "english": "register"
+    "chinese": "註冊；流配終身勞役／十三年徒刑（源出遼金法制，孔祥輝 2023）",
+    "english": "register; penal exile / 13-year or lifelong hard labor (Tiansheng Law, Kong Xianghui 2023)"
   },
   {
     "tangut": "𗱽𗱖",
@@ -52165,6 +52300,11 @@
     "english": "dangerous beam"
   },
   {
+    "tangut": "𗴀𗅾𗠶𘂯",
+    "chinese": "索南孜摩（福德頂，藏語 bSod nams rtse mo，薩迦派二祖法名，1502 保定經幢僧名）",
+    "english": "Bsod-nams rtse-mo (Sa-skya-pa monk name attested on the 1502 Baoding pillars)"
+  },
+  {
     "tangut": "𗴀𗅾𗡝𗈿",
     "chinese": "索南堅贊（福德勝幢）",
     "english": "Bsod nams rgyal mtshan (1502 Pillar One #2)"
@@ -52558,6 +52698,16 @@
     "tangut": "𗴟𗳣𘈪",
     "chinese": "度母／多羅菩薩",
     "english": "Tārā (Atiśa's tutelary deity)"
+  },
+  {
+    "tangut": "𗴟𘃕𗹏𗘦",
+    "chinese": "班丹朵兒只（吉祥金剛，藏語 dPal ldan rdo rje，1502 保定第一幢墓主沙彌法名）",
+    "english": "Dpal-ldan rdo-rje (Sramanera commemorated by 1502 Baoding Pillar 1)"
+  },
+  {
+    "tangut": "𗴟𘃕𗹏𘄀",
+    "chinese": "班丹端竹（吉祥義成，藏語 dPal ldan don grub，薩迦班智達初名，保定興善寺中興僧名）",
+    "english": "Dpal-ldan don-grub (reviver of Baoding Xingshan Temple, 1502 Pillar 2 donor)"
   },
   {
     "tangut": "𗴟𘃜𗆟𘈪",
@@ -54543,6 +54693,11 @@
     "tangut": "𗵣𗖻𗄊𗧯",
     "chinese": "頂尊總持；佛頂尊勝陀羅尼",
     "english": "Uṣṇīṣavijayā Dhāraṇī (abbreviated Tangut title)"
+  },
+  {
+    "tangut": "𗵣𗖻𘍦𗟶𗄊𗧯𗣀𘉐𗖰𗖵𗰖",
+    "chinese": "《勝相頂尊總持功能依經錄》（西夏仁宗 1149 年敕印一萬五千卷之尊勝陀羅尼經，1502 保定經幢底本）",
+    "english": "Effects of the Usnisavijaya Dharani Collected from the Sutra (1149 imperial Xixia edition)"
   },
   {
     "tangut": "𗵣𗖻𘍦𗠁𗄊𗧯𗣩𘉐𗖰𗖵𗰖",
@@ -57068,6 +57223,11 @@
     "tangut": "𗸹𗭫",
     "chinese": "鲜卑（番姓）",
     "english": "Xianbei (Tangut surname)"
+  },
+  {
+    "tangut": "𗸹𗭫𗂧𘘚𗰖𗯨𗗎",
+    "chinese": "《西壁國師警世集》（西壁寶源撰，1188–1189 年刊，俄藏 Tang 428 / 33 / 34）",
+    "english": "Xibi State Preceptor's Compendium of Admonitions to the World (1188-1189, Tang 428/33/34)"
   },
   {
     "tangut": "𗸹𗭴",
@@ -64655,6 +64815,11 @@
     "english": "Maṇḍala Liturgy of the Seven Buddhas of King Bhaiṣajyaguruvaiḍūryaprabha (Skt. Bhaiṣajyaguruvaiḍūryaprabharāja-saptabuddha-maṇḍalavidhi)"
   },
   {
+    "tangut": "𗿧𘘚𗋡𗲈𘉍𘟙",
+    "chinese": "藥師琉璃光王（藥師佛尊號，見《擇要常傳同名雜字》第七葉首段佛名）",
+    "english": "Bhaisajyaguru-vaiduryaprabhasa (Medicine Master Lapis Lazuli Radiance King)"
+  },
+  {
     "tangut": "𗿨𗿨",
     "chinese": "鴂鴂",
     "english": "the cry of the shrike"
@@ -65188,6 +65353,11 @@
     "tangut": "𘀄𘓄",
     "chinese": "《守护国吉祥谒》（佛经）",
     "english": "Auspicious Verses for Protecting the State; Shouhuguo Jixiang Gāthā (Buddhist scripture)"
+  },
+  {
+    "tangut": "𘀄𘓄𗁀𗓁𗈮𗤋",
+    "chinese": "果米無死（Go mi ’chi med，印度論師，《現觀莊嚴論》校訂者，見 Инв. № 5130 題記）",
+    "english": "Go mi 'chi med (reviser of the Tibetan Abhisamayalamkara, Inv. 5130)"
   },
   {
     "tangut": "𘀄𘓄𗄊𗫡𗋈𘜼𗰜𗺓",
@@ -66705,6 +66875,11 @@
     "english": "base fellow"
   },
   {
+    "tangut": "𘂛𘈘",
+    "chinese": "拼合之法（由基本筆畫組合成構字部件之教學法，《擇要常傳同名雜字》，聶鴻音・孫穎新 2023）",
+    "english": "method of combining elementary strokes into character components (Nie & Sun 2023)"
+  },
+  {
     "tangut": "𘂛𘈷",
     "chinese": "庶子",
     "english": "concubine"
@@ -67388,6 +67563,11 @@
     "tangut": "𘃁𘇧",
     "chinese": "灰熊",
     "english": "grizzly bear"
+  },
+  {
+    "tangut": "𘃂𗂧",
+    "chinese": "東國（西夏文獻對北宋之稱呼，Kuzmin 2023）",
+    "english": "Eastern State (Tangut designation for the Song dynasty, Kuzmin 2023)"
   },
   {
     "tangut": "𘃂𗂰",
@@ -69365,6 +69545,11 @@
     "english": "Homonyms (Tangut phonological dictionary Tongyin)"
   },
   {
+    "tangut": "𘄴𘏲𗏹𘈧𗦻𘙰𗏇𘉅𘁨",
+    "chinese": "《擇要常傳同名雜字序》（西夏佛典通假與部件拼合識字字書，亦簡稱《常傳》）",
+    "english": "Essential Selection of Mixed Homonyms Often-Transmitted (Tangut Buddhist tongjia primer)"
+  },
+  {
     "tangut": "𘄴𘒂𘓖",
     "chinese": "齐孝公（人名）",
     "english": "Duke Xiao of Qi (personal name)"
@@ -70766,8 +70951,8 @@
   },
   {
     "tangut": "𘆒𗯩",
-    "chinese": "交换",
-    "english": "exchange"
+    "chinese": "交換；代替、替代（王培培 2023）",
+    "english": "exchange; replace, take the place of (Wang Peipei 2023)"
   },
   {
     "tangut": "𘆔𘚋",
@@ -73060,6 +73245,11 @@
     "english": "per person"
   },
   {
+    "tangut": "𘈩𘙶",
+    "chinese": "一條；西夏晚期律條子目起首標記（俄藏 Инв. № 7887-1，李語 2023）",
+    "english": "one item; subordinated subparagraph header in late-Xixia legal supplement Inv. 7887-1 (Li Yu 2023)"
+  },
+  {
     "tangut": "𘈩𘛇",
     "chinese": "一器",
     "english": "one device"
@@ -73280,6 +73470,11 @@
     "english": "absolute empty"
   },
   {
+    "tangut": "𘈳𗴺𗣫𗿒",
+    "chinese": "大小侄母（俄藏 Инв. № 7887-1 禁止管束寡婦條，李語 2023）",
+    "english": "elder and younger nephews' mothers / aunts-in-law (Inv. 7887-1, Li Yu 2023)"
+  },
+  {
     "tangut": "𘈳𘈶",
     "chinese": "孤独",
     "english": "lonely"
@@ -73298,6 +73493,11 @@
     "tangut": "𘈵𗔀",
     "chinese": "侄父（大伯子、小叔子）",
     "english": "nephew (uncle, brother-in-law)"
+  },
+  {
+    "tangut": "𘈵𗔀𗣫𗿒",
+    "chinese": "大小侄父（《天盛律令》卷八禁止管束寡婦條，李語 2023）",
+    "english": "elder and younger nephews' fathers / uncles (Tiansheng Law Vol. 8, Li Yu 2023)"
   },
   {
     "tangut": "𘈵𗴺",
@@ -75760,6 +75960,11 @@
     "english": "defeat"
   },
   {
+    "tangut": "𘊱𗡼",
+    "chinese": "偏旁；構字部件（相當於漢文「偏旁」，《擇要常傳同名雜字》）",
+    "english": "character components; pianpang (Nie & Sun 2023)"
+  },
+  {
     "tangut": "𘊱𗤋",
     "chinese": "无旁",
     "english": "no side"
@@ -76323,6 +76528,11 @@
     "tangut": "𘋑𘆨",
     "chinese": "剩余",
     "english": "residual"
+  },
+  {
+    "tangut": "𘋓𗋒𗔡",
+    "chinese": "注釋疏；複注（《現觀莊嚴論明義釋》之再注疏專稱，見俄藏 Инв. № 2888、4584）",
+    "english": "sub-commentary / explanatory gloss on a vivrti (tika; IOM RAS Inv. 2888, 4584)"
   },
   {
     "tangut": "𘋔𗪠",
@@ -77486,8 +77696,8 @@
   },
   {
     "tangut": "𘌚𘌅",
-    "chinese": "宽阔",
-    "english": "wide"
+    "chinese": "寬闊；寬厚；鬆綁、寬鬆（王培培 2023）",
+    "english": "wide; generous; loose, unshackled, lenient (Wang Peipei 2023)"
   },
   {
     "tangut": "𘌛𗕼",
@@ -78365,6 +78575,11 @@
     "english": "Uṣṇīṣavijayā (abbreviated title); Victorious Mother"
   },
   {
+    "tangut": "𘍦𗠁𘞃",
+    "chinese": "勝相幢；尊勝幢（對應藏語 rnam par rgyal mtshan、梵語 Uṣṇīṣavijayā dhvaja，1502 保定西夏文經幢幢頂題名）",
+    "english": "Usnisavijaya dhvaja / Shengxiang Pillar (title carved on the 1502 Baoding Tangut pillars)"
+  },
+  {
     "tangut": "𘍦𗤋",
     "chinese": "无形",
     "english": "formless, shapeless; signless, Non-representational Yogācāra (Skt. nirākāra)"
@@ -78393,6 +78608,11 @@
     "tangut": "𘍦𘟣",
     "chinese": "兆相",
     "english": "omen, sign; mental aspect, Representational Yogācāra (Skt. sākāra)"
+  },
+  {
+    "tangut": "𘍨𗫍𗬐𗤛",
+    "chinese": "興善寺（明代保定城東南隅黨項僧人駐錫薩迦派寺院，音譯「寺」𗬐 疊加本土詞「寺」𗤛）",
+    "english": "Xingshan Temple in Baoding (Ming-era Tangut Sa-skya-pa monastery, 1502 pillars)"
   },
   {
     "tangut": "𘍬𗜰",
@@ -79848,6 +80068,11 @@
     "tangut": "𘏞𘛛",
     "chinese": "菩提",
     "english": "awakening, enlightenment (Skt. bodhi)"
+  },
+  {
+    "tangut": "𘏞𘛛𗏣",
+    "chinese": "菩提界；道場聖境（榆林窟 25 窟西夏文巡禮題記指稱佛教石窟聖地）",
+    "english": "bodhi-realm; sacred Buddhist pilgrimage site (Yulin Cave 25 inscription)"
   },
   {
     "tangut": "𘏞𘛛𗖚𗧊",
@@ -82191,8 +82416,8 @@
   },
   {
     "tangut": "𘒎𗧥",
-    "chinese": "市井",
-    "english": "street"
+    "chinese": "市井；市場、貿易場所（王培培 2023）",
+    "english": "marketplace; trading market (Wang Peipei 2023)"
   },
   {
     "tangut": "𘒎𗶷",
@@ -85720,6 +85945,11 @@
     "english": "Yan Junping (personal name)"
   },
   {
+    "tangut": "𘓾𗓽𘟙𗪘𗹢𗰗𘟙𗖰𗚩",
+    "chinese": "《閻羅王預修十王經》（西夏文《十王經》序文經題，正文譯自藏本而序文譯自失傳唐宋漢本）",
+    "english": "Scripture on King Yama Practicing the Ten Kings in Advance (Shiwang Jing preface title)"
+  },
+  {
     "tangut": "𘓾𗙵𘟙",
     "chinese": "燕昭王（人名）",
     "english": "King Zhao of Yan (personal name)"
@@ -86813,6 +87043,11 @@
     "tangut": "𘔲𗏨",
     "chinese": "尸体",
     "english": "corpse"
+  },
+  {
+    "tangut": "𘔲𗞞𗨻",
+    "chinese": "成為屍體；早逝、夭亡（1502 保定第一幢記少年沙彌班丹朵兒只早逝，聶鴻音 2023）",
+    "english": "become a corpse; die prematurely (1502 Baoding Pillar 1, Nie Hongyin 2023)"
   },
   {
     "tangut": "𘔲𘐏",
@@ -89635,6 +89870,11 @@
     "english": "come to call"
   },
   {
+    "tangut": "𘗒𗇋𗷆𘓐",
+    "chinese": "追領使人（冥界勾魂引路使者，見《十王經序》馬弘敬還魂記）",
+    "english": "dispatched underworld messenger / soul guide (zhuiling shiren in Shiwang Jing preface)"
+  },
+  {
     "tangut": "𘗒𗢴",
     "chinese": "招呼",
     "english": "greet"
@@ -89893,6 +90133,11 @@
     "tangut": "𘗣𗦧",
     "chinese": "塔寺",
     "english": "tashi temple"
+  },
+  {
+    "tangut": "𘗣𘍞𗢤",
+    "chinese": "塔院墓（寺院外僧人塔林墓地，1502 保定第二幢記失剌堅參葬於城北四里韓莊塔院墓）",
+    "english": "tomb of the stupa courtyard (monastic burial ground outside Baoding city, 1502 Pillar 2)"
   },
   {
     "tangut": "𘗤𗷸",
@@ -91143,6 +91388,11 @@
     "tangut": "𘙊𘜍",
     "chinese": "误期",
     "english": "delay"
+  },
+  {
+    "tangut": "𘙌𗅆",
+    "chinese": "必、必須（表法律強制義務，《類林》《天盛律令》，王培培 2023）",
+    "english": "must; certainly; mandatory legal obligation (Wang Peipei 2023)"
   },
   {
     "tangut": "𘙌𗅆𗣈",
@@ -95145,6 +95395,11 @@
     "english": "Temple Mountain (place name)"
   },
   {
+    "tangut": "𘜸𗹨𘃚𗇐",
+    "chinese": "修造寺窟；營建佛殿（莫高窟西夏供養巡禮題記修寺功德語）",
+    "english": "construct or restore a temple / cave sanctuary (Tangut pilgrimage merit formula)"
+  },
+  {
     "tangut": "𘜸𘏸",
     "chinese": "临内刺史",
     "english": "history of internal prosecutor"
@@ -98938,6 +99193,11 @@
     "tangut": "𘴆𗹭",
     "chinese": "敬上",
     "english": "respect"
+  },
+  {
+    "tangut": "𘴇𗓽𗉅𘎧𗉣𗥔𘄡𗿷𘘚",
+    "chinese": "俄譯師洛丹喜饒（Blo ldan shes rab，西藏後弘期大譯師，《現觀莊嚴論》校訂者，見 Инв. № 5130）",
+    "english": "rNgog lo tsa ba Blo ldan shes rab (Tibetan reviser of Abhisamayalamkara, Inv. 5130)"
   },
   {
     "tangut": "𘴇𗰞",
